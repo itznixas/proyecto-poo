@@ -1,0 +1,16 @@
+from sqlmodel import SQLModel, Field, Relationship, Column
+from sqlalchemy import TIMESTAMP, DECIMAL, func
+from typing import Optional, List
+from datetime import datetime
+
+
+class Orders(SQLModel, table= True):
+    id: int = Field(default=None, primary_key=True)
+    clients_id: int = Field(foreign_key="clients.id")
+    total: int = Field(default=None)
+    message_whatsapp: str = Field(default=None)
+    created_at: datetime = Field(sa_column=Column(TIMESTAMP, server_default=func.now())) 
+
+    clients: Optional["Clients"] = Relationship(back_populates="orders")
+
+
