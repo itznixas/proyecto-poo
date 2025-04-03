@@ -10,7 +10,6 @@ class Orders(SQLModel, table= True):
     total: int = Field(default=None)
     message_whatsapp: str = Field(default=None)
     created_at: datetime = Field(sa_column=Column(TIMESTAMP, server_default=func.now())) 
-
+ 
     clients: Optional["Clients"] = Relationship(back_populates="orders")
-
-
+    order_details: List["OrderDetails"] = Relationship(back_populates="order")  # Fix: Relación correcta

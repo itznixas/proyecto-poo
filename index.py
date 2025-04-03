@@ -1,5 +1,6 @@
 from fastapi import FastAPI, Depends
 from app.database.database_connect import create_db_and_engine
+from app.routes.categories_routes import router as create_categories
 
 import app.models.products_models
 import app.models.categories_models
@@ -20,3 +21,4 @@ def on_startup():
     create_db_and_engine()
     print("Tablas creadas ")
 
+app.include_router(create_categories)

@@ -2,7 +2,7 @@ from sqlmodel import SQLModel, Field, Relationship, Column
 from sqlalchemy import TIMESTAMP, DECIMAL, func
 from typing import Optional, List
 from datetime import datetime
- 
+  
 
 class Clients(SQLModel, table=True):
     id: int = Field(default=None, primary_key=True)
