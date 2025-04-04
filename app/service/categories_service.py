@@ -5,6 +5,7 @@ from datetime import datetime
 from app.models.categories_models import Categories
 from app.service.upload_imagen_service import upload_file_cloud
 
+
 async def categories_create_service(name_categories: str, file: UploadFile, session: Session):
     if not file:
         raise HTTPException(status_code=400, detail="El archivo de imagen es requerido")

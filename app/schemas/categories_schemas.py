@@ -14,3 +14,6 @@ class CategoriesResponseSchemas(BaseModel):
     name_categories: str
     url: str
     created_at: datetime
+
+class CategoriesSearchSchemas(BaseModel):
+    id: int
