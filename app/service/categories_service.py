@@ -3,21 +3,14 @@ from sqlmodel import Session
 from datetime import datetime
 
 from app.models.categories_models import Categories
-from app.service.upload_imagen_service import upload_file_cloud
+from app.schemas.categories_schemas import CategoriesCreatedSchemas
 
 
-async def categories_create_service(name_categories: str, file: UploadFile, session: Session):
-    if not file:
-        raise HTTPException(status_code=400, detail="El archivo de imagen es requerido")
+def categories_create_service(name_categories: CategoriesCreatedSchemas, session: Session):
 
-    try:
-        image_url = await upload_file_cloud(file)  # Subimos la imagen
-    except Exception as e:
-        raise HTTPException(status_code=500, detail=f"Error al subir la imagen: {str(e)}")
   
     new_categories = Categories(  
-        name=name_categories,
-        url=image_url,  
+        name=name_categories.name,
         created_at=datetime.utcnow()
     )
 
@@ -26,3 +19,4 @@ async def categories_create_service(name_categories: str, file: UploadFile, sess
     session.refresh(new_categories)
 
     return new_categories
+

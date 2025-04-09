@@ -9,12 +9,11 @@ from sqlmodel import select, Session
 router = APIRouter(prefix=("/categories")) 
  
 @router.post("/create")
-async def create_categories(
-    name_categories: str = Form(...), 
-    file: UploadFile = File(...),
+def create_categories(
+    name_categories: CategoriesCreatedSchemas, 
     session: Session = Depends(get_session)
 ):
     
-    category = await categories_create_service(name_categories, file, session)
+    category =  categories_create_service(name_categories, session)
 
     return {"message": "Recibido correctamente"}

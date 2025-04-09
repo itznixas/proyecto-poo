@@ -3,8 +3,8 @@ from datetime import datetime
 
 
 class CategoriesCreatedSchemas(BaseModel):
-    name_categories: str
-    url: str
+    name: str
+
 
     class Config:
         from_attributes = True
@@ -12,7 +12,6 @@ class CategoriesCreatedSchemas(BaseModel):
 class CategoriesResponseSchemas(BaseModel):
     id: int
     name_categories: str
-    url: str
     created_at: datetime
 
 class CategoriesSearchSchemas(BaseModel):
