@@ -1,16 +1,17 @@
 from fastapi import HTTPException, UploadFile
-from sqlmodel import Session
+from sqlmodel import Session, select
 from datetime import datetime
+from typing import List
 
 from app.models.categories_models import Categories
-from app.schemas.categories_schemas import CategoriesCreatedSchemas
+from app.schemas.categories_schemas import CategoriesCreatedSchemas, CategoriesGetAllSchemas
+from app.utils.validator.validator_categories import validate_name
 
+def categories_create_service(data: CategoriesCreatedSchemas, session: Session):
+    validate_name(data, session)
 
-def categories_create_service(name_categories: CategoriesCreatedSchemas, session: Session):
-
-  
     new_categories = Categories(  
-        name=name_categories.name,
+        name=data.name,
         created_at=datetime.utcnow()
     )
 
@@ -19,4 +20,10 @@ def categories_create_service(name_categories: CategoriesCreatedSchemas, session
     session.refresh(new_categories)
 
     return new_categories
+
+def categories_get_all_service( session: Session) -> List[CategoriesGetAllSchemas]:
+
+    query = select(Categories.id, Categories.name)
+    results = session.exec(query).all()
+    return [CategoriesGetAllSchemas(id=category.id, name=category.name) for category in results]
 

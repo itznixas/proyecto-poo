@@ -1,9 +1,10 @@
 from fastapi import APIRouter, Depends, HTTPException, UploadFile, File, Form
 from sqlmodel import Session
+from typing import List
 from app.database.database_connect import get_session
 from app.service.products_service import products_create_service
-from app.schemas.products_schemas import ProductsCreatedSchemas
-
+from app.schemas.products_schemas import ProductsCreatedSchemas, ProductsGetAllSchemas
+from app.service.products_service import products_get_all_service
 router = APIRouter(prefix="/products")  # Sin paréntesis
 
 
@@ -16,7 +17,7 @@ async def create_products(
     file: UploadFile = File(...),
     session: Session = Depends(get_session)
 ):
-    # Crear el esquema de datos
+  
     product_data = ProductsCreatedSchemas(
         name=name,
         description=description,
@@ -28,3 +29,7 @@ async def create_products(
     new_product = await products_create_service(product_data, file, session)
 
     return {"message": "Producto creado correctamente", "product": new_product}
+
+@router.get("/products", response_model=List[ProductsGetAllSchemas])
+def product_get_all(session: Session = Depends(get_session)):
+    return products_get_all_service(session) 

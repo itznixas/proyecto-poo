@@ -5,7 +5,7 @@ from datetime import datetime
 from app.models.products_models import Products
 from app.models.categories_models import Categories
 from app.service.upload_imagen_service import upload_file_cloud
-from app.schemas.products_schemas import ProductsCreatedSchemas
+from app.schemas.products_schemas import ProductsCreatedSchemas, ProductsGetAllSchemas
 from app.schemas.categories_schemas import CategoriesSearchSchemas
 
 async def products_create_service(data: ProductsCreatedSchemas, file: UploadFile, session: Session):
@@ -36,6 +36,10 @@ async def products_create_service(data: ProductsCreatedSchemas, file: UploadFile
     return new_product
 
 
+def products_get_all_service ( session: Session):
+    statement = select(Products)
+    product = session.exec(statement).all()
+    return product
 
 
 def search_category(category_id: int, session: Session):
