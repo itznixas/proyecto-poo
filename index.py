@@ -1,4 +1,6 @@
 from fastapi import FastAPI, Depends
+from fastapi.middleware.cors import CORSMiddleware
+from config import ALLOWED_ORIGINS  # si creaste config.py
 from app.database.database_connect import create_db_and_engine
 from app.routes.categories_routes import router as create_categories
 from app.routes.products_routes import router as create_products
@@ -10,6 +12,14 @@ import app.models.orders_models
 import app.models.orders_details 
 
 app = FastAPI()
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=ALLOWED_ORIGINS,  # ["*"] si estás testeando
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 @app.get("/")
 def read():
