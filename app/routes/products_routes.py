@@ -5,7 +5,8 @@ from app.database.database_connect import get_session
 from app.service.products_service import products_create_service
 from app.schemas.products_schemas import ProductsCreatedSchemas, ProductsGetAllSchemas
 from app.service.products_service import products_get_all_service
-router = APIRouter(prefix="/products")  # Sin paréntesis
+
+router = APIRouter(prefix="/product", tags=["Products"])  
 
 
 @router.post("/create")

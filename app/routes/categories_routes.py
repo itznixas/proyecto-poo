@@ -7,7 +7,7 @@ from app.database.database_connect import get_session
 from sqlmodel import select, Session
 from typing import List
 
-router = APIRouter(prefix=("/category")) 
+router = APIRouter(prefix=("/category"),  tags=["Category"]) 
  
 @router.post("/create", status_code=status.HTTP_200_OK)
 def create_categories(

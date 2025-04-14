@@ -5,6 +5,8 @@ from sqlmodel import Field, Column
 from sqlalchemy import TIMESTAMP, DECIMAL, func
 from app.schemas.categories_schemas import CategoriesGetAllSchemas
 from decimal import Decimal
+
+
 class ProductsCreatedSchemas(BaseModel):
     name: str
     description: str
@@ -20,7 +22,7 @@ class ProductsGetAllSchemas(BaseModel):
     description: str
     price: Decimal = Field(...)
     url: str
-    category_id: int  # ✅ nombre correcto
+    category_id: int  
     active: bool
     created_at: datetime
     category: Optional[CategoriesGetAllSchemas] = None
