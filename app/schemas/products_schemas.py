@@ -1,4 +1,4 @@
-from pydantic import BaseModel, EmailStr
+from pydantic import BaseModel
 from datetime import datetime
 from typing import Optional
 from sqlmodel import Field, Column
@@ -31,4 +31,8 @@ class ProductsGetAllSchemas(BaseModel):
         orm_mode = True
 
 
-        
+class ProductSearchSchemas(BaseModel):
+    id: int
+
+class ProductValidatorSchema(BaseModel):
+    name: str

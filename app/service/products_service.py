@@ -5,13 +5,15 @@ from datetime import datetime
 from app.models.products_models import Products
 from app.models.categories_models import Categories
 from app.service.upload_imagen_service import upload_file_cloud
-from app.schemas.products_schemas import ProductsCreatedSchemas, ProductsGetAllSchemas
+from app.schemas.products_schemas import ProductsCreatedSchemas, ProductsGetAllSchemas, ProductSearchSchemas
 from app.schemas.categories_schemas import CategoriesSearchSchemas
+from app.utils.validator.validator_products import validate_name
 
 async def products_create_service(data: ProductsCreatedSchemas, file: UploadFile, session: Session):
+    validate_name(data, session)
+    
     if not file:
         raise HTTPException(status_code=400, detail="El archivo de imagen es requerido")
-
     try:
         image_url = await upload_file_cloud(file)  # Subimos la imagen
     except Exception as e:
@@ -42,10 +44,17 @@ def products_get_all_service ( session: Session):
     return product
 
 
-def search_category(category_id: int, session: Session):
+def search_category(category_id: CategoriesSearchSchemas, session: Session):
     category = session.exec(select(Categories).where(Categories.id == category_id)).first()
 
     if not category:
         raise HTTPException(status_code=404, detail="Categoría no encontrada")
 
     return category
+
+
+def product_get_by_id_service(product_id: ProductSearchSchemas, session: Session):
+     product = session.exec(select(Products).where(Products.id == product_id)).first()
+     if not product:
+         raise HTTPException(status_code=404, detail="Producto no encontrado")
+     return product

@@ -4,7 +4,7 @@ from config import ALLOWED_ORIGINS  # si creaste config.py
 from app.database.database_connect import create_db_and_engine
 from app.routes.categories_routes import router as create_categories
 from app.routes.products_routes import router as create_products
-
+from app.routes.clients_routes import router as create_client
 import app.models.products_models
 import app.models.categories_models
 import app.models.clients_models
@@ -34,3 +34,4 @@ def on_startup():
 
 app.include_router(create_categories)
 app.include_router(create_products)
+app.include_router(create_client)
