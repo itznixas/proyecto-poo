@@ -4,7 +4,7 @@ from app.schemas.categories_schemas import CategoriesCreatedSchemas, CategoriesR
 from app.service.categories_service import categories_create_service, categories_get_all_service
 from app.database.database_connect import get_session
 from app.utils.docs.categories_docs import get_all_categories_docs, create_category_docs
-from app.utils.logs.logger_config import logger 
+from app.core.logger_config import logger 
 from sqlmodel import select, Session
 from typing import List
 

@@ -15,3 +15,4 @@ class CartItem(SQLModel, table=True):
     cart_id: int = Field(foreign_key="cart.id")
 
     cart: "Cart" = Relationship(back_populates="cart_items")
+    

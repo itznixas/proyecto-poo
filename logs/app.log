@@ -129,3 +129,96 @@ WHERE categories.name = %(name_1)s]
 2025-04-26 00:51:11,701 - INFO - 📎 Archivo recibido: LN.png
 2025-04-26 00:51:14,604 - INFO - ✅ Producto creado exitosamente: description='Delixioso' price=Decimal('10.00') url='https://res.cloudinary.com/dfbwppg1w/image/upload/v1745628731/fastapi_uploads/v3euz1nlot9ksyuahjnv.png' active=True name='Helados de Chcolates' id=2 category_id=2 created_at=datetime.datetime(2025, 4, 26, 0, 51, 15)
 2025-04-26 03:06:27,922 - INFO - ✅ Se agrego un item al carro: {'message': 'Items added successfully to cart', 'cart_id': 2, 'total_amount': Decimal('40.00')}
+2025-04-26 04:12:14,108 - INFO - 📦 Iniciando creación de producto: Pizza jamon y queso
+2025-04-26 04:12:14,110 - ERROR - 💥 Error inesperado al crear producto
+Traceback (most recent call last):
+  File "/app/app/routes/products_routes.py", line 35, in create_products
+    logger.info(f"✅ Producto creado exitosamente: ID={product.id}")
+                                                       ^^^^^^^
+NameError: name 'product' is not defined
+2025-04-26 04:13:29,498 - INFO - 📦 Iniciando creación de producto: Pizza jamon y queso
+2025-04-26 04:13:29,504 - INFO - ✅ Producto creado exitosamente: ID=Pizza jamon y queso
+2025-04-26 04:13:29,509 - INFO - 📎 Archivo recibido: descarga.jpeg
+2025-04-26 04:13:31,582 - INFO - ✅ Producto creado exitosamente: description='Deliciosa pizza con jamon con queso' price=Decimal('15.99') url='https://res.cloudinary.com/dfbwppg1w/image/upload/v1745640869/fastapi_uploads/drirocvle9tdkyui1zxw.jpg' active=True name='Pizza jamon y queso' id=3 category_id=2 created_at=datetime.datetime(2025, 4, 26, 4, 13, 32)
+2025-04-26 04:13:31,583 - ERROR - 💥 Error inesperado al crear producto
+Traceback (most recent call last):
+  File "/app/app/routes/products_routes.py", line 46, in create_products
+    product,
+    ^^^^^^^
+NameError: name 'product' is not defined
+2025-04-26 04:14:35,002 - INFO - 📦 Iniciando creación de producto: Pizza jamon y queso
+2025-04-26 04:14:35,003 - INFO - ✅ Producto creado exitosamente: ID=Pizza jamon y queso
+2025-04-26 04:14:35,004 - INFO - 📎 Archivo recibido: descarga.jpeg
+2025-04-26 04:14:35,104 - WARNING - ⚠️ Error controlado al crear producto: the name already this registred
+2025-04-26 05:29:13,279 - ERROR - 💥 Error al consultar producto con ID 
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 48, in get_cart_by_id
+    response = cart_get_by_id_service(cart_id, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 93, in cart_get_by_id_service
+    cart = session.exec(
+           ^^^^^^^
+NameError: name 'session' is not defined. Did you mean: 'Session'?
+2025-04-26 05:30:58,291 - ERROR - 💥 Error al consultar producto con ID 
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 48, in get_cart_by_id
+    response = cart_get_by_id_service(cart_id, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 96, in cart_get_by_id_service
+    .options(selectinload(Cart.cart_items))
+             ^^^^^^^^^^^^
+NameError: name 'selectinload' is not defined
+2025-04-26 05:32:12,606 - ERROR - 💥 Error al consultar producto con ID 
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 48, in get_cart_by_id
+    response = cart_get_by_id_service(cart_id, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 96, in cart_get_by_id_service
+    .options(selectinload(Cart.cart_items))
+             ^^^^^^^^^^^^
+NameError: name 'selectinload' is not defined
+2025-04-26 05:38:21,939 - ERROR - 💥 Error al consultar producto con ID 
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 48, in get_cart_by_id
+    response = cart_get_by_id_service(cart_id, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 95, in cart_get_by_id_service
+    .where(Cart.id == data.id)
+                      ^^^^^^^
+AttributeError: 'int' object has no attribute 'id'
+2025-04-26 05:41:22,841 - ERROR - 💥 Error al consultar producto con ID 
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 48, in get_cart_by_id
+    response = cart_get_by_id_service(cart_id, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 95, in cart_get_by_id_service
+    .where(Cart.id == data.id)
+                      ^^^^^^^
+AttributeError: 'int' object has no attribute 'id'
+2025-04-26 05:41:52,354 - ERROR - 💥 Error al consultar producto con ID 
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 48, in get_cart_by_id
+    response = cart_get_by_id_service(cart_id, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 96, in cart_get_by_id_service
+    .options(selectinload(Cart.cart_items))
+             ^^^^^^^^^^^^
+NameError: name 'selectinload' is not defined
+2025-04-26 05:43:00,595 - ERROR - 💥 Error al consultar producto con ID 
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 50, in get_cart_by_id
+    response = cart_get_by_id_service(cart_id, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 96, in cart_get_by_id_service
+    .options(selectinload(Cart.cart_items))
+             ^^^^^^^^^^^^
+NameError: name 'selectinload' is not defined
+2025-04-26 05:43:26,214 - ERROR - 💥 Error al consultar producto con ID 
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 50, in get_cart_by_id
+    response = cart_get_by_id_service(cart_id, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 96, in cart_get_by_id_service
+    .options(selectinload(Cart.cart_items))
+             ^^^^^^^^^^^^
+NameError: name 'selectinload' is not defined

@@ -51,3 +51,7 @@ class CartItemAddSchema(BaseModel):
 
 class CartItemsAddSchema(BaseModel):
     cart_items: List[CartItemAddSchema]
+
+
+class CartItemSearchSchemas(BaseModel):
+    id: int

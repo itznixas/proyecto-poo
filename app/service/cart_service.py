@@ -1,16 +1,16 @@
 from app.database.database_connect import get_session
-from app.utils.logs.logger_config import logger 
-from app.schemas.cart_schemas import CartCreate, CartItemsAddSchema
+from app.core.logger_config import logger 
+from app.schemas.cart_schemas import CartCreate, CartItemsAddSchema, CartItemSearchSchemas
 from app.models.cart_models import Cart
 from app.models.products_models import Products
 from app.models.cart_item_models import CartItem
 from datetime import datetime
 from fastapi import APIRouter, status, Depends, HTTPException, File, Form
-from sqlmodel import Session
+from sqlmodel import Session, select
 from typing import List
 
-from decimal import Decimal
-
+from decimal import Decimal 
+from sqlalchemy.orm import selectinload
 
 async def create_cart_service(data: CartCreate,  session: Session): 
     existing_cart = session.query(Cart).filter(Cart.session_id == data.session_id).first()
@@ -88,3 +88,30 @@ def cart_get_all_service(session: Session):
     statement = select(Cart)
     response = session.exec(statement).all()
     return response
+
+def cart_get_by_id_service(data: CartItemSearchSchemas, session: Session):
+    cart = session.exec(
+        select(Cart)
+        .where(Cart.id == data)
+        .options(selectinload(Cart.cart_items))
+    ).first()
+    
+    if not cart:
+        raise HTTPException(status_code=404, detail="Cart not found")
+    
+    return {
+        "id": cart.id,
+        "session_id": cart.session_id,
+        "quantity": cart.quantity,
+        "cart_items": [
+    {
+        "product_id": item.product_id,
+        "quantity": item.quantity,
+        "unit_price": item.unit_price,
+        "subtotal": item.subtotal
+    }
+    
+    for item in cart.cart_items  # ← usa el nombre real de la relación
+    ]
+    }
+

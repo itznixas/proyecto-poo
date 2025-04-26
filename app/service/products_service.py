@@ -41,7 +41,7 @@ async def products_create_service(data: ProductsCreatedSchemas, file: UploadFile
 def products_get_all_service ( session: Session):
     statement = select(Products)
     product = session.exec(statement).all()
-    return product
+    return product 
 
 
 def search_category(category_id: CategoriesSearchSchemas, session: Session):

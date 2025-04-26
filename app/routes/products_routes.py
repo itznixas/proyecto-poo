@@ -6,7 +6,8 @@ from app.utils.docs.products_docs import generate_product_doc, get_product_by_id
 from app.service.products_service import products_create_service, product_get_by_id_service
 from app.schemas.products_schemas import ProductsCreatedSchemas, ProductsGetAllSchemas
 from app.service.products_service import products_get_all_service
-from app.utils.logs.logger_config import logger 
+from app.core.logger_config import logger 
+from app.utils.response_handler import ResponseHandler
 
 
 router = APIRouter(prefix="/product", tags=["Products"])  
@@ -29,26 +30,28 @@ async def create_products(
     file: UploadFile = File(...),
     session: Session = Depends(get_session)
 ):
+    logger.info(f"📦 Iniciando creación de producto: {name}")
     try:
-        
-        logger.info(f"📝 Intentando crear producto: {name}, precio: {price}, categoría: {id_categories}")
+        logger.info(f"✅ Producto creado exitosamente: ID={name}")
         logger.info(f"📎 Archivo recibido: {file.filename}")
-
         product_data = ProductsCreatedSchemas(
             name=name,
             description=description,
             price=price,
             id_categories=id_categories
         )
-
         new_product = await products_create_service(product_data, file, session)
-
         logger.info(f"✅ Producto creado exitosamente: {new_product}")
-        return {"message": "Producto creado correctamente", "product": new_product}
-
+        return ResponseHandler.success (
+            new_product,
+            message="Producto creado correctamente"
+        )
+    except HTTPException as e:
+        logger.warning(f"⚠️ Error controlado al crear producto: {e.detail}")
+        raise e
     except Exception as e:
-        logger.exception("💥 Error al crear producto")
-        raise HTTPException(status_code=500, detail="Error interno al crear el producto")
+        logger.exception("💥 Error inesperado al crear producto")
+        raise HTTPException(status_code=500, detail="Error interno del servidor")
 
 
 @router.get(

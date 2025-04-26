@@ -1,12 +1,13 @@
 from app.database.database_connect import get_session
-from app.utils.logs.logger_config import logger 
-from app.schemas.cart_schemas import CartCreate, CartItemsAddSchema
-from app.service.cart_service import create_cart_service, add_items_to_cart_service
+from app.schemas.cart_schemas import CartCreate, CartItemsAddSchema, CartItemReadSchema, CartItemSearchSchemas
+from app.service.cart_service import create_cart_service, add_items_to_cart_service, cart_get_all_service, cart_get_by_id_service
 from app.utils.docs.cart_docs import create_cart_docs, add_to_cart_docs
-from app.utils.logs.logger_config import logger 
+from app.core.logger_config import logger 
 from fastapi import APIRouter, status, Depends, HTTPException, File, Form, Path
 from sqlmodel import Session
 from typing import List
+
+
 
 router = APIRouter(prefix="/cart", tags=["Cart"])  
 
@@ -38,3 +39,16 @@ async def create_cart(data: CartCreate, session: Session = Depends(get_session))
         raise HTTPException(status_code=500, detail="Error interno al crear el Categoria")
 
 
+@router.get("/carts", status_code=status.HTTP_200_OK)
+def cart_get_all(session: Session = Depends(get_session)):
+    response = cart_get_all_service(session)
+    return response
+
+@router.get("/{cart_id}", status_code=status.HTTP_200_OK)
+def get_cart_by_id(cart_id: int, session: Session = Depends(get_session)):
+    try:
+        response = cart_get_by_id_service(cart_id, session)
+        return response
+    except Exception as e:
+        logger.exception(f"💥 Error al consultar producto con ID ")
+        raise  HTTPException(status_code=500, detail="Error interno consultar producto")

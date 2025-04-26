@@ -10,3 +10,4 @@ class Cart(SQLModel, table=True):
     created_at: datetime = Field(default_factory=datetime.utcnow)
 
     cart_items: List["CartItem"] = Relationship(back_populates="cart")
+    
