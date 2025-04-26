@@ -3,11 +3,13 @@ from sqlalchemy import TIMESTAMP, DECIMAL, func
 from typing import Optional, List
 from datetime import datetime
 
+from decimal import Decimal
+
 class Products(SQLModel, table=True):
     id: Optional[int] = Field(default=None, primary_key=True)  # Fix: Hacerlo opcional
     name: str = Field(index=True)
     description: str  
-    price: float = Field(sa_column=Column(DECIMAL(10, 2)))
+    price: Decimal = Field(sa_column=Column(DECIMAL(10, 2)))
     url: str  # Fix: No es necesario Field()
     category_id: int = Field(foreign_key="categories.id")
     active: bool = Field(default=True)

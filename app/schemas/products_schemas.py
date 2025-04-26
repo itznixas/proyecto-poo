@@ -13,9 +13,7 @@ class ProductsCreatedSchemas(BaseModel):
     price: float = Field(sa_column=Column(DECIMAL(10, 2)))
     id_categories: int
     active:  Optional[bool] = True
-
- 
-
+    
 class ProductsGetAllSchemas(BaseModel):
     id: int
     name: str
@@ -36,3 +34,15 @@ class ProductSearchSchemas(BaseModel):
 
 class ProductValidatorSchema(BaseModel):
     name: str
+
+
+class ProductInCartSchema(BaseModel):
+    id: int
+    name: str
+    price: float
+    description: str
+    price: float = Field(sa_column=Column(DECIMAL(10, 2)))
+    image_url: Optional[str]
+
+    class Config:
+        orm_mode = True

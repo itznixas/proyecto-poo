@@ -1,0 +1,131 @@
+2025-04-25 03:57:44,394 - INFO - 📝 Intentando crear producto: Pizza , precio: 19.99, categoría: 1
+2025-04-25 03:58:43,275 - INFO - 📝 Intentando crear producto: Pizza , precio: 19.99, categoría: 1
+2025-04-25 03:58:45,111 - INFO - ✅ Producto creado exitosamente: name='Pizza ' id=2 description='Deliciosa pizza con tomate y albahaca' price=Decimal('19.99') url='https://res.cloudinary.com/dfbwppg1w/image/upload/v1745553581/fastapi_uploads/y25cyqlpsrceojrqkw3q.png' category_id=1 active=True created_at=datetime.datetime(2025, 4, 25, 3, 58, 45)
+2025-04-25 04:08:51,992 - INFO - 🔍 Consultando producto con ID: 1
+2025-04-25 04:08:52,085 - INFO - ✅ Producto encontrado: Pizza napolitana
+2025-04-25 04:14:08,359 - INFO - ✅ Listado completos de productos
+2025-04-25 04:15:09,711 - INFO - ✅ Listado completos de productos
+2025-04-25 04:15:56,401 - INFO - 🔍 Consultando producto con ID: 1
+2025-04-25 04:15:56,404 - INFO - ✅ Producto encontrado: Pizza napolitana
+2025-04-25 04:18:16,903 - ERROR - 💥 Error al consultar producto con ID 12
+Traceback (most recent call last):
+  File "/app/app/routes/products_routes.py", line 62, in get_product_by_id
+    product = product_get_by_id_service(product_id, session)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/products_service.py", line 59, in product_get_by_id_service
+    raise HTTPException(status_code=404, detail="Producto no encontrado")
+fastapi.exceptions.HTTPException: 404: Producto no encontrado
+2025-04-25 04:32:34,924 - INFO - 🔍 Consultando producto con ID: 1
+2025-04-25 04:32:34,926 - INFO - ✅ Producto encontrado: Pizza napolitana
+2025-04-25 21:37:05,195 - INFO - ✅ Categoria creado exitosamente: name='Pizza' id=1 created_at=datetime.datetime(2025, 4, 25, 21, 37, 5)
+2025-04-25 21:37:33,761 - INFO - 📝 Intentando crear producto: Pizza napolitana, precio: 19.99, categoría: 1
+2025-04-25 21:37:33,763 - INFO - 📎 Archivo recibido: Hoja_de_vida_Roger_Fontalvo.png
+2025-04-25 21:37:45,170 - INFO - ✅ Producto creado exitosamente: description='Deliciosa pizza con tomate y albahaca' price=Decimal('19.99') url='https://res.cloudinary.com/dfbwppg1w/image/upload/v1745617121/fastapi_uploads/l6rx2t6eui2c9qqmb16s.png' active=True name='Pizza napolitana' id=1 category_id=1 created_at=datetime.datetime(2025, 4, 25, 21, 37, 45)
+2025-04-25 22:14:06,267 - ERROR - 💥 Error al crear producto
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 416, in execute
+    self._connection.cmd_query(
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 937, in cmd_query
+    result = self._handle_result(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 703, in _handle_result
+    raise get_exception(packet)
+mysql.connector.errors.ProgrammingError: 1146 (42S02): Table 'pizzarebolo.categories' doesn't exist
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/app/app/routes/categories_routes.py", line 19, in create_categories
+    category =  categories_create_service(data, session)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/categories_service.py", line 11, in categories_create_service
+    validate_name(data, session)
+  File "/app/app/utils/validator/validator_categories.py", line 9, in validate_name
+    existing_name = session.execute(
+                    ^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlmodel/orm/session.py", line 127, in execute
+    return super().execute(
+           ^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2365, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2251, in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/context.py", line 306, in orm_execute_statement
+    result = conn.execute(
+             ^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/sql/elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 416, in execute
+    self._connection.cmd_query(
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 937, in cmd_query
+    result = self._handle_result(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 703, in _handle_result
+    raise get_exception(packet)
+sqlalchemy.exc.ProgrammingError: (mysql.connector.errors.ProgrammingError) 1146 (42S02): Table 'pizzarebolo.categories' doesn't exist
+[SQL: SELECT categories.id, categories.name, categories.created_at 
+FROM categories 
+WHERE categories.name = %(name_1)s]
+[parameters: {'name_1': 'Pizza'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-04-25 22:14:40,058 - INFO - ✅ Categoria creado exitosamente: name='Pizza' created_at=datetime.datetime(2025, 4, 25, 22, 14, 40) id=1
+2025-04-25 22:15:09,758 - INFO - 📝 Intentando crear producto: Pizza napolitana, precio: 19.99, categoría: 1
+2025-04-25 22:15:09,762 - INFO - 📎 Archivo recibido: descarga.jpeg
+2025-04-25 22:15:12,002 - INFO - ✅ Producto creado exitosamente: description='Deliciosa pizza con tomate y albahaca' price=Decimal('19.99') url='https://res.cloudinary.com/dfbwppg1w/image/upload/v1745619369/fastapi_uploads/tek0acaxotqm3mnk7sq0.jpg' active=True name='Pizza napolitana' id=1 category_id=1 created_at=datetime.datetime(2025, 4, 25, 22, 15, 12)
+2025-04-26 00:33:08,876 - INFO - ✅ Categoria creado exitosamente: name='Helados' created_at=datetime.datetime(2025, 4, 26, 0, 33, 9) id=2
+2025-04-26 00:33:54,229 - INFO - 📝 Intentando crear producto: Helados de chocolate, precio: 10.0, categoría: 2
+2025-04-26 00:33:54,235 - INFO - 📎 Archivo recibido: descarga.jpeg
+2025-04-26 00:51:11,698 - INFO - 📝 Intentando crear producto: Helados de Chcolates, precio: 10.0, categoría: 2
+2025-04-26 00:51:11,701 - INFO - 📎 Archivo recibido: LN.png
+2025-04-26 00:51:14,604 - INFO - ✅ Producto creado exitosamente: description='Delixioso' price=Decimal('10.00') url='https://res.cloudinary.com/dfbwppg1w/image/upload/v1745628731/fastapi_uploads/v3euz1nlot9ksyuahjnv.png' active=True name='Helados de Chcolates' id=2 category_id=2 created_at=datetime.datetime(2025, 4, 26, 0, 51, 15)
+2025-04-26 03:06:27,922 - INFO - ✅ Se agrego un item al carro: {'message': 'Items added successfully to cart', 'cart_id': 2, 'total_amount': Decimal('40.00')}

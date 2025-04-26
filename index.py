@@ -5,11 +5,14 @@ from app.database.database_connect import create_db_and_engine
 from app.routes.categories_routes import router as create_categories
 from app.routes.products_routes import router as create_products
 from app.routes.clients_routes import router as create_client
+from app.routes.cart_routes import router as ceate_cart
 import app.models.products_models
 import app.models.categories_models
 import app.models.clients_models
 import app.models.orders_models
 import app.models.orders_details 
+import app.models.cart_item_models
+import app.models.cart_models
 
 app = FastAPI()
 
@@ -23,7 +26,7 @@ app.add_middleware(
 
 @app.get("/")
 def read():
-    print("Hello german")
+    print("Hello ")
 
 
 @app.on_event("startup")
@@ -35,3 +38,4 @@ def on_startup():
 app.include_router(create_categories)
 app.include_router(create_products)
 app.include_router(create_client)
+app.include_router(ceate_cart)

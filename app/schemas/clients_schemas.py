@@ -9,3 +9,6 @@ class ClientCreateSchema(BaseModel):
     name: str
     phone: int
     address: str
+
+class ClientSearchNameSchema(BaseModel):
+    name: str
