@@ -8,14 +8,21 @@ from app.schemas.products_schemas import ProductInCartSchema
 
 
 class CartCreate(BaseModel):
-    session_id: UUID
+    id: int
+    #session_id: UUID
     quantity: int
     
+class CartItemBase(BaseModel):
+    product_id: int
+    quantity: int 
+
 
 class CartItemCreate(BaseModel):
-    session_id: UUID
-    cart_items: List[CartCreate]
+    cart_items: List[CartItemBase]
 
+
+class CartUpdateSchemas(CartItemCreate):
+    pass
 
 class CartItemReadSchema(BaseModel):
     id: int
@@ -54,4 +61,7 @@ class CartItemsAddSchema(BaseModel):
 
 
 class CartItemSearchSchemas(BaseModel):
+    id: int
+
+class CartSearchSchemas(BaseModel):
     id: int

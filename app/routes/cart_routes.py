@@ -1,6 +1,6 @@
 from app.database.database_connect import get_session
-from app.schemas.cart_schemas import CartCreate, CartItemsAddSchema, CartItemReadSchema, CartItemSearchSchemas
-from app.service.cart_service import create_cart_service, add_items_to_cart_service, cart_get_all_service, cart_get_by_id_service
+from app.schemas.cart_schemas import CartCreate, CartItemsAddSchema, CartItemReadSchema, CartItemSearchSchemas, CartSearchSchemas, CartUpdateSchemas
+from app.service.cart_service import create_cart_service, add_items_to_cart_service, cart_get_all_service, cart_get_by_id_service, cart_delete_sercive, cart_update_service
 from app.utils.docs.cart_docs import create_cart_docs, add_to_cart_docs
 from app.core.logger_config import logger 
 from fastapi import APIRouter, status, Depends, HTTPException, File, Form, Path
@@ -52,3 +52,17 @@ def get_cart_by_id(cart_id: int, session: Session = Depends(get_session)):
     except Exception as e:
         logger.exception(f"💥 Error al consultar producto con ID ")
         raise  HTTPException(status_code=500, detail="Error interno consultar producto")
+
+
+@router.delete("/{cart_id}")
+def delete_cart(cart_id: int, session: Session = Depends(get_session)):
+    response = cart_delete_sercive(cart_id, session)
+    return response
+
+@router.put("/cart/{cart_id}/items", status_code=status.HTTP_200_OK)
+async def replace_cart_items(
+    cart_id: int,
+    data: CartUpdateSchemas,
+    session: Session = Depends(get_session)
+):
+    return await cart_update_service(cart_id, data, session)

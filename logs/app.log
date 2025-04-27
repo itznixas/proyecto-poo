@@ -222,3 +222,6 @@ Traceback (most recent call last):
     .options(selectinload(Cart.cart_items))
              ^^^^^^^^^^^^
 NameError: name 'selectinload' is not defined
+2025-04-27 03:32:15,772 - INFO - ✅ Carrito creado exitosamente: {'message': 'Cart created successfully', 'cart_id': 3}
+2025-04-27 03:32:40,718 - INFO - ✅ Se agrego un item al carro: {'message': 'Items added successfully to cart', 'cart_id': 3, 'total_amount': Decimal('199.90')}
+2025-04-27 03:43:35,941 - INFO - ✅ Se agrego un item al carro: {'message': 'Items added successfully to cart', 'cart_id': 2, 'total_amount': Decimal('199.90')}

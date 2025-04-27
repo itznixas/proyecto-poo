@@ -1,6 +1,6 @@
 from app.database.database_connect import get_session
 from app.core.logger_config import logger 
-from app.schemas.cart_schemas import CartCreate, CartItemsAddSchema, CartItemSearchSchemas
+from app.schemas.cart_schemas import CartCreate, CartItemsAddSchema, CartItemSearchSchemas, CartSearchSchemas, CartUpdateSchemas
 from app.models.cart_models import Cart
 from app.models.products_models import Products
 from app.models.cart_item_models import CartItem
@@ -37,7 +37,7 @@ async def create_cart_service(data: CartCreate,  session: Session):
 
 
 
-async def add_items_to_cart_service(cart_id: int, data: CartItemsAddSchema, db: Session):
+async def add_items_to_cart_service(cart_id: CartSearchSchemas, data: CartItemsAddSchema, db: Session):
     cart = db.query(Cart).filter(Cart.id == cart_id).first()
     if not cart:
         raise HTTPException(status_code=404, detail=f"Cart with ID {cart_id} not found")
@@ -115,3 +115,66 @@ def cart_get_by_id_service(data: CartItemSearchSchemas, session: Session):
     ]
     }
 
+def cart_delete_sercive(cart_id: CartSearchSchemas, session: Session):
+ # 1. Buscar el carrito a eliminar
+    cart = session.get(Cart, cart_id)
+    
+    # 2. Verificar si existe
+    if not cart:
+        raise HTTPException(
+            status_code=status.HTTP_404_NOT_FOUND,
+            detail=f"Cart with id {cart_id} not found"
+        )
+    
+    items = session.exec(select(CartItem).where(CartItem.cart_id == cart_id)).all()
+    for item in items:
+        session.delete(item)
+
+    # 3. Eliminar el carrito
+    session.delete(cart)
+    session.commit()
+
+    return "Eliminado"
+
+async def cart_update_service(cart_id: CartSearchSchemas,cart_update: CartUpdateSchemas,  session: Session):
+
+    cart = session.get(Cart, cart_id)
+    if not cart:
+        raise HTTPException(
+            status_code=status.HTTP_404_NOT_FOUND,
+            detail=f"Cart with ID {cart_id} not found"
+        )
+    
+    items = session.exec(select(CartItem).where(CartItem.cart_id == cart_id)).all()
+    for item in items:
+        session.delete(item)
+
+    total = Decimal('0.0')
+
+    for item in cart_update.cart_items:
+        product = session.query(Products).filter(Products.id == item.product_id).first()
+        if not product:
+            raise HTTPException(status_code=404, detail=f"Product with ID {item.product_id} not found")
+
+        subtotal = Decimal(item.quantity) * product.price
+        new_item = CartItem(
+                cart_id=cart_id,
+                product_id=item.product_id,
+                quantity=item.quantity,
+                unit_price=product.price,
+                subtotal=subtotal
+            )
+        session.add(new_item)
+        total += subtotal
+     
+    # 3. Actualizar totales del carrito
+    cart = session.query(CartItem).get(cart_id)
+    quantity = sum(item.quantity for item in cart_update.cart_items)
+    total_amount = total
+    
+    session.commit()
+    
+    return {
+        "message": "Cart updated successfully",
+        "total_items": quantity
+    }
