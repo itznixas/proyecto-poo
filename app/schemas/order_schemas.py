@@ -8,6 +8,6 @@ from decimal import Decimal
 from app.schemas.clients_schemas import ClienteSearchNameSchema
 
 class OrderCreateSchemas(BaseModel):
-    total: int
+    total: Decimal
     client: Optional[ClienteSearchNameSchema] = None
     message_whatsapp: str

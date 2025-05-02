@@ -168,7 +168,7 @@ async def cart_update_service(cart_id: CartSearchSchemas,cart_update: CartUpdate
         total += subtotal
      
     # 3. Actualizar totales del carrito
-    cart = session.query(CartItem).get(cart_id)
+    cart = session.query(Cart).get(cart_id)
     quantity = sum(item.quantity for item in cart_update.cart_items)
     total_amount = total
     

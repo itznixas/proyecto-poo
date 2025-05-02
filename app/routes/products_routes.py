@@ -4,7 +4,7 @@ from typing import List
 from app.database.database_connect import get_session
 from app.utils.docs.products_docs import generate_product_doc, get_product_by_id_docs, get_all_products_docs
 from app.service.products_service import products_create_service, product_get_by_id_service
-from app.schemas.products_schemas import ProductsCreatedSchemas, ProductsGetAllSchemas
+from app.schemas.products_schemas import ProductsCreatedSchemas, ProductsGetAllSchemas, ProductResponseSchemas
 from app.service.products_service import products_get_all_service
 from app.core.logger_config import logger 
 from app.utils.response_handler import ResponseHandler
@@ -16,7 +16,7 @@ router = APIRouter(prefix="/product", tags=["Products"])
 
  
 @router.post(
-    "/create", status_code=status.HTTP_200_OK,
+    "/create", status_code=status.HTTP_201_CREATED,
     **generate_product_doc(
         summary="Crear un nuevo producto",
         description="Este endpoint permite crear un producto enviando datos por formulario junto con una imagen."
@@ -30,28 +30,19 @@ async def create_products(
     file: UploadFile = File(...),
     session: Session = Depends(get_session)
 ):
-    logger.info(f"📦 Iniciando creación de producto: {name}")
-    try:
-        logger.info(f"✅ Producto creado exitosamente: ID={name}")
-        logger.info(f"📎 Archivo recibido: {file.filename}")
+  
         product_data = ProductsCreatedSchemas(
             name=name,
             description=description,
             price=price,
             id_categories=id_categories
         )
-        new_product = await products_create_service(product_data, file, session)
-        logger.info(f"✅ Producto creado exitosamente: {new_product}")
+        new_product = products_create_service(product_data, file, session)
         return ResponseHandler.success (
-            new_product,
-            message="Producto creado correctamente"
+            message="Producto creado correctamente",
+            data = ProductResponseSchemas.from_orm(new_product)
         )
-    except HTTPException as e:
-        logger.warning(f"⚠️ Error controlado al crear producto: {e.detail}")
-        raise e
-    except Exception as e:
-        logger.exception("💥 Error inesperado al crear producto")
-        raise HTTPException(status_code=500, detail="Error interno del servidor")
+
 
 
 @router.get(
@@ -60,12 +51,8 @@ async def create_products(
     **get_all_products_docs()
 )
 def product_get_all(session: Session = Depends(get_session)):
-    try:
-        logger.info(f"✅ Listado completos de productos")
         return products_get_all_service(session) 
-    except Exception as e:
-        logger.exception("💥 Error de listar productos")
-        raise HTTPException(status_code=500, detail="Error de listar productos")
+
 
     
 
@@ -75,17 +62,7 @@ def product_get_all(session: Session = Depends(get_session)):
     **get_product_by_id_docs()
 )
 def get_product_by_id(product_id: int, session: Session = Depends(get_session)):
-    try:
-        product = product_get_by_id_service(product_id, session)
-        logger.info(f"🔍 Consultando producto con ID: {product_id}")
+    product = product_get_by_id_service(product_id, session)
+    return product
 
-        if not product:
-            logger.warning(f"⚠️ Producto con ID {product_id} no encontrado.")
-            raise HTTPException(status_code=404, detail="Producto no encontrado")
 
-        logger.info(f"✅ Producto encontrado: {product.name}")
-        return product
-
-    except Exception as e:
-        logger.exception(f"💥 Error al consultar producto con ID {product_id}")
-        raise  HTTPException(status_code=500, detail="Error interno consultar producto")

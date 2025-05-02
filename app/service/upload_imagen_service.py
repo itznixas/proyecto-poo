@@ -16,9 +16,7 @@ cloudinary.config(
 
 
 ALLOWED_MIME_TYPES = {"image/jpeg", "image/png", "image/webp", "image/jpg"}
-
-
-async def upload_file_cloud(file: UploadFile = File(...)) -> str:
+def upload_file_cloud(file: UploadFile = File(...)) -> str:
 
     if file.content_type not in ALLOWED_MIME_TYPES:
         raise HTTPException(

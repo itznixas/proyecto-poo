@@ -225,3 +225,673 @@ NameError: name 'selectinload' is not defined
 2025-04-27 03:32:15,772 - INFO - ✅ Carrito creado exitosamente: {'message': 'Cart created successfully', 'cart_id': 3}
 2025-04-27 03:32:40,718 - INFO - ✅ Se agrego un item al carro: {'message': 'Items added successfully to cart', 'cart_id': 3, 'total_amount': Decimal('199.90')}
 2025-04-27 03:43:35,941 - INFO - ✅ Se agrego un item al carro: {'message': 'Items added successfully to cart', 'cart_id': 2, 'total_amount': Decimal('199.90')}
+2025-05-02 02:58:33,919 - INFO - 📦 Iniciando creación de producto: Pizza perro
+2025-05-02 02:58:33,936 - INFO - ✅ Producto creado exitosamente: ID=Pizza perro
+2025-05-02 02:58:33,945 - INFO - 📎 Archivo recibido: LN.png
+2025-05-02 02:58:34,410 - ERROR - 💥 Error inesperado al crear producto
+Traceback (most recent call last):
+  File "/app/app/routes/products_routes.py", line 43, in create_products
+    new_product = await products_create_service(product_data, file, session)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/products_service.py", line 16, in products_create_service
+    image_url = await _process_and_upload_product_image(image_file)
+                                                        ^^^^^^^^^^
+NameError: name 'image_file' is not defined
+2025-05-02 02:59:25,790 - INFO - 📦 Iniciando creación de producto: Pizza perro
+2025-05-02 02:59:25,794 - INFO - ✅ Producto creado exitosamente: ID=Pizza perro
+2025-05-02 02:59:25,798 - INFO - 📎 Archivo recibido: LN.png
+2025-05-02 02:59:26,064 - ERROR - 💥 Error inesperado al crear producto
+Traceback (most recent call last):
+  File "/app/app/service/products_service.py", line 25, in _process_and_upload_product_image
+    return await upload_to_cloud_storage(file)
+                 ^^^^^^^^^^^^^^^^^^^^^^^
+NameError: name 'upload_to_cloud_storage' is not defined
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/routes/products_routes.py", line 43, in create_products
+    new_product = await products_create_service(product_data, file, session)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/products_service.py", line 16, in products_create_service
+    image_url = await _process_and_upload_product_image(file)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/products_service.py", line 26, in _process_and_upload_product_image
+    except FileUploadError as e:
+           ^^^^^^^^^^^^^^^
+NameError: name 'FileUploadError' is not defined
+2025-05-02 02:59:33,044 - INFO - 📦 Iniciando creación de producto: Pizza perro
+2025-05-02 02:59:33,047 - INFO - ✅ Producto creado exitosamente: ID=Pizza perro
+2025-05-02 02:59:33,049 - INFO - 📎 Archivo recibido: LN.png
+2025-05-02 02:59:33,082 - ERROR - 💥 Error inesperado al crear producto
+Traceback (most recent call last):
+  File "/app/app/service/products_service.py", line 25, in _process_and_upload_product_image
+    return await upload_to_cloud_storage(file)
+                 ^^^^^^^^^^^^^^^^^^^^^^^
+NameError: name 'upload_to_cloud_storage' is not defined
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/routes/products_routes.py", line 43, in create_products
+    new_product = await products_create_service(product_data, file, session)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/products_service.py", line 16, in products_create_service
+    image_url = await _process_and_upload_product_image(file)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/products_service.py", line 26, in _process_and_upload_product_image
+    except FileUploadError as e:
+           ^^^^^^^^^^^^^^^
+NameError: name 'FileUploadError' is not defined
+2025-05-02 03:03:29,573 - INFO - 📦 Iniciando creación de producto: Pizza perro
+2025-05-02 03:03:29,574 - INFO - ✅ Producto creado exitosamente: ID=Pizza perro
+2025-05-02 03:03:29,577 - INFO - 📎 Archivo recibido: LN.png
+2025-05-02 03:03:31,625 - ERROR - 💥 Error inesperado al crear producto
+Traceback (most recent call last):
+  File "/app/app/routes/products_routes.py", line 43, in create_products
+    new_product = await products_create_service(product_data, file, session)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/products_service.py", line 98, in products_create_service
+    return _persist_product(product_data, image_url, session)
+                            ^^^^^^^^^^^^
+NameError: name 'product_data' is not defined
+2025-05-02 03:05:55,355 - INFO - 📦 Iniciando creación de producto: Pizza perro
+2025-05-02 03:05:55,358 - INFO - ✅ Producto creado exitosamente: ID=Pizza perro
+2025-05-02 03:05:55,364 - INFO - 📎 Archivo recibido: LN.png
+2025-05-02 03:05:58,043 - ERROR - 💥 Error inesperado al crear producto
+Traceback (most recent call last):
+  File "/app/app/routes/products_routes.py", line 43, in create_products
+    new_product = await products_create_service(product_data, file, session)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/products_service.py", line 98, in products_create_service
+    return _persist_product(data, image_url, session)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/products_service.py", line 57, in _persist_product
+    category_id=product_data.category_id,
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/pydantic/main.py", line 984, in __getattr__
+    raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+AttributeError: 'ProductsCreatedSchemas' object has no attribute 'category_id'
+2025-05-02 03:12:29,020 - INFO - 📦 Iniciando creación de producto: Pizza perro
+2025-05-02 03:12:29,023 - INFO - ✅ Producto creado exitosamente: ID=Pizza perro
+2025-05-02 03:12:29,029 - INFO - 📎 Archivo recibido: LN.png
+2025-05-02 03:12:31,588 - INFO - ✅ Producto creado exitosamente: description='Deliciosa pizza ' price=Decimal('25.00') url='https://res.cloudinary.com/dfbwppg1w/image/upload/v1746155610/fastapi_uploads/bs3ptkkvy8tguqa0kaef.png' active=True name='Pizza perro' id=4 category_id=1 created_at=datetime.datetime(2025, 5, 2, 3, 12, 31)
+2025-05-02 03:12:31,600 - ERROR - 💥 Error inesperado al crear producto
+Traceback (most recent call last):
+  File "/app/app/routes/products_routes.py", line 45, in create_products
+    return ResponseHandler.success (
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/utils/response_handler.py", line 7, in success
+    return JSONResponse(
+           ^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/starlette/responses.py", line 182, in __init__
+    super().__init__(content, status_code, headers, media_type, background)
+  File "/usr/local/lib/python3.12/site-packages/starlette/responses.py", line 45, in __init__
+    self.body = self.render(content)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/starlette/responses.py", line 185, in render
+    return json.dumps(
+           ^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type Products is not JSON serializable
+2025-05-02 03:12:57,936 - INFO - 📦 Iniciando creación de producto: Pizza perro
+2025-05-02 03:12:57,944 - INFO - ✅ Producto creado exitosamente: ID=Pizza perro
+2025-05-02 03:12:57,972 - INFO - 📎 Archivo recibido: LN.png
+2025-05-02 03:12:58,323 - WARNING - ⚠️ Error controlado al crear producto: the name already this registred
+2025-05-02 03:13:07,438 - INFO - 📦 Iniciando creación de producto: Pizza perros
+2025-05-02 03:13:07,445 - INFO - ✅ Producto creado exitosamente: ID=Pizza perros
+2025-05-02 03:13:07,447 - INFO - 📎 Archivo recibido: LN.png
+2025-05-02 03:13:10,256 - INFO - ✅ Producto creado exitosamente: name='Pizza perros' id=5 category_id=1 created_at=datetime.datetime(2025, 5, 2, 3, 13, 10) description='Deliciosa pizza ' price=Decimal('25.00') url='https://res.cloudinary.com/dfbwppg1w/image/upload/v1746155649/fastapi_uploads/rl6kajctsqkqxnflmsof.png' active=True
+2025-05-02 03:13:10,259 - ERROR - 💥 Error inesperado al crear producto
+Traceback (most recent call last):
+  File "/app/app/routes/products_routes.py", line 45, in create_products
+    return ResponseHandler.success (
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/utils/response_handler.py", line 7, in success
+    return JSONResponse(
+           ^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/starlette/responses.py", line 182, in __init__
+    super().__init__(content, status_code, headers, media_type, background)
+  File "/usr/local/lib/python3.12/site-packages/starlette/responses.py", line 45, in __init__
+    self.body = self.render(content)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/starlette/responses.py", line 185, in render
+    return json.dumps(
+           ^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type Products is not JSON serializable
+2025-05-02 03:13:32,696 - INFO - ✅ Listado completos de productos
+2025-05-02 03:21:40,025 - INFO - 📦 Iniciando creación de producto: Pizza queso
+2025-05-02 03:21:40,033 - INFO - ✅ Producto creado exitosamente: ID=Pizza queso
+2025-05-02 03:21:40,038 - INFO - 📎 Archivo recibido: LN.png
+2025-05-02 03:21:41,127 - INFO - ✅ Producto creado exitosamente: name='Pizza queso' id=6 category_id=1 created_at=datetime.datetime(2025, 5, 2, 3, 21, 41) description='Deliciosa pizza ' price=Decimal('25.00') url='https://res.cloudinary.com/dfbwppg1w/image/upload/v1746156160/fastapi_uploads/c4mzimgug8ethp2wj3ck.png' active=True
+2025-05-02 03:21:41,129 - ERROR - 💥 Error inesperado al crear producto
+Traceback (most recent call last):
+  File "/app/app/routes/products_routes.py", line 45, in create_products
+    return ResponseHandler.success (
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/utils/response_handler.py", line 7, in success
+    return JSONResponse(
+           ^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/starlette/responses.py", line 182, in __init__
+    super().__init__(content, status_code, headers, media_type, background)
+  File "/usr/local/lib/python3.12/site-packages/starlette/responses.py", line 45, in __init__
+    self.body = self.render(content)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/starlette/responses.py", line 185, in render
+    return json.dumps(
+           ^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type Products is not JSON serializable
+2025-05-02 03:22:02,816 - INFO - ✅ Listado completos de productos
+2025-05-02 03:36:30,195 - INFO - 📦 Iniciando creación de producto: Pizza queso
+2025-05-02 03:36:30,197 - INFO - ✅ Producto creado exitosamente: ID=Pizza queso
+2025-05-02 03:36:30,201 - INFO - 📎 Archivo recibido: LN.png
+2025-05-02 03:36:30,392 - WARNING - ⚠️ Error controlado al crear producto: the name already this registred
+2025-05-02 03:36:46,973 - INFO - 📦 Iniciando creación de producto: Pizza aa
+2025-05-02 03:36:46,977 - INFO - ✅ Producto creado exitosamente: ID=Pizza aa
+2025-05-02 03:36:46,983 - INFO - 📎 Archivo recibido: LN.png
+2025-05-02 03:36:49,026 - INFO - ✅ Producto creado exitosamente: description='Deliciosa pizza ' price=Decimal('25.00') url='https://res.cloudinary.com/dfbwppg1w/image/upload/v1746157068/fastapi_uploads/gmomzfbkltanluusrcyn.png' active=True name='Pizza aa' id=7 category_id=1 created_at=datetime.datetime(2025, 5, 2, 3, 36, 49)
+2025-05-02 03:36:49,032 - ERROR - 💥 Error inesperado al crear producto
+Traceback (most recent call last):
+  File "/app/app/routes/products_routes.py", line 47, in create_products
+    data = ProductResponseSchemas.from_orm(new_product)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/pydantic/main.py", line 1430, in from_orm
+    raise PydanticUserError(
+pydantic.errors.PydanticUserError: You must set the config attribute `from_attributes=True` to use from_orm
+2025-05-02 03:38:46,543 - INFO - ✅ Listado completos de productos
+2025-05-02 03:38:52,491 - INFO - ✅ Listado completos de productos
+2025-05-02 03:39:35,650 - INFO - 📦 Iniciando creación de producto: Pizza aas
+2025-05-02 03:39:35,658 - INFO - ✅ Producto creado exitosamente: ID=Pizza aas
+2025-05-02 03:39:35,667 - INFO - 📎 Archivo recibido: LN.png
+2025-05-02 03:39:37,583 - INFO - ✅ Producto creado exitosamente: description='Deliciosa pizza ' price=Decimal('25.00') url='https://res.cloudinary.com/dfbwppg1w/image/upload/v1746157236/fastapi_uploads/wzyqyhf3bt6ppnegpnpm.png' active=True name='Pizza aas' id=8 category_id=1 created_at=datetime.datetime(2025, 5, 2, 3, 39, 38)
+2025-05-02 03:39:37,588 - ERROR - 💥 Error inesperado al crear producto
+Traceback (most recent call last):
+  File "/app/app/routes/products_routes.py", line 45, in create_products
+    return ResponseHandler.success (
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/utils/response_handler.py", line 7, in success
+    return JSONResponse(
+           ^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/starlette/responses.py", line 182, in __init__
+    super().__init__(content, status_code, headers, media_type, background)
+  File "/usr/local/lib/python3.12/site-packages/starlette/responses.py", line 45, in __init__
+    self.body = self.render(content)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/starlette/responses.py", line 185, in render
+    return json.dumps(
+           ^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type ProductResponseSchemas is not JSON serializable
+2025-05-02 03:40:05,168 - INFO - ✅ Listado completos de productos
+2025-05-02 03:42:49,143 - INFO - 📦 Iniciando creación de producto: Pizza aass
+2025-05-02 03:42:49,146 - INFO - ✅ Producto creado exitosamente: ID=Pizza aass
+2025-05-02 03:42:49,158 - INFO - 📎 Archivo recibido: LN.png
+2025-05-02 03:42:51,330 - INFO - ✅ Producto creado exitosamente: description='Deliciosa pizza ' price=Decimal('25.00') url='https://res.cloudinary.com/dfbwppg1w/image/upload/v1746157430/fastapi_uploads/xeltmvyyhk8sivufwlfa.png' active=True name='Pizza aass' id=9 category_id=1 created_at=datetime.datetime(2025, 5, 2, 3, 42, 51)
+2025-05-02 03:42:51,355 - ERROR - 💥 Error inesperado al crear producto
+Traceback (most recent call last):
+  File "/app/app/routes/products_routes.py", line 40, in create_products
+    price=price,
+       ^^^^^^^^^
+  File "/app/app/utils/response_handler.py", line 7, in success
+    return JSONResponse(
+           ^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/starlette/responses.py", line 182, in __init__
+    super().__init__(content, status_code, headers, media_type, background)
+  File "/usr/local/lib/python3.12/site-packages/starlette/responses.py", line 45, in __init__
+    self.body = self.render(content)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/starlette/responses.py", line 185, in render
+    return json.dumps(
+           ^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type ProductResponseSchemas is not JSON serializable
+2025-05-02 03:43:13,197 - INFO - 📦 Iniciando creación de producto: Pizza aasss
+2025-05-02 03:43:13,205 - INFO - ✅ Producto creado exitosamente: ID=Pizza aasss
+2025-05-02 03:43:13,216 - INFO - 📎 Archivo recibido: LN.png
+2025-05-02 03:43:15,350 - INFO - ✅ Producto creado exitosamente: description='Deliciosa pizza ' price=Decimal('25.00') url='https://res.cloudinary.com/dfbwppg1w/image/upload/v1746157454/fastapi_uploads/uruxp6osiixkpbs8gvne.png' active=True name='Pizza aasss' id=10 category_id=1 created_at=datetime.datetime(2025, 5, 2, 3, 43, 15)
+2025-05-02 03:43:15,393 - ERROR - 💥 Error inesperado al crear producto
+Traceback (most recent call last):
+  File "/app/app/routes/products_routes.py", line 41, in create_products
+    return ResponseHandler.success (
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/utils/response_handler.py", line 7, in success
+    return JSONResponse(
+           ^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/starlette/responses.py", line 182, in __init__
+    super().__init__(content, status_code, headers, media_type, background)
+  File "/usr/local/lib/python3.12/site-packages/starlette/responses.py", line 45, in __init__
+    self.body = self.render(content)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/starlette/responses.py", line 185, in render
+    return json.dumps(
+           ^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type ProductResponseSchemas is not JSON serializable
+2025-05-02 03:45:05,527 - INFO - 📦 Iniciando creación de producto: Pizza aasssA
+2025-05-02 03:45:05,533 - INFO - ✅ Producto creado exitosamente: ID=Pizza aasssA
+2025-05-02 03:45:05,535 - INFO - 📎 Archivo recibido: LN.png
+2025-05-02 03:45:07,243 - INFO - ✅ Producto creado exitosamente: description='Deliciosa pizza ' price=Decimal('25.00') url='https://res.cloudinary.com/dfbwppg1w/image/upload/v1746157566/fastapi_uploads/rv1f5gbjtmqfp98fvlwy.png' active=True name='Pizza aasssA' id=11 category_id=1 created_at=datetime.datetime(2025, 5, 2, 3, 45, 7)
+2025-05-02 03:45:07,260 - ERROR - 💥 Error inesperado al crear producto
+Traceback (most recent call last):
+  File "/app/app/routes/products_routes.py", line 45, in create_products
+    return ResponseHandler.success(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/utils/response_handler.py", line 7, in success
+    return JSONResponse(
+           ^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/starlette/responses.py", line 182, in __init__
+    super().__init__(content, status_code, headers, media_type, background)
+  File "/usr/local/lib/python3.12/site-packages/starlette/responses.py", line 45, in __init__
+    self.body = self.render(content)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/starlette/responses.py", line 185, in render
+    return json.dumps(
+           ^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type Decimal is not JSON serializable
+2025-05-02 03:45:44,370 - INFO - 📦 Iniciando creación de producto: Pizza aasssAA
+2025-05-02 03:45:44,373 - INFO - ✅ Producto creado exitosamente: ID=Pizza aasssAA
+2025-05-02 03:45:44,380 - INFO - 📎 Archivo recibido: LN.png
+2025-05-02 03:45:45,581 - INFO - ✅ Producto creado exitosamente: description='Deliciosa pizza ' price=Decimal('25.00') url='https://res.cloudinary.com/dfbwppg1w/image/upload/v1746157604/fastapi_uploads/uolihokgyjm0bilbwjlq.png' active=True name='Pizza aasssAA' id=12 category_id=1 created_at=datetime.datetime(2025, 5, 2, 3, 45, 45)
+2025-05-02 03:45:45,592 - ERROR - 💥 Error inesperado al crear producto
+Traceback (most recent call last):
+  File "/app/app/routes/products_routes.py", line 45, in create_products
+    return ResponseHandler.success(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/utils/response_handler.py", line 7, in success
+    return JSONResponse(
+           ^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/starlette/responses.py", line 182, in __init__
+    super().__init__(content, status_code, headers, media_type, background)
+  File "/usr/local/lib/python3.12/site-packages/starlette/responses.py", line 45, in __init__
+    self.body = self.render(content)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/starlette/responses.py", line 185, in render
+    return json.dumps(
+           ^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type Decimal is not JSON serializable
+2025-05-02 03:47:47,361 - INFO - 📦 Iniciando creación de producto: Pizza aasssAAz
+2025-05-02 03:47:47,364 - INFO - ✅ Producto creado exitosamente: ID=Pizza aasssAAz
+2025-05-02 03:47:47,368 - INFO - 📎 Archivo recibido: LN.png
+2025-05-02 03:47:49,259 - INFO - ✅ Producto creado exitosamente: description='Deliciosa pizza ' price=Decimal('25.00') url='https://res.cloudinary.com/dfbwppg1w/image/upload/v1746157728/fastapi_uploads/eax0vlwb4yfzgg86qyiv.png' active=True name='Pizza aasssAAz' id=13 category_id=1 created_at=datetime.datetime(2025, 5, 2, 3, 47, 49)
+2025-05-02 03:51:51,403 - INFO - 📦 Iniciando creación de producto: Pizza aasssAAza
+2025-05-02 03:51:51,411 - INFO - ✅ Producto creado exitosamente: ID=Pizza aasssAAza
+2025-05-02 03:51:51,417 - INFO - 📎 Archivo recibido: LN.png
+2025-05-02 03:51:55,616 - INFO - ✅ Producto creado exitosamente: description='Deliciosa pizza ' price=Decimal('25.00') url='https://res.cloudinary.com/dfbwppg1w/image/upload/v1746157975/fastapi_uploads/fewpvl8n7dtlmira66rf.png' active=True name='Pizza aasssAAza' id=14 category_id=1 created_at=datetime.datetime(2025, 5, 2, 3, 51, 56)
+2025-05-02 04:22:45 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:22:45 - INFO - Este es un mensaje de INFO
+2025-05-02 04:22:45 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:22:45 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:22:45 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:23:13 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:23:13 - INFO - Este es un mensaje de INFO
+2025-05-02 04:23:13 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:23:13 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:23:13 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:24:14 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:24:14 - INFO - Este es un mensaje de INFO
+2025-05-02 04:24:14 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:24:14 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:24:14 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:25:11 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:25:11 - INFO - Este es un mensaje de INFO
+2025-05-02 04:25:11 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:25:11 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:25:11 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:27:38 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:27:38 - INFO - Este es un mensaje de INFO
+2025-05-02 04:27:38 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:27:38 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:27:38 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:27:41 - INFO - ✅ Producto creado exitosamente: name='Pizza Pepaps' id=15 category_id=1 created_at=datetime.datetime(2025, 5, 2, 4, 27, 41) description='Deliciosa pizza ' price=Decimal('25.00') url='https://res.cloudinary.com/dfbwppg1w/image/upload/v1746160120/fastapi_uploads/chmm0uzy77zd1w67nigc.png' active=True
+2025-05-02 04:27:41 - INFO - ✅ Producto creado exitosamente: name='Pizza Pepaps' id=15 category_id=1 created_at=datetime.datetime(2025, 5, 2, 4, 27, 41) description='Deliciosa pizza ' price=Decimal('25.00') url='https://res.cloudinary.com/dfbwppg1w/image/upload/v1746160120/fastapi_uploads/chmm0uzy77zd1w67nigc.png' active=True
+2025-05-02 04:28:45 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:28:45 - INFO - Este es un mensaje de INFO
+2025-05-02 04:28:45 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:28:45 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:28:45 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:29:31 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:29:31 - INFO - Este es un mensaje de INFO
+2025-05-02 04:29:31 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:29:31 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:29:31 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:30:00 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:30:00 - INFO - Este es un mensaje de INFO
+2025-05-02 04:30:00 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:30:00 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:30:00 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:30:07 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:30:07 - INFO - Este es un mensaje de INFO
+2025-05-02 04:30:07 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:30:07 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:30:07 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:30:23 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:30:23 - INFO - Este es un mensaje de INFO
+2025-05-02 04:30:23 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:30:23 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:30:23 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:31:03 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:31:03 - INFO - Este es un mensaje de INFO
+2025-05-02 04:31:03 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:31:03 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:31:03 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:31:11 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:31:11 - INFO - Este es un mensaje de INFO
+2025-05-02 04:31:11 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:31:11 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:31:11 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:32:09 - INFO - 📎 Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1746160389/fastapi_uploads/yevznbufnlrt4c7pcyjw.png
+2025-05-02 04:32:10 - INFO - ✅ Producto creado exitosamente: name='Pizza Pepapss' id=16 category_id=1 created_at=datetime.datetime(2025, 5, 2, 4, 32, 10) description='Deliciosa pizza ' price=Decimal('25.00') url='https://res.cloudinary.com/dfbwppg1w/image/upload/v1746160389/fastapi_uploads/yevznbufnlrt4c7pcyjw.png' active=True
+2025-05-02 04:36:02 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:36:02 - INFO - Este es un mensaje de INFO
+2025-05-02 04:36:02 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:36:02 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:36:02 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:36:09 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:36:09 - INFO - Este es un mensaje de INFO
+2025-05-02 04:36:09 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:36:09 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:36:09 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:37:35 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:37:35 - INFO - Este es un mensaje de INFO
+2025-05-02 04:37:35 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:37:35 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:37:35 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:37:45 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:37:45 - INFO - Este es un mensaje de INFO
+2025-05-02 04:37:45 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:37:45 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:37:45 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:41:52 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:41:52 - INFO - Este es un mensaje de INFO
+2025-05-02 04:41:52 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:41:52 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:41:52 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:41:59 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:41:59 - INFO - Este es un mensaje de INFO
+2025-05-02 04:41:59 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:41:59 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:41:59 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:43:18 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:43:18 - INFO - Este es un mensaje de INFO
+2025-05-02 04:43:18 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:43:18 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:43:18 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:43:42 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:43:42 - INFO - Este es un mensaje de INFO
+2025-05-02 04:43:42 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:43:42 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:43:42 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:43:54 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:43:54 - INFO - Este es un mensaje de INFO
+2025-05-02 04:43:54 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:43:54 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:43:54 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:45:58 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:45:58 - INFO - Este es un mensaje de INFO
+2025-05-02 04:45:58 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:45:58 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:45:58 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:46:34 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:46:34 - INFO - Este es un mensaje de INFO
+2025-05-02 04:46:34 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:46:34 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:46:34 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:47:08 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:47:08 - INFO - Este es un mensaje de INFO
+2025-05-02 04:47:08 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:47:08 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:47:08 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:47:14 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:47:14 - INFO - Este es un mensaje de INFO
+2025-05-02 04:47:14 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:47:14 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:47:14 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:47:43 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:47:43 - INFO - Este es un mensaje de INFO
+2025-05-02 04:47:43 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:47:43 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:47:43 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:47:50 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:47:50 - INFO - Este es un mensaje de INFO
+2025-05-02 04:47:50 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:47:50 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:47:50 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:48:38 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:48:38 - INFO - Este es un mensaje de INFO
+2025-05-02 04:48:38 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:48:38 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:48:38 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:48:45 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:48:45 - INFO - Este es un mensaje de INFO
+2025-05-02 04:48:45 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:48:45 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:48:45 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:48:54 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:48:54 - INFO - Este es un mensaje de INFO
+2025-05-02 04:48:54 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:48:54 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:48:54 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:52:29 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:52:29 - INFO - Este es un mensaje de INFO
+2025-05-02 04:52:29 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:52:29 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:52:29 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:53:24 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:53:24 - INFO - Este es un mensaje de INFO
+2025-05-02 04:53:24 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:53:24 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:53:24 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:53:33 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:53:33 - INFO - Este es un mensaje de INFO
+2025-05-02 04:53:33 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:53:33 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:53:33 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:53:45 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:53:45 - INFO - Este es un mensaje de INFO
+2025-05-02 04:53:45 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:53:45 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:53:45 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:53:51 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:53:51 - INFO - Este es un mensaje de INFO
+2025-05-02 04:53:51 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:53:51 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:53:51 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:53:59 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:53:59 - INFO - Este es un mensaje de INFO
+2025-05-02 04:53:59 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:53:59 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:53:59 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:54:05 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:54:05 - INFO - Este es un mensaje de INFO
+2025-05-02 04:54:05 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:54:05 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:54:05 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:54:11 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:54:11 - INFO - Este es un mensaje de INFO
+2025-05-02 04:54:11 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:54:11 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:54:11 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:54:17 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:54:17 - INFO - Este es un mensaje de INFO
+2025-05-02 04:54:17 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:54:17 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:54:17 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:54:44 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:54:44 - INFO - Este es un mensaje de INFO
+2025-05-02 04:54:44 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:54:44 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:54:44 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:55:52 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:55:52 - INFO - Este es un mensaje de INFO
+2025-05-02 04:55:52 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:55:52 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:55:52 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:56:13 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:56:13 - INFO - Este es un mensaje de INFO
+2025-05-02 04:56:13 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:56:13 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:56:13 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:56:30 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:56:30 - INFO - Este es un mensaje de INFO
+2025-05-02 04:56:30 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:56:30 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:56:30 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:57:19 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:57:19 - INFO - Este es un mensaje de INFO
+2025-05-02 04:57:19 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:57:19 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:57:19 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:57:39 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:57:39 - INFO - Este es un mensaje de INFO
+2025-05-02 04:57:39 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:57:39 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:57:39 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:57:47 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:57:47 - INFO - Este es un mensaje de INFO
+2025-05-02 04:57:47 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:57:47 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:57:47 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:58:05 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 04:58:05 - INFO - Este es un mensaje de INFO
+2025-05-02 04:58:05 - WARNING - Este es un mensaje de WARNING
+2025-05-02 04:58:05 - ERROR - Este es un mensaje de ERROR
+2025-05-02 04:58:05 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 04:58:57 - INFO - 📦 Se encontraron 16 productos.
+2025-05-02 04:59:18 - ERROR - 💥 Error al consultar producto con ID 2
+Traceback (most recent call last):
+  File "/app/app/service/products_service.py", line 86, in product_get_by_id_service
+    logger.info(f"📦 Se encontraron {len(response)} productos.")
+                                     ^^^^^^^^^^^^^
+TypeError: object of type 'Products' has no len()
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/routes/products_routes.py", line 66, in get_product_by_id
+    product = product_get_by_id_service(product_id, session)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/products_service.py", line 89, in product_get_by_id_service
+    except SQLAlchemyError as e:
+           ^^^^^^^^^^^^^^^
+NameError: name 'SQLAlchemyError' is not defined
+2025-05-02 05:00:00 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 05:00:00 - INFO - Este es un mensaje de INFO
+2025-05-02 05:00:00 - WARNING - Este es un mensaje de WARNING
+2025-05-02 05:00:00 - ERROR - Este es un mensaje de ERROR
+2025-05-02 05:00:00 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 05:00:14 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 05:00:14 - INFO - Este es un mensaje de INFO
+2025-05-02 05:00:14 - WARNING - Este es un mensaje de WARNING
+2025-05-02 05:00:14 - ERROR - Este es un mensaje de ERROR
+2025-05-02 05:00:14 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 05:00:23 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 05:00:23 - INFO - Este es un mensaje de INFO
+2025-05-02 05:00:23 - WARNING - Este es un mensaje de WARNING
+2025-05-02 05:00:23 - ERROR - Este es un mensaje de ERROR
+2025-05-02 05:00:23 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 05:01:29 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 05:01:29 - INFO - Este es un mensaje de INFO
+2025-05-02 05:01:29 - WARNING - Este es un mensaje de WARNING
+2025-05-02 05:01:29 - ERROR - Este es un mensaje de ERROR
+2025-05-02 05:01:29 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 05:01:39 - ERROR - 💥 Error inesperado al obtener productos: object of type 'Products' has no len()
+Traceback (most recent call last):
+  File "/app/app/service/products_service.py", line 87, in product_get_by_id_service
+    logger.info(f"📦 Se encontraron {len(response)} productos.")
+                                     ^^^^^^^^^^^^^
+TypeError: object of type 'Products' has no len()
+2025-05-02 05:02:42 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 05:02:42 - INFO - Este es un mensaje de INFO
+2025-05-02 05:02:42 - WARNING - Este es un mensaje de WARNING
+2025-05-02 05:02:42 - ERROR - Este es un mensaje de ERROR
+2025-05-02 05:02:42 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 05:04:01 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 05:04:01 - INFO - Este es un mensaje de INFO
+2025-05-02 05:04:01 - WARNING - Este es un mensaje de WARNING
+2025-05-02 05:04:01 - ERROR - Este es un mensaje de ERROR
+2025-05-02 05:04:01 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 05:04:11 - INFO - ✅ Producto obtenido exitosamente: ID 2 - Helados de Chcolates

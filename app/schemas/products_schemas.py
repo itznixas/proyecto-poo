@@ -28,6 +28,19 @@ class ProductsGetAllSchemas(BaseModel):
     class Config:
         orm_mode = True
 
+class ProductResponseSchemas(BaseModel):
+    id: int
+    name: str
+    description: str
+    price: Decimal = Field(...)
+    url: str
+    category_id: int 
+     
+    model_config = {
+        "from_attributes": True
+    }
+
+
 
 class ProductSearchSchemas(BaseModel):
     id: int
