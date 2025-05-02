@@ -5,9 +5,9 @@ from datetime import datetime
 
 class Cart(SQLModel, table=True):
     id: Optional[int] = Field(default=None, primary_key=True)
-    session_id: UUID = Field(default_factory=uuid4, index=True, unique=True)
+    session_id: str = Field(index=True, unique=True, max_length=50)
     quantity: int = 0
     created_at: datetime = Field(default_factory=datetime.utcnow)
 
     cart_items: List["CartItem"] = Relationship(back_populates="cart")
-    
+      

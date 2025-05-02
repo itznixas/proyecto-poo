@@ -6,10 +6,20 @@ from sqlalchemy.exc import SQLAlchemyError
 from app.models.products_models import Products
 from app.models.categories_models import Categories
 from app.service.upload_imagen_service import upload_file_cloud
-from app.schemas.products_schemas import ProductsCreatedSchemas, ProductsGetAllSchemas, ProductSearchSchemas, ProductResponseSchemas
+from app.schemas.products_schemas import ProductsCreatedSchemas, ProductsGetAllSchemas, ProductSearchSchemas, ProductResponseSchemas, ProductValidatorSchema
 from app.schemas.categories_schemas import CategoriesSearchSchemas
 from app.core.logger_config import logger 
 
+
+def validate_name(data: ProductValidatorSchema, session: Session):
+    existing_name = session.execute(
+        select(Products).where(Products.name == data.name)
+    ).scalar_one_or_none()
+
+    if existing_name:
+        raise HTTPException(status_code=400, detail="the name already this registred")
+
+    
 
 def products_create_service(data: ProductsCreatedSchemas, file: UploadFile, session: Session):
     validate_name(data, session)

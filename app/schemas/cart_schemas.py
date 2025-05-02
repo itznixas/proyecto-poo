@@ -57,12 +57,12 @@ class CartItemAddSchema(BaseModel):
     quantity: int
 
 class CartAddSchema(BaseModel):
-    id: int 
+    session_id: str
     cart_items: List[CartItemAddSchema]
 
 
 class CartItemSearchSchemas(BaseModel):
-    id: int
+    session_id: UUID
 
 class CartSearchSchemas(BaseModel):
     id: int

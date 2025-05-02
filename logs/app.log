@@ -1933,3 +1933,1778 @@ sqlalchemy.exc.IntegrityError: (raised as a result of Query-invoked autoflush; c
 2025-05-02 06:57:34 - ERROR - Este es un mensaje de ERROR
 2025-05-02 06:57:34 - CRITICAL - Este es un mensaje de CRITICAL
 2025-05-02 06:57:36 - INFO - ✅ Se agregaron items al carrito: {'message': 'Items added successfully to cart', 'cart_id': 2, 'total_amount': 50.0}
+2025-05-02 15:00:25 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:00:25 - INFO - Este es un mensaje de INFO
+2025-05-02 15:00:25 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:00:25 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:00:25 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:00:42 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:00:42 - INFO - Este es un mensaje de INFO
+2025-05-02 15:00:42 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:00:42 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:00:42 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:05:27 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:05:27 - INFO - Este es un mensaje de INFO
+2025-05-02 15:05:27 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:05:27 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:05:27 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:05:31 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:05:31 - INFO - Este es un mensaje de INFO
+2025-05-02 15:05:31 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:05:31 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:05:31 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:05:35 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:05:35 - INFO - Este es un mensaje de INFO
+2025-05-02 15:05:35 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:05:35 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:05:35 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:05:49 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:05:49 - INFO - Este es un mensaje de INFO
+2025-05-02 15:05:49 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:05:49 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:05:49 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:05:53 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:05:53 - INFO - Este es un mensaje de INFO
+2025-05-02 15:05:53 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:05:53 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:05:53 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:06:05 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:06:05 - INFO - Este es un mensaje de INFO
+2025-05-02 15:06:05 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:06:05 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:06:05 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:06:23 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:06:23 - INFO - Este es un mensaje de INFO
+2025-05-02 15:06:23 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:06:23 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:06:23 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:06:28 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:06:28 - INFO - Este es un mensaje de INFO
+2025-05-02 15:06:28 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:06:28 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:06:28 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:06:32 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:06:32 - INFO - Este es un mensaje de INFO
+2025-05-02 15:06:32 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:06:32 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:06:32 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:06:52 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:06:52 - INFO - Este es un mensaje de INFO
+2025-05-02 15:06:52 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:06:52 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:06:52 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:13:03 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:13:03 - INFO - Este es un mensaje de INFO
+2025-05-02 15:13:03 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:13:03 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:13:03 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:13:20 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:13:20 - INFO - Este es un mensaje de INFO
+2025-05-02 15:13:20 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:13:20 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:13:20 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:13:54 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:13:54 - INFO - Este es un mensaje de INFO
+2025-05-02 15:13:54 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:13:54 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:13:54 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:14:25 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:14:25 - INFO - Este es un mensaje de INFO
+2025-05-02 15:14:25 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:14:25 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:14:25 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:14:30 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:14:30 - INFO - Este es un mensaje de INFO
+2025-05-02 15:14:30 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:14:30 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:14:30 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:17:38 - ERROR - 💥 Error inesperado al obtener productos: cannot access local variable 'cart' where it is not associated with a value
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 45, in add_items_to_cart_service
+    if not cart:
+           ^^^^
+UnboundLocalError: cannot access local variable 'cart' where it is not associated with a value
+2025-05-02 15:17:38 - ERROR - 💥 Error al agregar items al carrito
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 45, in add_items_to_cart_service
+    if not cart:
+           ^^^^
+UnboundLocalError: cannot access local variable 'cart' where it is not associated with a value
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 22, in add_items_to_cart
+    response = add_items_to_cart_service(data, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 106, in add_items_to_cart_service
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 500: Ocurrió un error inesperado al listar los productos.
+2025-05-02 15:18:18 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:18:18 - INFO - Este es un mensaje de INFO
+2025-05-02 15:18:18 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:18:18 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:18:18 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:18:22 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:18:22 - INFO - Este es un mensaje de INFO
+2025-05-02 15:18:22 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:18:22 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:18:22 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:18:30 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:18:30 - INFO - Este es un mensaje de INFO
+2025-05-02 15:18:30 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:18:30 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:18:30 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:18:33 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:18:33 - INFO - Este es un mensaje de INFO
+2025-05-02 15:18:33 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:18:33 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:18:33 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:18:35 - ERROR - 💥 Error inesperado al obtener productos: 'CartAddSchema' object has no attribute 'id'
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 44, in add_items_to_cart_service
+    cart = db.query(Cart).filter(Cart.id == data.id).first()
+                                            ^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/pydantic/main.py", line 984, in __getattr__
+    raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+AttributeError: 'CartAddSchema' object has no attribute 'id'
+2025-05-02 15:18:35 - ERROR - 💥 Error al agregar items al carrito
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 44, in add_items_to_cart_service
+    cart = db.query(Cart).filter(Cart.id == data.id).first()
+                                            ^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/pydantic/main.py", line 984, in __getattr__
+    raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+AttributeError: 'CartAddSchema' object has no attribute 'id'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 22, in add_items_to_cart
+    response = add_items_to_cart_service(data, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 107, in add_items_to_cart_service
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 500: Ocurrió un error inesperado al listar los productos.
+2025-05-02 15:21:32 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:21:32 - INFO - Este es un mensaje de INFO
+2025-05-02 15:21:32 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:21:32 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:21:32 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:21:45 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:21:45 - INFO - Este es un mensaje de INFO
+2025-05-02 15:21:45 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:21:45 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:21:45 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:21:48 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:21:48 - INFO - Este es un mensaje de INFO
+2025-05-02 15:21:48 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:21:48 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:21:48 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:21:51 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:21:51 - INFO - Este es un mensaje de INFO
+2025-05-02 15:21:51 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:21:51 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:21:51 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:21:56 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:21:56 - INFO - Este es un mensaje de INFO
+2025-05-02 15:21:56 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:21:56 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:21:56 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:22:03 - INFO - ✅ Carrito creado con UUID: 3fa85f64-5717-4562-b3fc-2c963f66afa6, ID interno: 4
+2025-05-02 15:22:03 - ERROR - 💥 Error inesperado al obtener productos: 'CartAddSchema' object has no attribute 'id'
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 67, in add_items_to_cart_service
+    CartItem.cart_id == data.id,
+                        ^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/pydantic/main.py", line 984, in __getattr__
+    raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+AttributeError: 'CartAddSchema' object has no attribute 'id'
+2025-05-02 15:22:03 - ERROR - 💥 Error al agregar items al carrito
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 67, in add_items_to_cart_service
+    CartItem.cart_id == data.id,
+                        ^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/pydantic/main.py", line 984, in __getattr__
+    raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+AttributeError: 'CartAddSchema' object has no attribute 'id'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 22, in add_items_to_cart
+    response = add_items_to_cart_service(data, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 107, in add_items_to_cart_service
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 500: Ocurrió un error inesperado al listar los productos.
+2025-05-02 15:23:58 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:23:58 - INFO - Este es un mensaje de INFO
+2025-05-02 15:23:58 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:23:58 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:23:58 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:25:29 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:25:29 - INFO - Este es un mensaje de INFO
+2025-05-02 15:25:29 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:25:29 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:25:29 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:26:02 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:26:02 - INFO - Este es un mensaje de INFO
+2025-05-02 15:26:02 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:26:02 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:26:02 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:26:06 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:26:06 - INFO - Este es un mensaje de INFO
+2025-05-02 15:26:06 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:26:06 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:26:06 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:26:11 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:26:11 - INFO - Este es un mensaje de INFO
+2025-05-02 15:26:11 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:26:11 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:26:11 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:28:19 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:28:19 - INFO - Este es un mensaje de INFO
+2025-05-02 15:28:19 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:28:19 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:28:19 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:28:33 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:28:33 - INFO - Este es un mensaje de INFO
+2025-05-02 15:28:33 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:28:33 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:28:33 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:28:38 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:28:38 - INFO - Este es un mensaje de INFO
+2025-05-02 15:28:38 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:28:38 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:28:38 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:28:57 - INFO - ✅ Carrito creado con session_id: 3fa85f64-5717-4562-b3fc-2c963f66afa6, ID interno: 5
+2025-05-02 15:28:57 - INFO - ✅ Se agregaron items al carrito: {'message': 'Items added successfully to cart', 'cart_id': 5, 'session_id': UUID('3fa85f64-5717-4562-b3fc-2c963f66afa6'), 'total_amount': 50.0}
+2025-05-02 15:30:21 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:30:21 - INFO - Este es un mensaje de INFO
+2025-05-02 15:30:21 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:30:21 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:30:21 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:32:40 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:32:40 - INFO - Este es un mensaje de INFO
+2025-05-02 15:32:40 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:32:40 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:32:40 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:33:00 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:33:00 - INFO - Este es un mensaje de INFO
+2025-05-02 15:33:00 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:33:00 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:33:00 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:33:14 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:33:14 - INFO - Este es un mensaje de INFO
+2025-05-02 15:33:14 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:33:14 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:33:14 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:35:02 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:35:02 - INFO - Este es un mensaje de INFO
+2025-05-02 15:35:02 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:35:02 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:35:02 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:35:06 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:35:06 - INFO - Este es un mensaje de INFO
+2025-05-02 15:35:06 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:35:06 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:35:06 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:35:26 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:35:26 - INFO - Este es un mensaje de INFO
+2025-05-02 15:35:26 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:35:26 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:35:26 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:36:05 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:36:05 - INFO - Este es un mensaje de INFO
+2025-05-02 15:36:05 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:36:05 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:36:05 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:36:10 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:36:10 - INFO - Este es un mensaje de INFO
+2025-05-02 15:36:10 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:36:10 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:36:10 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:36:43 - ERROR - 💥 Error al consultar producto con ID 
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 51, in get_cart_by_id
+    response = cart_get_by_id_service(cart_id, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 131, in cart_get_by_id_service
+    .where(Cart.session_id == data.session_id)
+                              ^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'session_id'
+2025-05-02 15:37:39 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:37:39 - INFO - Este es un mensaje de INFO
+2025-05-02 15:37:39 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:37:39 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:37:39 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:37:48 - ERROR - 💥 Error al consultar producto con ID 
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1812, in _execute_context
+    context = constructor(
+              ^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 1521, in _init_compiled
+    flattened_processors[key](compiled_params[key])
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/sql/sqltypes.py", line 3712, in process
+    value = value.hex
+            ^^^^^^^^^
+AttributeError: 'str' object has no attribute 'hex'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 51, in get_cart_by_id
+    response = cart_get_by_id_service(cart_id, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 129, in cart_get_by_id_service
+    cart = session.exec(
+           ^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlmodel/orm/session.py", line 66, in exec
+    results = super().execute(
+              ^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2365, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2251, in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/context.py", line 306, in orm_execute_statement
+    result = conn.execute(
+             ^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/sql/elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1818, in _execute_context
+    self._handle_dbapi_exception(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1812, in _execute_context
+    context = constructor(
+              ^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 1521, in _init_compiled
+    flattened_processors[key](compiled_params[key])
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/sql/sqltypes.py", line 3712, in process
+    value = value.hex
+            ^^^^^^^^^
+sqlalchemy.exc.StatementError: (builtins.AttributeError) 'str' object has no attribute 'hex'
+[SQL: SELECT cart.id, cart.session_id, cart.quantity, cart.created_at 
+FROM cart 
+WHERE cart.session_id = %(session_id_1)s]
+[parameters: [{}]]
+2025-05-02 15:39:05 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:39:05 - INFO - Este es un mensaje de INFO
+2025-05-02 15:39:05 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:39:05 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:39:05 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:39:17 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:39:17 - INFO - Este es un mensaje de INFO
+2025-05-02 15:39:17 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:39:17 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:39:17 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:43:23 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:43:23 - INFO - Este es un mensaje de INFO
+2025-05-02 15:43:23 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:43:23 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:43:23 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:44:01 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:44:01 - INFO - Este es un mensaje de INFO
+2025-05-02 15:44:01 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:44:01 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:44:01 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:44:06 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:44:06 - INFO - Este es un mensaje de INFO
+2025-05-02 15:44:06 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:44:06 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:44:06 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:44:25 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:44:25 - INFO - Este es un mensaje de INFO
+2025-05-02 15:44:25 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:44:25 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:44:25 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:44:39 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:44:39 - INFO - Este es un mensaje de INFO
+2025-05-02 15:44:39 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:44:39 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:44:39 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:44:43 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:44:43 - INFO - Este es un mensaje de INFO
+2025-05-02 15:44:43 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:44:43 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:44:43 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:46:21 - ERROR - 🛑 Error en la base de datos al manejar el carrito: (mysql.connector.errors.ProgrammingError) Failed processing pyformat-parameters; Python 'uuid' cannot be converted to a MySQL type
+[SQL: INSERT INTO cart (session_id, quantity, created_at) VALUES (%(session_id)s, %(quantity)s, %(created_at)s)]
+[parameters: {'session_id': UUID('3fa85f64-5717-4562-b3fc-2c963f66afa6'), 'quantity': 0, 'created_at': datetime.datetime(2025, 5, 2, 15, 46, 21, 646328)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-05-02 15:46:21 - ERROR - 💥 Error al agregar items al carrito
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 285, in _process_params_dict
+    conv = to_mysql(conv)
+           ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/conversion.py", line 246, in to_mysql
+    raise TypeError(
+TypeError: Python 'uuid' cannot be converted to a MySQL type
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 389, in execute
+    stmt = _bytestr_format_dict(stmt, self._process_params_dict(params))
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 291, in _process_params_dict
+    raise ProgrammingError(
+mysql.connector.errors.ProgrammingError: Failed processing pyformat-parameters; Python 'uuid' cannot be converted to a MySQL type
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 55, in add_items_to_cart_service
+    db.flush()  # Para obtener el ID generado
+    ^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4353, in flush
+    self._flush(objects)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4488, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4449, in _flush
+    flush_context.execute()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/sql/elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 389, in execute
+    stmt = _bytestr_format_dict(stmt, self._process_params_dict(params))
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 291, in _process_params_dict
+    raise ProgrammingError(
+sqlalchemy.exc.ProgrammingError: (mysql.connector.errors.ProgrammingError) Failed processing pyformat-parameters; Python 'uuid' cannot be converted to a MySQL type
+[SQL: INSERT INTO cart (session_id, quantity, created_at) VALUES (%(session_id)s, %(quantity)s, %(created_at)s)]
+[parameters: {'session_id': UUID('3fa85f64-5717-4562-b3fc-2c963f66afa6'), 'quantity': 0, 'created_at': datetime.datetime(2025, 5, 2, 15, 46, 21, 646328)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 23, in add_items_to_cart
+    response = add_items_to_cart_service(data, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 105, in add_items_to_cart_service
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 500: Error al procesar el carrito en la base de datos.
+2025-05-02 15:47:28 - ERROR - 🛑 Error en la base de datos al manejar el carrito: (mysql.connector.errors.ProgrammingError) Failed processing pyformat-parameters; Python 'uuid' cannot be converted to a MySQL type
+[SQL: INSERT INTO cart (session_id, quantity, created_at) VALUES (%(session_id)s, %(quantity)s, %(created_at)s)]
+[parameters: {'session_id': UUID('3fa85f64-5717-4562-b3fc-2c963f66afa6'), 'quantity': 0, 'created_at': datetime.datetime(2025, 5, 2, 15, 47, 28, 57338)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-05-02 15:47:28 - ERROR - 💥 Error al agregar items al carrito
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 285, in _process_params_dict
+    conv = to_mysql(conv)
+           ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/conversion.py", line 246, in to_mysql
+    raise TypeError(
+TypeError: Python 'uuid' cannot be converted to a MySQL type
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 389, in execute
+    stmt = _bytestr_format_dict(stmt, self._process_params_dict(params))
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 291, in _process_params_dict
+    raise ProgrammingError(
+mysql.connector.errors.ProgrammingError: Failed processing pyformat-parameters; Python 'uuid' cannot be converted to a MySQL type
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 55, in add_items_to_cart_service
+    db.flush()  # Para obtener el ID generado
+    ^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4353, in flush
+    self._flush(objects)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4488, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4449, in _flush
+    flush_context.execute()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/sql/elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 389, in execute
+    stmt = _bytestr_format_dict(stmt, self._process_params_dict(params))
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 291, in _process_params_dict
+    raise ProgrammingError(
+sqlalchemy.exc.ProgrammingError: (mysql.connector.errors.ProgrammingError) Failed processing pyformat-parameters; Python 'uuid' cannot be converted to a MySQL type
+[SQL: INSERT INTO cart (session_id, quantity, created_at) VALUES (%(session_id)s, %(quantity)s, %(created_at)s)]
+[parameters: {'session_id': UUID('3fa85f64-5717-4562-b3fc-2c963f66afa6'), 'quantity': 0, 'created_at': datetime.datetime(2025, 5, 2, 15, 47, 28, 57338)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 23, in add_items_to_cart
+    response = add_items_to_cart_service(data, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 105, in add_items_to_cart_service
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 500: Error al procesar el carrito en la base de datos.
+2025-05-02 15:48:40 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:48:40 - INFO - Este es un mensaje de INFO
+2025-05-02 15:48:40 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:48:40 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:48:40 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:48:44 - ERROR - 🛑 Error en la base de datos al manejar el carrito: Mapper 'Mapper[Cart(cart)]' has no property 'cart_items'.  If this property was indicated from other mappers or configure events, ensure registry.configure() has been called.
+2025-05-02 15:48:44 - ERROR - 💥 Error al agregar items al carrito
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/mapper.py", line 2522, in get_property
+    return self._props[key]
+           ~~~~~~~~~~~^^^^^
+KeyError: 'cart_items'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 44, in add_items_to_cart_service
+    cart = db.query(Cart).filter(Cart.session_id == data.session_id).first()
+           ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/typing_extensions.py", line 3252, in wrapper
+    return arg(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlmodel/orm/session.py", line 159, in query
+    return super().query(*entities, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2955, in query
+    return self._query_cls(entities, self, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/query.py", line 276, in __init__
+    self._set_entities(entities)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/query.py", line 289, in _set_entities
+    coercions.expect(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/sql/coercions.py", line 388, in expect
+    insp._post_inspect
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/langhelpers.py", line 1257, in __get__
+    obj.__dict__[self.__name__] = result = self.fget(obj)
+                                           ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/mapper.py", line 2724, in _post_inspect
+    self._check_configure()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/mapper.py", line 2401, in _check_configure
+    _configure_registries({self.registry}, cascade=True)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/mapper.py", line 4214, in _configure_registries
+    _do_configure_registries(registries, cascade)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/mapper.py", line 4255, in _do_configure_registries
+    mapper._post_configure_properties()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/mapper.py", line 2418, in _post_configure_properties
+    prop.init()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/interfaces.py", line 589, in init
+    self.do_init()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/relationships.py", line 1661, in do_init
+    self._generate_backref()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/relationships.py", line 2147, in _generate_backref
+    self._add_reverse_property(self.back_populates)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/relationships.py", line 1592, in _add_reverse_property
+    other = self.mapper.get_property(key, _configure_mappers=False)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/mapper.py", line 2524, in get_property
+    raise sa_exc.InvalidRequestError(
+sqlalchemy.exc.InvalidRequestError: Mapper 'Mapper[Cart(cart)]' has no property 'cart_items'.  If this property was indicated from other mappers or configure events, ensure registry.configure() has been called.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 23, in add_items_to_cart
+    response = add_items_to_cart_service(data, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 105, in add_items_to_cart_service
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 500: Error al procesar el carrito en la base de datos.
+2025-05-02 15:50:02 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:50:02 - INFO - Este es un mensaje de INFO
+2025-05-02 15:50:02 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:50:02 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:50:02 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:50:10 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:50:10 - INFO - Este es un mensaje de INFO
+2025-05-02 15:50:10 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:50:10 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:50:10 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:50:20 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:50:20 - INFO - Este es un mensaje de INFO
+2025-05-02 15:50:20 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:50:20 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:50:20 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:50:24 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:50:24 - INFO - Este es un mensaje de INFO
+2025-05-02 15:50:24 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:50:24 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:50:24 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:50:30 - ERROR - 🛑 Error en la base de datos al manejar el carrito: (mysql.connector.errors.ProgrammingError) Failed processing pyformat-parameters; Python 'uuid' cannot be converted to a MySQL type
+[SQL: SELECT cart.id AS cart_id, cart.session_id AS cart_session_id, cart.quantity AS cart_quantity, cart.created_at AS cart_created_at 
+FROM cart 
+WHERE cart.session_id = %(session_id_1)s 
+ LIMIT %(param_1)s]
+[parameters: {'session_id_1': UUID('3fa85f64-5717-4562-b3fc-2c963f66afa6'), 'param_1': 1}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-05-02 15:50:30 - ERROR - 💥 Error al agregar items al carrito
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 285, in _process_params_dict
+    conv = to_mysql(conv)
+           ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/conversion.py", line 246, in to_mysql
+    raise TypeError(
+TypeError: Python 'uuid' cannot be converted to a MySQL type
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 389, in execute
+    stmt = _bytestr_format_dict(stmt, self._process_params_dict(params))
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 291, in _process_params_dict
+    raise ProgrammingError(
+mysql.connector.errors.ProgrammingError: Failed processing pyformat-parameters; Python 'uuid' cannot be converted to a MySQL type
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 44, in add_items_to_cart_service
+    cart = db.query(Cart).filter(Cart.session_id == data.session_id).first()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/query.py", line 2759, in first
+    return self.limit(1)._iter().first()  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/query.py", line 2858, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlmodel/orm/session.py", line 127, in execute
+    return super().execute(
+           ^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2365, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2251, in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/context.py", line 306, in orm_execute_statement
+    result = conn.execute(
+             ^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/sql/elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 389, in execute
+    stmt = _bytestr_format_dict(stmt, self._process_params_dict(params))
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 291, in _process_params_dict
+    raise ProgrammingError(
+sqlalchemy.exc.ProgrammingError: (mysql.connector.errors.ProgrammingError) Failed processing pyformat-parameters; Python 'uuid' cannot be converted to a MySQL type
+[SQL: SELECT cart.id AS cart_id, cart.session_id AS cart_session_id, cart.quantity AS cart_quantity, cart.created_at AS cart_created_at 
+FROM cart 
+WHERE cart.session_id = %(session_id_1)s 
+ LIMIT %(param_1)s]
+[parameters: {'session_id_1': UUID('3fa85f64-5717-4562-b3fc-2c963f66afa6'), 'param_1': 1}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 23, in add_items_to_cart
+    response = add_items_to_cart_service(data, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 105, in add_items_to_cart_service
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 500: Error al procesar el carrito en la base de datos.
+2025-05-02 15:52:20 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:52:20 - INFO - Este es un mensaje de INFO
+2025-05-02 15:52:20 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:52:20 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:52:20 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:52:28 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:52:28 - INFO - Este es un mensaje de INFO
+2025-05-02 15:52:28 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:52:28 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:52:28 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:52:33 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:52:33 - INFO - Este es un mensaje de INFO
+2025-05-02 15:52:33 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:52:33 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:52:33 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:52:37 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:52:37 - INFO - Este es un mensaje de INFO
+2025-05-02 15:52:37 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:52:37 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:52:37 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:52:42 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:52:42 - INFO - Este es un mensaje de INFO
+2025-05-02 15:52:42 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:52:42 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:52:42 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:53:03 - ERROR - 🛑 Error en la base de datos al manejar el carrito: (mysql.connector.errors.ProgrammingError) Failed processing pyformat-parameters; Python 'uuid' cannot be converted to a MySQL type
+[SQL: INSERT INTO cart (session_id, quantity, created_at) VALUES (%(session_id)s, %(quantity)s, %(created_at)s)]
+[parameters: {'session_id': UUID('3fa85f64-5717-4562-b3fc-2c963f66afa6'), 'quantity': 0, 'created_at': datetime.datetime(2025, 5, 2, 15, 53, 3, 277524)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-05-02 15:53:03 - ERROR - 💥 Error al agregar items al carrito
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 285, in _process_params_dict
+    conv = to_mysql(conv)
+           ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/conversion.py", line 246, in to_mysql
+    raise TypeError(
+TypeError: Python 'uuid' cannot be converted to a MySQL type
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 389, in execute
+    stmt = _bytestr_format_dict(stmt, self._process_params_dict(params))
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 291, in _process_params_dict
+    raise ProgrammingError(
+mysql.connector.errors.ProgrammingError: Failed processing pyformat-parameters; Python 'uuid' cannot be converted to a MySQL type
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 55, in add_items_to_cart_service
+    db.flush()  # Para obtener el ID generado
+    ^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4353, in flush
+    self._flush(objects)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4488, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4449, in _flush
+    flush_context.execute()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/sql/elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 389, in execute
+    stmt = _bytestr_format_dict(stmt, self._process_params_dict(params))
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 291, in _process_params_dict
+    raise ProgrammingError(
+sqlalchemy.exc.ProgrammingError: (mysql.connector.errors.ProgrammingError) Failed processing pyformat-parameters; Python 'uuid' cannot be converted to a MySQL type
+[SQL: INSERT INTO cart (session_id, quantity, created_at) VALUES (%(session_id)s, %(quantity)s, %(created_at)s)]
+[parameters: {'session_id': UUID('3fa85f64-5717-4562-b3fc-2c963f66afa6'), 'quantity': 0, 'created_at': datetime.datetime(2025, 5, 2, 15, 53, 3, 277524)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 23, in add_items_to_cart
+    response = add_items_to_cart_service(data, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 105, in add_items_to_cart_service
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 500: Error al procesar el carrito en la base de datos.
+2025-05-02 15:53:17 - ERROR - 🛑 Error en la base de datos al manejar el carrito: (mysql.connector.errors.ProgrammingError) Failed processing pyformat-parameters; Python 'uuid' cannot be converted to a MySQL type
+[SQL: INSERT INTO cart (session_id, quantity, created_at) VALUES (%(session_id)s, %(quantity)s, %(created_at)s)]
+[parameters: {'session_id': UUID('3fa85f64-5717-4562-b3fc-2c963f66afa6'), 'quantity': 0, 'created_at': datetime.datetime(2025, 5, 2, 15, 53, 17, 60905)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-05-02 15:53:17 - ERROR - 💥 Error al agregar items al carrito
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 285, in _process_params_dict
+    conv = to_mysql(conv)
+           ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/conversion.py", line 246, in to_mysql
+    raise TypeError(
+TypeError: Python 'uuid' cannot be converted to a MySQL type
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 389, in execute
+    stmt = _bytestr_format_dict(stmt, self._process_params_dict(params))
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 291, in _process_params_dict
+    raise ProgrammingError(
+mysql.connector.errors.ProgrammingError: Failed processing pyformat-parameters; Python 'uuid' cannot be converted to a MySQL type
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 55, in add_items_to_cart_service
+    db.flush()  # Para obtener el ID generado
+    ^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4353, in flush
+    self._flush(objects)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4488, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4449, in _flush
+    flush_context.execute()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/sql/elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 389, in execute
+    stmt = _bytestr_format_dict(stmt, self._process_params_dict(params))
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 291, in _process_params_dict
+    raise ProgrammingError(
+sqlalchemy.exc.ProgrammingError: (mysql.connector.errors.ProgrammingError) Failed processing pyformat-parameters; Python 'uuid' cannot be converted to a MySQL type
+[SQL: INSERT INTO cart (session_id, quantity, created_at) VALUES (%(session_id)s, %(quantity)s, %(created_at)s)]
+[parameters: {'session_id': UUID('3fa85f64-5717-4562-b3fc-2c963f66afa6'), 'quantity': 0, 'created_at': datetime.datetime(2025, 5, 2, 15, 53, 17, 60905)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 23, in add_items_to_cart
+    response = add_items_to_cart_service(data, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 105, in add_items_to_cart_service
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 500: Error al procesar el carrito en la base de datos.
+2025-05-02 15:54:14 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:54:14 - INFO - Este es un mensaje de INFO
+2025-05-02 15:54:14 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:54:14 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:54:14 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:54:20 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:54:20 - INFO - Este es un mensaje de INFO
+2025-05-02 15:54:20 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:54:20 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:54:20 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:54:24 - ERROR - 🛑 Error en la base de datos al manejar el carrito: (mysql.connector.errors.ProgrammingError) Failed processing pyformat-parameters; Python 'uuid' cannot be converted to a MySQL type
+[SQL: INSERT INTO cart (session_id, quantity, created_at) VALUES (%(session_id)s, %(quantity)s, %(created_at)s)]
+[parameters: {'session_id': UUID('3fa85f64-5717-4562-b3fc-2c963f66afa6'), 'quantity': 0, 'created_at': datetime.datetime(2025, 5, 2, 15, 54, 24, 799652)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-05-02 15:54:24 - ERROR - 💥 Error al agregar items al carrito
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 285, in _process_params_dict
+    conv = to_mysql(conv)
+           ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/conversion.py", line 246, in to_mysql
+    raise TypeError(
+TypeError: Python 'uuid' cannot be converted to a MySQL type
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 389, in execute
+    stmt = _bytestr_format_dict(stmt, self._process_params_dict(params))
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 291, in _process_params_dict
+    raise ProgrammingError(
+mysql.connector.errors.ProgrammingError: Failed processing pyformat-parameters; Python 'uuid' cannot be converted to a MySQL type
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 55, in add_items_to_cart_service
+    db.flush()  # Para obtener el ID generado
+    ^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4353, in flush
+    self._flush(objects)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4488, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4449, in _flush
+    flush_context.execute()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/sql/elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 389, in execute
+    stmt = _bytestr_format_dict(stmt, self._process_params_dict(params))
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 291, in _process_params_dict
+    raise ProgrammingError(
+sqlalchemy.exc.ProgrammingError: (mysql.connector.errors.ProgrammingError) Failed processing pyformat-parameters; Python 'uuid' cannot be converted to a MySQL type
+[SQL: INSERT INTO cart (session_id, quantity, created_at) VALUES (%(session_id)s, %(quantity)s, %(created_at)s)]
+[parameters: {'session_id': UUID('3fa85f64-5717-4562-b3fc-2c963f66afa6'), 'quantity': 0, 'created_at': datetime.datetime(2025, 5, 2, 15, 54, 24, 799652)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 23, in add_items_to_cart
+    response = add_items_to_cart_service(data, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 105, in add_items_to_cart_service
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 500: Error al procesar el carrito en la base de datos.
+2025-05-02 15:55:22 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:55:22 - INFO - Este es un mensaje de INFO
+2025-05-02 15:55:22 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:55:22 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:55:22 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:55:28 - ERROR - 🛑 Error en la base de datos al manejar el carrito: (mysql.connector.errors.DataError) 1406 (22001): Data too long for column 'session_id' at row 1
+[SQL: INSERT INTO cart (session_id, quantity, created_at) VALUES (%(session_id)s, %(quantity)s, %(created_at)s)]
+[parameters: {'session_id': '3fa85f64-5717-4562-b3fc-2c963f66afa6', 'quantity': 0, 'created_at': datetime.datetime(2025, 5, 2, 15, 55, 28, 399294)}]
+(Background on this error at: https://sqlalche.me/e/20/9h9h)
+2025-05-02 15:55:28 - ERROR - 💥 Error al agregar items al carrito
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 416, in execute
+    self._connection.cmd_query(
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 937, in cmd_query
+    result = self._handle_result(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 703, in _handle_result
+    raise get_exception(packet)
+mysql.connector.errors.DataError: 1406 (22001): Data too long for column 'session_id' at row 1
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 55, in add_items_to_cart_service
+    db.flush()  # Para obtener el ID generado
+    ^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4353, in flush
+    self._flush(objects)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4488, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4449, in _flush
+    flush_context.execute()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/sql/elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 416, in execute
+    self._connection.cmd_query(
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 937, in cmd_query
+    result = self._handle_result(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 703, in _handle_result
+    raise get_exception(packet)
+sqlalchemy.exc.DataError: (mysql.connector.errors.DataError) 1406 (22001): Data too long for column 'session_id' at row 1
+[SQL: INSERT INTO cart (session_id, quantity, created_at) VALUES (%(session_id)s, %(quantity)s, %(created_at)s)]
+[parameters: {'session_id': '3fa85f64-5717-4562-b3fc-2c963f66afa6', 'quantity': 0, 'created_at': datetime.datetime(2025, 5, 2, 15, 55, 28, 399294)}]
+(Background on this error at: https://sqlalche.me/e/20/9h9h)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 23, in add_items_to_cart
+    response = add_items_to_cart_service(data, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 105, in add_items_to_cart_service
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 500: Error al procesar el carrito en la base de datos.
+2025-05-02 15:56:47 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:56:47 - INFO - Este es un mensaje de INFO
+2025-05-02 15:56:47 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:56:47 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:56:47 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:56:51 - ERROR - 🛑 Error en la base de datos al manejar el carrito: (mysql.connector.errors.DataError) 1406 (22001): Data too long for column 'session_id' at row 1
+[SQL: INSERT INTO cart (session_id, quantity, created_at) VALUES (%(session_id)s, %(quantity)s, %(created_at)s)]
+[parameters: {'session_id': '3fa85f64-5717-4562-b3fc-2c963f66afa6', 'quantity': 0, 'created_at': datetime.datetime(2025, 5, 2, 15, 56, 51, 175373)}]
+(Background on this error at: https://sqlalche.me/e/20/9h9h)
+2025-05-02 15:56:51 - ERROR - 💥 Error al agregar items al carrito
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 416, in execute
+    self._connection.cmd_query(
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 937, in cmd_query
+    result = self._handle_result(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 703, in _handle_result
+    raise get_exception(packet)
+mysql.connector.errors.DataError: 1406 (22001): Data too long for column 'session_id' at row 1
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 55, in add_items_to_cart_service
+    db.flush()  # Para obtener el ID generado
+    ^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4353, in flush
+    self._flush(objects)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4488, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4449, in _flush
+    flush_context.execute()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/sql/elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 416, in execute
+    self._connection.cmd_query(
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 937, in cmd_query
+    result = self._handle_result(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 703, in _handle_result
+    raise get_exception(packet)
+sqlalchemy.exc.DataError: (mysql.connector.errors.DataError) 1406 (22001): Data too long for column 'session_id' at row 1
+[SQL: INSERT INTO cart (session_id, quantity, created_at) VALUES (%(session_id)s, %(quantity)s, %(created_at)s)]
+[parameters: {'session_id': '3fa85f64-5717-4562-b3fc-2c963f66afa6', 'quantity': 0, 'created_at': datetime.datetime(2025, 5, 2, 15, 56, 51, 175373)}]
+(Background on this error at: https://sqlalche.me/e/20/9h9h)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 23, in add_items_to_cart
+    response = add_items_to_cart_service(data, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 105, in add_items_to_cart_service
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 500: Error al procesar el carrito en la base de datos.
+2025-05-02 15:57:08 - ERROR - 🛑 Error en la base de datos al manejar el carrito: (mysql.connector.errors.DataError) 1406 (22001): Data too long for column 'session_id' at row 1
+[SQL: INSERT INTO cart (session_id, quantity, created_at) VALUES (%(session_id)s, %(quantity)s, %(created_at)s)]
+[parameters: {'session_id': '3fa85f64-5717-4562-b3fc-2c963f66afa6', 'quantity': 0, 'created_at': datetime.datetime(2025, 5, 2, 15, 57, 8, 540571)}]
+(Background on this error at: https://sqlalche.me/e/20/9h9h)
+2025-05-02 15:57:08 - ERROR - 💥 Error al agregar items al carrito
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 416, in execute
+    self._connection.cmd_query(
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 937, in cmd_query
+    result = self._handle_result(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 703, in _handle_result
+    raise get_exception(packet)
+mysql.connector.errors.DataError: 1406 (22001): Data too long for column 'session_id' at row 1
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 55, in add_items_to_cart_service
+    db.flush()  # Para obtener el ID generado
+    ^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4353, in flush
+    self._flush(objects)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4488, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4449, in _flush
+    flush_context.execute()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/sql/elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 416, in execute
+    self._connection.cmd_query(
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 937, in cmd_query
+    result = self._handle_result(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 703, in _handle_result
+    raise get_exception(packet)
+sqlalchemy.exc.DataError: (mysql.connector.errors.DataError) 1406 (22001): Data too long for column 'session_id' at row 1
+[SQL: INSERT INTO cart (session_id, quantity, created_at) VALUES (%(session_id)s, %(quantity)s, %(created_at)s)]
+[parameters: {'session_id': '3fa85f64-5717-4562-b3fc-2c963f66afa6', 'quantity': 0, 'created_at': datetime.datetime(2025, 5, 2, 15, 57, 8, 540571)}]
+(Background on this error at: https://sqlalche.me/e/20/9h9h)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 23, in add_items_to_cart
+    response = add_items_to_cart_service(data, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 105, in add_items_to_cart_service
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 500: Error al procesar el carrito en la base de datos.
+2025-05-02 15:57:50 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:57:50 - INFO - Este es un mensaje de INFO
+2025-05-02 15:57:50 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:57:50 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:57:50 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:58:05 - ERROR - 🛑 Error en la base de datos al manejar el carrito: (mysql.connector.errors.DataError) 1406 (22001): Data too long for column 'session_id' at row 1
+[SQL: INSERT INTO cart (session_id, quantity, created_at) VALUES (%(session_id)s, %(quantity)s, %(created_at)s)]
+[parameters: {'session_id': '3fa85f64-5717-4562-b3fc-2c963f66afa6', 'quantity': 0, 'created_at': datetime.datetime(2025, 5, 2, 15, 58, 5, 523582)}]
+(Background on this error at: https://sqlalche.me/e/20/9h9h)
+2025-05-02 15:58:05 - ERROR - 💥 Error al agregar items al carrito
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 416, in execute
+    self._connection.cmd_query(
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 937, in cmd_query
+    result = self._handle_result(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 703, in _handle_result
+    raise get_exception(packet)
+mysql.connector.errors.DataError: 1406 (22001): Data too long for column 'session_id' at row 1
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 55, in add_items_to_cart_service
+    db.flush()  # Para obtener el ID generado
+    ^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4353, in flush
+    self._flush(objects)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4488, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4449, in _flush
+    flush_context.execute()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/sql/elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 416, in execute
+    self._connection.cmd_query(
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 937, in cmd_query
+    result = self._handle_result(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 703, in _handle_result
+    raise get_exception(packet)
+sqlalchemy.exc.DataError: (mysql.connector.errors.DataError) 1406 (22001): Data too long for column 'session_id' at row 1
+[SQL: INSERT INTO cart (session_id, quantity, created_at) VALUES (%(session_id)s, %(quantity)s, %(created_at)s)]
+[parameters: {'session_id': '3fa85f64-5717-4562-b3fc-2c963f66afa6', 'quantity': 0, 'created_at': datetime.datetime(2025, 5, 2, 15, 58, 5, 523582)}]
+(Background on this error at: https://sqlalche.me/e/20/9h9h)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 23, in add_items_to_cart
+    response = add_items_to_cart_service(data, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 105, in add_items_to_cart_service
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 500: Error al procesar el carrito en la base de datos.
+2025-05-02 15:59:19 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 15:59:19 - INFO - Este es un mensaje de INFO
+2025-05-02 15:59:19 - WARNING - Este es un mensaje de WARNING
+2025-05-02 15:59:19 - ERROR - Este es un mensaje de ERROR
+2025-05-02 15:59:19 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 15:59:29 - ERROR - 🛑 Error en la base de datos al manejar el carrito: (mysql.connector.errors.DataError) 1406 (22001): Data too long for column 'session_id' at row 1
+[SQL: INSERT INTO cart (session_id, quantity, created_at) VALUES (%(session_id)s, %(quantity)s, %(created_at)s)]
+[parameters: {'session_id': '3fa85f64-5717-4562-b3fc-2c963f66afa6', 'quantity': 0, 'created_at': datetime.datetime(2025, 5, 2, 15, 59, 29, 26712)}]
+(Background on this error at: https://sqlalche.me/e/20/9h9h)
+2025-05-02 15:59:29 - ERROR - 💥 Error al agregar items al carrito
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 416, in execute
+    self._connection.cmd_query(
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 937, in cmd_query
+    result = self._handle_result(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 703, in _handle_result
+    raise get_exception(packet)
+mysql.connector.errors.DataError: 1406 (22001): Data too long for column 'session_id' at row 1
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 55, in add_items_to_cart_service
+    db.flush()  # Para obtener el ID generado
+    ^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4353, in flush
+    self._flush(objects)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4488, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4449, in _flush
+    flush_context.execute()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/sql/elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 416, in execute
+    self._connection.cmd_query(
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 937, in cmd_query
+    result = self._handle_result(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 703, in _handle_result
+    raise get_exception(packet)
+sqlalchemy.exc.DataError: (mysql.connector.errors.DataError) 1406 (22001): Data too long for column 'session_id' at row 1
+[SQL: INSERT INTO cart (session_id, quantity, created_at) VALUES (%(session_id)s, %(quantity)s, %(created_at)s)]
+[parameters: {'session_id': '3fa85f64-5717-4562-b3fc-2c963f66afa6', 'quantity': 0, 'created_at': datetime.datetime(2025, 5, 2, 15, 59, 29, 26712)}]
+(Background on this error at: https://sqlalche.me/e/20/9h9h)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 23, in add_items_to_cart
+    response = add_items_to_cart_service(data, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 105, in add_items_to_cart_service
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 500: Error al procesar el carrito en la base de datos.
+2025-05-02 15:59:45 - ERROR - 🛑 Error en la base de datos al manejar el carrito: (mysql.connector.errors.DataError) 1406 (22001): Data too long for column 'session_id' at row 1
+[SQL: INSERT INTO cart (session_id, quantity, created_at) VALUES (%(session_id)s, %(quantity)s, %(created_at)s)]
+[parameters: {'session_id': '3fa85f64-5717-4562-b3fc-2c963f66afa6', 'quantity': 0, 'created_at': datetime.datetime(2025, 5, 2, 15, 59, 45, 655586)}]
+(Background on this error at: https://sqlalche.me/e/20/9h9h)
+2025-05-02 15:59:45 - ERROR - 💥 Error al agregar items al carrito
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 416, in execute
+    self._connection.cmd_query(
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 937, in cmd_query
+    result = self._handle_result(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 703, in _handle_result
+    raise get_exception(packet)
+mysql.connector.errors.DataError: 1406 (22001): Data too long for column 'session_id' at row 1
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 55, in add_items_to_cart_service
+    db.flush()  # Para obtener el ID generado
+    ^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4353, in flush
+    self._flush(objects)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4488, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4449, in _flush
+    flush_context.execute()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/sql/elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 416, in execute
+    self._connection.cmd_query(
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 937, in cmd_query
+    result = self._handle_result(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 703, in _handle_result
+    raise get_exception(packet)
+sqlalchemy.exc.DataError: (mysql.connector.errors.DataError) 1406 (22001): Data too long for column 'session_id' at row 1
+[SQL: INSERT INTO cart (session_id, quantity, created_at) VALUES (%(session_id)s, %(quantity)s, %(created_at)s)]
+[parameters: {'session_id': '3fa85f64-5717-4562-b3fc-2c963f66afa6', 'quantity': 0, 'created_at': datetime.datetime(2025, 5, 2, 15, 59, 45, 655586)}]
+(Background on this error at: https://sqlalche.me/e/20/9h9h)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 23, in add_items_to_cart
+    response = add_items_to_cart_service(data, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 105, in add_items_to_cart_service
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 500: Error al procesar el carrito en la base de datos.
+2025-05-02 16:02:08 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:02:08 - INFO - Este es un mensaje de INFO
+2025-05-02 16:02:08 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:02:08 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:02:08 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:03:36 - INFO - ✅ Producto creado exitosamente: name='Pizza' created_at=datetime.datetime(2025, 5, 2, 16, 3, 36) id=1
+2025-05-02 16:04:58 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:04:58 - INFO - Este es un mensaje de INFO
+2025-05-02 16:04:58 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:04:58 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:04:58 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:05:18 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:05:18 - INFO - Este es un mensaje de INFO
+2025-05-02 16:05:18 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:05:18 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:05:18 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:05:24 - INFO - 📎 Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1746201983/fastapi_uploads/c9euiqwdhqjnbuixhqgv.png
+2025-05-02 16:05:24 - INFO - ✅ Producto creado exitosamente: name='Pizza napolitana' id=1 price=Decimal('19.99') category_id=1 created_at=datetime.datetime(2025, 5, 2, 16, 5, 24) description='Deliciosa pizza con tomate y albahaca' url='https://res.cloudinary.com/dfbwppg1w/image/upload/v1746201983/fastapi_uploads/c9euiqwdhqjnbuixhqgv.png' active=True
+2025-05-02 16:05:57 - INFO - ✅ Carrito creado con session_id: 3fa85f64-5717-4562-b3fc-2c963f66afa6, ID interno: 1
+2025-05-02 16:05:57 - INFO - ✅ Se agregaron items al carrito: {'message': 'Items added successfully to cart', 'cart_id': 1, 'session_id': '3fa85f64-5717-4562-b3fc-2c963f66afa6', 'total_amount': 39.98}

@@ -6,6 +6,7 @@ from app.core.logger_config import logger
 from fastapi import APIRouter, status, Depends, HTTPException, File, Form, Path
 from sqlmodel import Session
 from typing import List
+from uuid import UUID
 
 
 
@@ -46,7 +47,7 @@ def cart_get_all(session: Session = Depends(get_session)):
     return response
 
 @router.get("/{cart_id}", status_code=status.HTTP_200_OK)
-def get_cart_by_id(cart_id: int, session: Session = Depends(get_session)):
+def get_cart_by_id(cart_id: UUID, session: Session = Depends(get_session)):
     try:
         response = cart_get_by_id_service(cart_id, session)
         return response
