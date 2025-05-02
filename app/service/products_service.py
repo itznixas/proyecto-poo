@@ -8,10 +8,7 @@ from app.models.categories_models import Categories
 from app.service.upload_imagen_service import upload_file_cloud
 from app.schemas.products_schemas import ProductsCreatedSchemas, ProductsGetAllSchemas, ProductSearchSchemas, ProductResponseSchemas
 from app.schemas.categories_schemas import CategoriesSearchSchemas
-from app.utils.validator.validator_products import validate_name
 from app.core.logger_config import logger 
-from app.utils.response_handler import ResponseHandler  
-from app.utils.docs.products_docs import generate_product_doc, get_product_by_id_docs, get_all_products_docs
 
 
 def products_create_service(data: ProductsCreatedSchemas, file: UploadFile, session: Session):

@@ -35,7 +35,7 @@ class ProductResponseSchemas(BaseModel):
     price: Decimal = Field(...)
     url: str
     category_id: int 
-     
+    created_at: datetime
     model_config = {
         "from_attributes": True
     }

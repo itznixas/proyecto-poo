@@ -895,3 +895,101 @@ TypeError: object of type 'Products' has no len()
 2025-05-02 05:04:01 - ERROR - Este es un mensaje de ERROR
 2025-05-02 05:04:01 - CRITICAL - Este es un mensaje de CRITICAL
 2025-05-02 05:04:11 - INFO - ✅ Producto obtenido exitosamente: ID 2 - Helados de Chcolates
+2025-05-02 05:10:54 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 05:10:54 - INFO - Este es un mensaje de INFO
+2025-05-02 05:10:54 - WARNING - Este es un mensaje de WARNING
+2025-05-02 05:10:54 - ERROR - Este es un mensaje de ERROR
+2025-05-02 05:10:54 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 05:11:11 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 05:11:11 - INFO - Este es un mensaje de INFO
+2025-05-02 05:11:11 - WARNING - Este es un mensaje de WARNING
+2025-05-02 05:11:11 - ERROR - Este es un mensaje de ERROR
+2025-05-02 05:11:11 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 05:11:30 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 05:11:30 - INFO - Este es un mensaje de INFO
+2025-05-02 05:11:30 - WARNING - Este es un mensaje de WARNING
+2025-05-02 05:11:30 - ERROR - Este es un mensaje de ERROR
+2025-05-02 05:11:30 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 05:13:52 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 05:13:52 - INFO - Este es un mensaje de INFO
+2025-05-02 05:13:52 - WARNING - Este es un mensaje de WARNING
+2025-05-02 05:13:52 - ERROR - Este es un mensaje de ERROR
+2025-05-02 05:13:52 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 05:14:00 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 05:14:00 - INFO - Este es un mensaje de INFO
+2025-05-02 05:14:00 - WARNING - Este es un mensaje de WARNING
+2025-05-02 05:14:00 - ERROR - Este es un mensaje de ERROR
+2025-05-02 05:14:00 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 05:14:09 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 05:14:09 - INFO - Este es un mensaje de INFO
+2025-05-02 05:14:09 - WARNING - Este es un mensaje de WARNING
+2025-05-02 05:14:09 - ERROR - Este es un mensaje de ERROR
+2025-05-02 05:14:09 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 05:14:18 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 05:14:18 - INFO - Este es un mensaje de INFO
+2025-05-02 05:14:18 - WARNING - Este es un mensaje de WARNING
+2025-05-02 05:14:18 - ERROR - Este es un mensaje de ERROR
+2025-05-02 05:14:18 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 05:15:02 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 05:15:02 - INFO - Este es un mensaje de INFO
+2025-05-02 05:15:02 - WARNING - Este es un mensaje de WARNING
+2025-05-02 05:15:02 - ERROR - Este es un mensaje de ERROR
+2025-05-02 05:15:02 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 05:15:30 - INFO - 📎 Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1746162990/fastapi_uploads/crh7qrfqjnlwgkkd3onc.png
+2025-05-02 05:15:30 - INFO - ✅ Producto creado exitosamente: description='Deliciosa pizza con tomate y albahaca' price=Decimal('19.99') url='https://res.cloudinary.com/dfbwppg1w/image/upload/v1746162990/fastapi_uploads/crh7qrfqjnlwgkkd3onc.png' active=True name='Pizza s' id=17 category_id=1 created_at=datetime.datetime(2025, 5, 2, 5, 15, 31)
+2025-05-02 05:16:30 - INFO - 📎 Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1746163049/fastapi_uploads/kx04jxl6zcn4qgzztktj.png
+2025-05-02 05:16:30 - INFO - ✅ Producto creado exitosamente: description='Deliciosa pizza con tomate y albahaca' price=Decimal('19.99') url='https://res.cloudinary.com/dfbwppg1w/image/upload/v1746163049/fastapi_uploads/kx04jxl6zcn4qgzztktj.png' active=True name='Pizza ss' id=18 category_id=1 created_at=datetime.datetime(2025, 5, 2, 5, 16, 30)
+2025-05-02 05:18:42 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 05:18:42 - INFO - Este es un mensaje de INFO
+2025-05-02 05:18:42 - WARNING - Este es un mensaje de WARNING
+2025-05-02 05:18:42 - ERROR - Este es un mensaje de ERROR
+2025-05-02 05:18:42 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 05:19:08 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 05:19:08 - INFO - Este es un mensaje de INFO
+2025-05-02 05:19:08 - WARNING - Este es un mensaje de WARNING
+2025-05-02 05:19:08 - ERROR - Este es un mensaje de ERROR
+2025-05-02 05:19:08 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 05:19:26 - INFO - 📎 Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1746163226/fastapi_uploads/mmbpfhpu0xpj3espicir.png
+2025-05-02 05:19:26 - INFO - ✅ Producto creado exitosamente: description='Deliciosa pizza con tomate y albahaca' price=Decimal('19.99') url='https://res.cloudinary.com/dfbwppg1w/image/upload/v1746163226/fastapi_uploads/mmbpfhpu0xpj3espicir.png' active=True name='Pizza ssjj' id=19 category_id=1 created_at=datetime.datetime(2025, 5, 2, 5, 19, 27)
+2025-05-02 05:20:27 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 05:20:27 - INFO - Este es un mensaje de INFO
+2025-05-02 05:20:27 - WARNING - Este es un mensaje de WARNING
+2025-05-02 05:20:27 - ERROR - Este es un mensaje de ERROR
+2025-05-02 05:20:27 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 05:20:49 - INFO - 📎 Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1746163309/fastapi_uploads/vyljyojyyba3s8utvwpe.png
+2025-05-02 05:20:49 - INFO - ✅ Producto creado exitosamente: name='Pizza ssjjs' id=20 category_id=1 created_at=datetime.datetime(2025, 5, 2, 5, 20, 50) description='Deliciosa pizza con tomate y albahaca' price=Decimal('19.99') url='https://res.cloudinary.com/dfbwppg1w/image/upload/v1746163309/fastapi_uploads/vyljyojyyba3s8utvwpe.png' active=True
+2025-05-02 05:21:13 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 05:21:13 - INFO - Este es un mensaje de INFO
+2025-05-02 05:21:13 - WARNING - Este es un mensaje de WARNING
+2025-05-02 05:21:13 - ERROR - Este es un mensaje de ERROR
+2025-05-02 05:21:13 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 05:21:22 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 05:21:22 - INFO - Este es un mensaje de INFO
+2025-05-02 05:21:22 - WARNING - Este es un mensaje de WARNING
+2025-05-02 05:21:22 - ERROR - Este es un mensaje de ERROR
+2025-05-02 05:21:22 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 05:21:50 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 05:21:50 - INFO - Este es un mensaje de INFO
+2025-05-02 05:21:50 - WARNING - Este es un mensaje de WARNING
+2025-05-02 05:21:50 - ERROR - Este es un mensaje de ERROR
+2025-05-02 05:21:50 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 05:21:58 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 05:21:58 - INFO - Este es un mensaje de INFO
+2025-05-02 05:21:58 - WARNING - Este es un mensaje de WARNING
+2025-05-02 05:21:58 - ERROR - Este es un mensaje de ERROR
+2025-05-02 05:21:58 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 05:22:04 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 05:22:04 - INFO - Este es un mensaje de INFO
+2025-05-02 05:22:04 - WARNING - Este es un mensaje de WARNING
+2025-05-02 05:22:04 - ERROR - Este es un mensaje de ERROR
+2025-05-02 05:22:04 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 05:22:16 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 05:22:16 - INFO - Este es un mensaje de INFO
+2025-05-02 05:22:16 - WARNING - Este es un mensaje de WARNING
+2025-05-02 05:22:16 - ERROR - Este es un mensaje de ERROR
+2025-05-02 05:22:16 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 05:22:46 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 05:22:46 - INFO - Este es un mensaje de INFO
+2025-05-02 05:22:46 - WARNING - Este es un mensaje de WARNING
+2025-05-02 05:22:46 - ERROR - Este es un mensaje de ERROR
+2025-05-02 05:22:46 - CRITICAL - Este es un mensaje de CRITICAL
