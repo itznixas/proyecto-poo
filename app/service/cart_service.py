@@ -1,6 +1,6 @@
 from app.database.database_connect import get_session
 from app.core.logger_config import logger 
-from app.schemas.cart_schemas import CartCreate, CartItemsAddSchema, CartItemSearchSchemas, CartSearchSchemas, CartUpdateSchemas
+from app.schemas.cart_schemas import CartCreate,CartAddSchema ,CartItemSearchSchemas, CartSearchSchemas, CartUpdateSchemas
 from app.models.cart_models import Cart
 from app.models.products_models import Products
 from app.models.cart_item_models import CartItem
@@ -12,7 +12,8 @@ from typing import List
 from decimal import Decimal 
 from sqlalchemy.orm import selectinload
 
-async def create_cart_service(data: CartCreate,  session: Session): 
+
+def create_cart_service(data: CartCreate,  session: Session): 
     existing_cart = session.query(Cart).filter(Cart.session_id == data.session_id).first()
     
     if existing_cart:
@@ -37,12 +38,12 @@ async def create_cart_service(data: CartCreate,  session: Session):
 
 
 
-async def add_items_to_cart_service(cart_id: CartSearchSchemas, data: CartItemsAddSchema, db: Session):
-    cart = db.query(Cart).filter(Cart.id == cart_id).first()
+def add_items_to_cart_service(data: CartAddSchema, db: Session):
+    cart = db.query(Cart).filter(Cart.id == data.id).first()
     if not cart:
-        raise HTTPException(status_code=404, detail=f"Cart with ID {cart_id} not found")
+        raise HTTPException(status_code=404, detail=f"Cart with ID {data.id} not found")
 
-    total_added = Decimal("0.0")  # Usamos Decimal para precisión
+    total_added = Decimal("0.0")
 
     for item in data.cart_items:
         product = db.query(Products).filter(Products.id == item.product_id).first()
@@ -52,7 +53,7 @@ async def add_items_to_cart_service(cart_id: CartSearchSchemas, data: CartItemsA
         subtotal = Decimal(item.quantity) * product.price
 
         existing_item = db.query(CartItem).filter(
-            CartItem.cart_id == cart_id,
+            CartItem.cart_id == data.id,
             CartItem.product_id == item.product_id
         ).first()
 
@@ -61,7 +62,7 @@ async def add_items_to_cart_service(cart_id: CartSearchSchemas, data: CartItemsA
             existing_item.subtotal += subtotal
         else:
             new_item = CartItem(
-                cart_id=cart_id,
+                cart_id=data.id,
                 product_id=item.product_id,
                 quantity=item.quantity,
                 subtotal=subtotal,
@@ -71,16 +72,17 @@ async def add_items_to_cart_service(cart_id: CartSearchSchemas, data: CartItemsA
 
         total_added += subtotal
 
-    # Actualizamos la cantidad de productos en el carrito
-    cart.quantity = sum(item.quantity for item in cart.cart_items)
+    # Recalcular cantidad total en el carrito
+    cart_items = db.query(CartItem).filter(CartItem.cart_id == data.id).all()
+    cart.quantity = sum(item.quantity for item in cart_items)
 
     db.commit()
-    db.refresh(cart) 
+    db.refresh(cart)
 
     return {
         "message": "Items added successfully to cart",
         "cart_id": cart.id,
-        "total_amount": total_added  # Calculamos el total dinámicamente
+        "total_amount": float(total_added)
     }
 
 
@@ -177,4 +179,4 @@ async def cart_update_service(cart_id: CartSearchSchemas,cart_update: CartUpdate
     return {
         "message": "Cart updated successfully",
         "total_items": quantity
-    }
+    }  

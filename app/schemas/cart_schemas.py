@@ -56,7 +56,8 @@ class CartItemAddSchema(BaseModel):
     product_id: int
     quantity: int
 
-class CartItemsAddSchema(BaseModel):
+class CartAddSchema(BaseModel):
+    id: int 
     cart_items: List[CartItemAddSchema]
 
 

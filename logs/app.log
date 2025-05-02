@@ -1294,3 +1294,642 @@ TypeError: object of type 'Products' has no len()
 2025-05-02 05:49:16 - WARNING - Este es un mensaje de WARNING
 2025-05-02 05:49:16 - ERROR - Este es un mensaje de ERROR
 2025-05-02 05:49:16 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:02:25 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:02:25 - INFO - Este es un mensaje de INFO
+2025-05-02 06:02:25 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:02:25 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:02:25 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:02:36 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:02:36 - INFO - Este es un mensaje de INFO
+2025-05-02 06:02:36 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:02:36 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:02:36 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:02:49 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:02:49 - INFO - Este es un mensaje de INFO
+2025-05-02 06:02:49 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:02:49 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:02:49 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:02:56 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:02:56 - INFO - Este es un mensaje de INFO
+2025-05-02 06:02:56 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:02:56 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:02:56 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:03:06 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:03:06 - INFO - Este es un mensaje de INFO
+2025-05-02 06:03:06 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:03:06 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:03:06 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:04:15 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:04:15 - INFO - Este es un mensaje de INFO
+2025-05-02 06:04:15 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:04:15 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:04:15 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:04:23 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:04:23 - INFO - Este es un mensaje de INFO
+2025-05-02 06:04:23 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:04:23 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:04:23 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:04:34 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:04:34 - INFO - Este es un mensaje de INFO
+2025-05-02 06:04:34 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:04:34 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:04:34 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:04:45 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:04:45 - INFO - Este es un mensaje de INFO
+2025-05-02 06:04:45 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:04:45 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:04:45 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:04:52 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:04:52 - INFO - Este es un mensaje de INFO
+2025-05-02 06:04:52 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:04:52 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:04:52 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:05:05 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:05:05 - INFO - Este es un mensaje de INFO
+2025-05-02 06:05:05 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:05:05 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:05:05 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:06:25 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:06:25 - INFO - Este es un mensaje de INFO
+2025-05-02 06:06:25 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:06:25 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:06:25 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:06:30 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:06:30 - INFO - Este es un mensaje de INFO
+2025-05-02 06:06:30 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:06:30 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:06:30 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:07:17 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:07:17 - INFO - Este es un mensaje de INFO
+2025-05-02 06:07:17 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:07:17 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:07:17 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:07:28 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:07:28 - INFO - Este es un mensaje de INFO
+2025-05-02 06:07:28 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:07:28 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:07:28 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:07:34 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:07:34 - INFO - Este es un mensaje de INFO
+2025-05-02 06:07:34 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:07:34 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:07:34 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:07:41 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:07:41 - INFO - Este es un mensaje de INFO
+2025-05-02 06:07:41 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:07:41 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:07:41 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:07:50 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:07:50 - INFO - Este es un mensaje de INFO
+2025-05-02 06:07:50 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:07:50 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:07:50 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:10:24 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:10:24 - INFO - Este es un mensaje de INFO
+2025-05-02 06:10:24 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:10:25 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:10:25 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:10:33 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:10:33 - INFO - Este es un mensaje de INFO
+2025-05-02 06:10:33 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:10:33 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:10:33 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:10:40 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:10:40 - INFO - Este es un mensaje de INFO
+2025-05-02 06:10:40 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:10:40 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:10:40 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:10:46 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:10:46 - INFO - Este es un mensaje de INFO
+2025-05-02 06:10:46 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:10:46 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:10:46 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:11:00 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:11:00 - INFO - Este es un mensaje de INFO
+2025-05-02 06:11:00 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:11:00 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:11:00 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:11:11 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:11:11 - INFO - Este es un mensaje de INFO
+2025-05-02 06:11:11 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:11:11 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:11:11 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:11:25 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:11:25 - INFO - Este es un mensaje de INFO
+2025-05-02 06:11:25 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:11:25 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:11:25 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:11:30 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:11:30 - INFO - Este es un mensaje de INFO
+2025-05-02 06:11:30 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:11:30 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:11:30 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:12:20 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:12:20 - INFO - Este es un mensaje de INFO
+2025-05-02 06:12:20 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:12:20 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:12:20 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:18:56 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:18:56 - INFO - Este es un mensaje de INFO
+2025-05-02 06:18:56 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:18:56 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:18:56 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:19:37 - INFO - ✅ Se agrego un item al carro: {'message': 'Items added successfully to cart', 'cart_id': 2, 'total_amount': Decimal('75.00')}
+2025-05-02 06:22:24 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:22:24 - INFO - Este es un mensaje de INFO
+2025-05-02 06:22:24 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:22:24 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:22:24 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:22:33 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:22:33 - INFO - Este es un mensaje de INFO
+2025-05-02 06:22:33 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:22:33 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:22:33 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:22:39 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:22:39 - INFO - Este es un mensaje de INFO
+2025-05-02 06:22:39 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:22:39 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:22:40 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:22:55 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:22:55 - INFO - Este es un mensaje de INFO
+2025-05-02 06:22:55 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:22:55 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:22:55 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:26:39 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:26:39 - INFO - Este es un mensaje de INFO
+2025-05-02 06:26:39 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:26:39 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:26:39 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:26:51 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:26:51 - INFO - Este es un mensaje de INFO
+2025-05-02 06:26:51 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:26:51 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:26:51 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:34:51 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:34:51 - INFO - Este es un mensaje de INFO
+2025-05-02 06:34:51 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:34:51 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:34:51 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:35:16 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:35:16 - INFO - Este es un mensaje de INFO
+2025-05-02 06:35:16 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:35:16 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:35:16 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:35:22 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:35:22 - INFO - Este es un mensaje de INFO
+2025-05-02 06:35:22 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:35:22 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:35:22 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:35:29 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:35:29 - INFO - Este es un mensaje de INFO
+2025-05-02 06:35:29 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:35:29 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:35:29 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:36:00 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:36:00 - INFO - Este es un mensaje de INFO
+2025-05-02 06:36:00 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:36:00 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:36:00 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:38:26 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:38:26 - INFO - Este es un mensaje de INFO
+2025-05-02 06:38:26 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:38:26 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:38:26 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:38:52 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:38:52 - INFO - Este es un mensaje de INFO
+2025-05-02 06:38:52 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:38:52 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:38:52 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:39:25 - ERROR - 💥 Error al agregar items al carrito
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 22, in add_items_to_cart
+    response = add_items_to_cart_service(data, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 42, in add_items_to_cart_service
+    cart = db.query(Cart).filter(Cart.id == data.cart_id).first()
+                                            ^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/pydantic/main.py", line 984, in __getattr__
+    raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+AttributeError: 'CartItemsAddSchema' object has no attribute 'cart_id'
+2025-05-02 06:40:30 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:40:30 - INFO - Este es un mensaje de INFO
+2025-05-02 06:40:30 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:40:30 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:40:30 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:40:36 - ERROR - 💥 Error al agregar items al carrito
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 22, in add_items_to_cart
+    response = add_items_to_cart_service(data, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 42, in add_items_to_cart_service
+    cart = db.query(Cart).filter(Cart.id == data.id).first()
+                                            ^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/pydantic/main.py", line 984, in __getattr__
+    raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+AttributeError: 'CartItemsAddSchema' object has no attribute 'id'
+2025-05-02 06:41:06 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:41:06 - INFO - Este es un mensaje de INFO
+2025-05-02 06:41:06 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:41:06 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:41:06 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:41:15 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:41:15 - INFO - Este es un mensaje de INFO
+2025-05-02 06:41:15 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:41:15 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:41:15 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:43:05 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:43:05 - INFO - Este es un mensaje de INFO
+2025-05-02 06:43:05 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:43:05 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:43:05 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:43:15 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:43:15 - INFO - Este es un mensaje de INFO
+2025-05-02 06:43:15 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:43:15 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:43:15 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:45:24 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:45:24 - INFO - Este es un mensaje de INFO
+2025-05-02 06:45:24 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:45:24 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:45:24 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:45:55 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:45:55 - INFO - Este es un mensaje de INFO
+2025-05-02 06:45:55 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:45:55 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:45:55 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:46:03 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:46:03 - INFO - Este es un mensaje de INFO
+2025-05-02 06:46:03 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:46:03 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:46:03 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:46:36 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:46:36 - INFO - Este es un mensaje de INFO
+2025-05-02 06:46:36 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:46:36 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:46:36 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:47:20 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:47:20 - INFO - Este es un mensaje de INFO
+2025-05-02 06:47:20 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:47:20 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:47:20 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:47:30 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:47:30 - INFO - Este es un mensaje de INFO
+2025-05-02 06:47:30 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:47:30 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:47:30 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:48:24 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:48:24 - INFO - Este es un mensaje de INFO
+2025-05-02 06:48:24 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:48:24 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:48:24 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:48:40 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:48:40 - INFO - Este es un mensaje de INFO
+2025-05-02 06:48:40 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:48:40 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:48:40 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:48:54 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:48:54 - INFO - Este es un mensaje de INFO
+2025-05-02 06:48:54 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:48:54 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:48:54 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:49:09 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:49:09 - INFO - Este es un mensaje de INFO
+2025-05-02 06:49:09 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:49:09 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:49:09 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:49:28 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:49:28 - INFO - Este es un mensaje de INFO
+2025-05-02 06:49:28 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:49:28 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:49:28 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:49:47 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:49:47 - INFO - Este es un mensaje de INFO
+2025-05-02 06:49:47 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:49:47 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:49:47 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:50:33 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:50:33 - INFO - Este es un mensaje de INFO
+2025-05-02 06:50:33 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:50:33 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:50:33 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:51:10 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:51:10 - INFO - Este es un mensaje de INFO
+2025-05-02 06:51:10 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:51:10 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:51:10 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:51:59 - ERROR - 💥 Error al agregar items al carrito
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 416, in execute
+    self._connection.cmd_query(
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 937, in cmd_query
+    result = self._handle_result(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 703, in _handle_result
+    raise get_exception(packet)
+mysql.connector.errors.IntegrityError: 1048 (23000): Column 'cart_id' cannot be null
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 22, in add_items_to_cart
+    response = add_items_to_cart_service(data, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 75, in add_items_to_cart_service
+    cart.quantity = sum(item.quantity for item in cart.cart_items)
+                                                  ^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/attributes.py", line 566, in __get__
+    return self.impl.get(state, dict_)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/attributes.py", line 1086, in get
+    value = self._fire_loader_callables(state, key, passive)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/attributes.py", line 1121, in _fire_loader_callables
+    return self.callable_(state, passive)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/strategies.py", line 978, in _load_for_state
+    return self._emit_lazyload(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/strategies.py", line 1141, in _emit_lazyload
+    result = session.execute(
+             ^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlmodel/orm/session.py", line 127, in execute
+    return super().execute(
+           ^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2365, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2230, in _execute_internal
+    ) = compile_state_cls.orm_pre_session_exec(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/context.py", line 577, in orm_pre_session_exec
+    session._autoflush()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 3065, in _autoflush
+    raise e.with_traceback(sys.exc_info()[2])
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 3054, in _autoflush
+    self.flush()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4353, in flush
+    self._flush(objects)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4488, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4449, in _flush
+    flush_context.execute()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 1048, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/sql/elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 416, in execute
+    self._connection.cmd_query(
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 937, in cmd_query
+    result = self._handle_result(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 703, in _handle_result
+    raise get_exception(packet)
+sqlalchemy.exc.IntegrityError: (raised as a result of Query-invoked autoflush; consider using a session.no_autoflush block if this flush is occurring prematurely)
+(mysql.connector.errors.IntegrityError) 1048 (23000): Column 'cart_id' cannot be null
+[SQL: INSERT INTO cartitem (id, quantity, unit_price, subtotal, created_at, product_id, cart_id) VALUES (%(id)s, %(quantity)s, %(unit_price)s, %(subtotal)s, %(created_at)s, %(product_id)s, %(cart_id)s)]
+[parameters: {'id': 2, 'quantity': 2, 'unit_price': Decimal('25.00'), 'subtotal': Decimal('50.00'), 'created_at': datetime.datetime(2025, 5, 2, 6, 51, 59, 675641), 'product_id': 9, 'cart_id': None}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-05-02 06:53:29 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:53:29 - INFO - Este es un mensaje de INFO
+2025-05-02 06:53:29 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:53:29 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:53:29 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:54:14 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:54:14 - INFO - Este es un mensaje de INFO
+2025-05-02 06:54:14 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:54:14 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:54:14 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:54:30 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:54:30 - INFO - Este es un mensaje de INFO
+2025-05-02 06:54:30 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:54:30 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:54:30 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:54:36 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:54:36 - INFO - Este es un mensaje de INFO
+2025-05-02 06:54:36 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:54:36 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:54:36 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:54:42 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:54:42 - INFO - Este es un mensaje de INFO
+2025-05-02 06:54:42 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:54:42 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:54:42 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:54:49 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:54:49 - INFO - Este es un mensaje de INFO
+2025-05-02 06:54:49 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:54:49 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:54:49 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:54:55 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:54:55 - INFO - Este es un mensaje de INFO
+2025-05-02 06:54:55 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:54:55 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:54:55 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:55:12 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:55:12 - INFO - Este es un mensaje de INFO
+2025-05-02 06:55:12 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:55:12 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:55:12 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:55:56 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:55:56 - INFO - Este es un mensaje de INFO
+2025-05-02 06:55:56 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:55:56 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:55:56 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:56:00 - ERROR - 💥 Error al agregar items al carrito
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 416, in execute
+    self._connection.cmd_query(
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 937, in cmd_query
+    result = self._handle_result(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 703, in _handle_result
+    raise get_exception(packet)
+mysql.connector.errors.IntegrityError: 1048 (23000): Column 'cart_id' cannot be null
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 22, in add_items_to_cart
+    response = add_items_to_cart_service(data, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 75, in add_items_to_cart_service
+    cart.quantity = sum(item.quantity for item in cart.cart_items)
+                                                  ^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/attributes.py", line 566, in __get__
+    return self.impl.get(state, dict_)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/attributes.py", line 1086, in get
+    value = self._fire_loader_callables(state, key, passive)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/attributes.py", line 1121, in _fire_loader_callables
+    return self.callable_(state, passive)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/strategies.py", line 978, in _load_for_state
+    return self._emit_lazyload(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/strategies.py", line 1141, in _emit_lazyload
+    result = session.execute(
+             ^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlmodel/orm/session.py", line 127, in execute
+    return super().execute(
+           ^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2365, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2230, in _execute_internal
+    ) = compile_state_cls.orm_pre_session_exec(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/context.py", line 577, in orm_pre_session_exec
+    session._autoflush()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 3065, in _autoflush
+    raise e.with_traceback(sys.exc_info()[2])
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 3054, in _autoflush
+    self.flush()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4353, in flush
+    self._flush(objects)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4488, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4449, in _flush
+    flush_context.execute()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 1048, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/sql/elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 416, in execute
+    self._connection.cmd_query(
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 937, in cmd_query
+    result = self._handle_result(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 742, in handle_cnx_method
+    raise err
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/utils.py", line 738, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/connection.py", line 703, in _handle_result
+    raise get_exception(packet)
+sqlalchemy.exc.IntegrityError: (raised as a result of Query-invoked autoflush; consider using a session.no_autoflush block if this flush is occurring prematurely)
+(mysql.connector.errors.IntegrityError) 1048 (23000): Column 'cart_id' cannot be null
+[SQL: INSERT INTO cartitem (id, quantity, unit_price, subtotal, created_at, product_id, cart_id) VALUES (%(id)s, %(quantity)s, %(unit_price)s, %(subtotal)s, %(created_at)s, %(product_id)s, %(cart_id)s)]
+[parameters: {'id': 2, 'quantity': 2, 'unit_price': Decimal('25.00'), 'subtotal': Decimal('50.00'), 'created_at': datetime.datetime(2025, 5, 2, 6, 56, 0, 403797), 'product_id': 9, 'cart_id': None}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-05-02 06:56:55 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:56:55 - INFO - Este es un mensaje de INFO
+2025-05-02 06:56:55 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:56:55 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:56:55 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:57:34 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 06:57:34 - INFO - Este es un mensaje de INFO
+2025-05-02 06:57:34 - WARNING - Este es un mensaje de WARNING
+2025-05-02 06:57:34 - ERROR - Este es un mensaje de ERROR
+2025-05-02 06:57:34 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 06:57:36 - INFO - ✅ Se agregaron items al carrito: {'message': 'Items added successfully to cart', 'cart_id': 2, 'total_amount': 50.0}
