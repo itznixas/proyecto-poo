@@ -154,26 +154,43 @@ def cart_get_by_id_service(cart_id: UUID, session: Session):
     }
 
 
-def cart_delete_sercive(cart_id: CartSearchSchemas, session: Session):
- # 1. Buscar el carrito a eliminar
-    cart = session.get(Cart, cart_id)
-    
-    # 2. Verificar si existe
-    if not cart:
+def cart_delete_sercive(cart_id: str, session: Session):
+    try:# 1. Buscar el carrito a eliminar
+        session_id_str = str(cart_id)
+        cart = session.query(Cart).filter(Cart.session_id == session_id_str).first()
+        
+        # 2. Verificar si existe
+        if not cart:
+            raise HTTPException(
+                status_code=status.HTTP_404_NOT_FOUND,
+                detail=f"Cart with id {cart_id} not found"
+            )
+        
+        items = session.exec(select(CartItem).where(CartItem.cart_id == cart.id)).all()
+        for item in items:
+            session.delete(item)
+
+        # 3. Eliminar el carrito
+        session.delete(cart)
+        session.commit()
+
+        return "Eliminado"
+
+    except SQLAlchemyError as e:
+        session.rollback()
+        logger.error(f"🛑 Error en la base de datos al actualizar el carrito: {str(e)}")
         raise HTTPException(
-            status_code=status.HTTP_404_NOT_FOUND,
-            detail=f"Cart with id {cart_id} not found"
+            status_code=500,
+            detail="Error al actualizar el carrito en la base de datos."
         )
-    
-    items = session.exec(select(CartItem).where(CartItem.cart_id == cart_id)).all()
-    for item in items:
-        session.delete(item)
-
-    # 3. Eliminar el carrito
-    session.delete(cart)
-    session.commit()
-
-    return "Eliminado"
+        
+    except Exception as e:
+        session.rollback()
+        logger.exception(f"💥 Error inesperado al actualizar el carrito: {str(e)}")
+        raise HTTPException(
+            status_code=500,
+            detail="Ocurrió un error inesperado al actualizar el carrito."
+        )
 
 def cart_update_service(cart_id: str, cart_update: CartUpdateSchemas, session: Session):
     try:

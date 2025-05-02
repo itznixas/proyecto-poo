@@ -66,7 +66,7 @@ async def replace_cart_items(
     return  cart_update_service(cart_id, data, session)
 
 @router.delete("/{cart_id}")
-def delete_cart(cart_id: UUID, session: Session = Depends(get_session)):
+def delete_cart(cart_id: str, session: Session = Depends(get_session)):
     try:
         response = cart_delete_sercive(cart_id, session)
         return response
