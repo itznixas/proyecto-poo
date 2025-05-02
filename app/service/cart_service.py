@@ -1,6 +1,6 @@
 from app.database.database_connect import get_session
 from app.core.logger_config import logger 
-from app.schemas.cart_schemas import CartCreate,CartAddSchema ,CartItemSearchSchemas, CartSearchSchemas, CartUpdateSchemas
+from app.schemas.cart_schemas import CartCreate,CartAddSchema ,CartItemSearchSchemas, CartSearchSchemas, CartUpdateSearchSchemas, CartUpdateSchemas
 from app.models.cart_models import Cart
 from app.models.products_models import Products
 from app.models.cart_item_models import CartItem
@@ -40,20 +40,22 @@ def create_cart_service(data: CartCreate,  session: Session):
 
 def add_items_to_cart_service(data: CartAddSchema, db: Session):
     try:
+        # Convertir UUID a string para usarlo como session_id
+        session_id_str = str(data.session_id)
+        
         # Verificar si existe un carrito con el session_id proporcionado
-        cart = db.query(Cart).filter(str(Cart.session_id) == str(data.session_id)).first()
+        cart = db.query(Cart).filter(Cart.session_id == session_id_str).first()
         
         # Si no existe el carrito, crearlo con el session_id proporcionado
         if not cart:
             cart = Cart(
-                session_id=data.session_id,
+                session_id=session_id_str,  # Usar el string, no el UUID directamente
                 quantity=0,
                 # Otros campos necesarios que puedas tener en tu modelo Cart
-                # Por ejemplo: user_id, status, created_at, etc.
             )
             db.add(cart)
             db.flush()  # Para obtener el ID generado
-            logger.info(f"✅ Carrito creado con session_id: {data.session_id}, ID interno: {cart.id}")
+            logger.info(f"✅ Carrito creado con session_id: {session_id_str}, ID interno: {cart.id}")
         
         total_added = Decimal("0.0")
         
@@ -63,10 +65,10 @@ def add_items_to_cart_service(data: CartAddSchema, db: Session):
             if not product:
                 raise HTTPException(status_code=404, detail=f"Product with ID {item.product_id} not found")
             
-            subtotal = Decimal(item.quantity) * product.price
+            subtotal = Decimal(str(item.quantity)) * product.price
             
             existing_item = db.query(CartItem).filter(
-                CartItem.cart_id == cart.id,  # Usamos cart.id en lugar de data.id
+                CartItem.cart_id == cart.id,
                 CartItem.product_id == item.product_id
             ).first()
             
@@ -75,7 +77,7 @@ def add_items_to_cart_service(data: CartAddSchema, db: Session):
                 existing_item.subtotal += subtotal
             else:
                 new_item = CartItem(
-                    cart_id=cart.id,  # Usamos cart.id en lugar de data.id
+                    cart_id=cart.id,
                     product_id=item.product_id,
                     quantity=item.quantity,
                     subtotal=subtotal,
@@ -95,7 +97,7 @@ def add_items_to_cart_service(data: CartAddSchema, db: Session):
         return {
             "message": "Items added successfully to cart",
             "cart_id": cart.id,
-            "session_id": str(cart.session_id),
+            "session_id": cart.session_id,
             "total_amount": float(total_added)
         }
     
@@ -114,8 +116,6 @@ def add_items_to_cart_service(data: CartAddSchema, db: Session):
             status_code=500,
             detail="Ocurrió un error inesperado al procesar el carrito."
         )
-
-
 
 def cart_get_all_service(session: Session):
     statement = select(Cart)
@@ -175,47 +175,68 @@ def cart_delete_sercive(cart_id: CartSearchSchemas, session: Session):
 
     return "Eliminado"
 
-
-
-async def cart_update_service(cart_id: CartSearchSchemas,cart_update: CartUpdateSchemas,  session: Session):
-
-    cart = session.get(Cart, cart_id)
-    if not cart:
-        raise HTTPException(
-            status_code=status.HTTP_404_NOT_FOUND,
-            detail=f"Cart with ID {cart_id} not found"
-        )
-    
-    items = session.exec(select(CartItem).where(CartItem.cart_id == cart_id)).all()
-    for item in items:
-        session.delete(item)
-
-    total = Decimal('0.0')
-
-    for item in cart_update.cart_items:
-        product = session.query(Products).filter(Products.id == item.product_id).first()
-        if not product:
-            raise HTTPException(status_code=404, detail=f"Product with ID {item.product_id} not found")
-
-        subtotal = Decimal(item.quantity) * product.price
-        new_item = CartItem(
-                cart_id=cart_id,
+def cart_update_service(cart_id: str, cart_update: CartUpdateSchemas, session: Session):
+    try:
+        # El cart_id ahora es directamente un string, no es necesario acceder a session_id
+        session_id_str = cart_id
+        
+        # Verificar si existe un carrito con el session_id proporcionado
+        cart = session.query(Cart).filter(Cart.session_id == session_id_str).first()
+        
+        if not cart:
+            raise HTTPException(status_code=404, detail="Cart not found")
+        
+        # Eliminar los items existentes del carrito
+        items = session.query(CartItem).filter(CartItem.cart_id == cart.id).all()
+        for item in items:
+            session.delete(item)
+        
+        total = Decimal('0.0')
+        
+        # Agregar los nuevos items al carrito
+        for item in cart_update.cart_items:
+            product = session.query(Products).filter(Products.id == item.product_id).first()
+            if not product:
+                raise HTTPException(status_code=404, detail=f"Product with ID {item.product_id} not found")
+            
+            subtotal = Decimal(str(item.quantity)) * product.price
+            new_item = CartItem(
+                cart_id=cart.id,
                 product_id=item.product_id,
                 quantity=item.quantity,
                 unit_price=product.price,
                 subtotal=subtotal
             )
-        session.add(new_item)
-        total += subtotal
-     
-    # 3. Actualizar totales del carrito
-    cart = session.query(Cart).get(cart_id)
-    quantity = sum(item.quantity for item in cart_update.cart_items)
-    total_amount = total
-    
-    session.commit()
-    
-    return {
-        "message": "Cart updated successfully",
-        "total_items": quantity
-    }  
+            session.add(new_item)
+            total += subtotal
+        
+        # Actualizar totales del carrito
+        cart.quantity = sum(item.quantity for item in cart_update.cart_items)
+        # Si tienes un campo para el total en el modelo Cart, actualizarlo:
+        # cart.total_amount = total
+        
+        session.commit()
+        
+        return {
+            "message": "Cart updated successfully",
+            "cart_id": cart.id,
+            "session_id": cart.session_id,
+            "total_items": cart.quantity,
+            "total_amount": float(total)
+        }
+        
+    except SQLAlchemyError as e:
+        session.rollback()
+        logger.error(f"🛑 Error en la base de datos al actualizar el carrito: {str(e)}")
+        raise HTTPException(
+            status_code=500,
+            detail="Error al actualizar el carrito en la base de datos."
+        )
+        
+    except Exception as e:
+        session.rollback()
+        logger.exception(f"💥 Error inesperado al actualizar el carrito: {str(e)}")
+        raise HTTPException(
+            status_code=500,
+            detail="Ocurrió un error inesperado al actualizar el carrito."
+        )

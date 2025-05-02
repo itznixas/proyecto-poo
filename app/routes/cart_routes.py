@@ -14,7 +14,7 @@ router = APIRouter(prefix="/cart", tags=["Cart"])
 
 
 #Cambiar la ruta a (/) cuando se realice las pruebas con el front
-@router.post("/cart/items", status_code=status.HTTP_200_OK, **create_cart_docs())
+@router.post("/items", status_code=status.HTTP_200_OK, **create_cart_docs())
 def add_items_to_cart(
     data: CartAddSchema,
     session: Session = Depends(get_session)
@@ -57,15 +57,19 @@ def get_cart_by_id(cart_id: UUID, session: Session = Depends(get_session)):
 
 
 
-@router.put("/cart/{cart_id}/items", status_code=status.HTTP_200_OK)
+@router.put("/{cart_id}", status_code=status.HTTP_200_OK)
 async def replace_cart_items(
-    cart_id: int,
+    cart_id: str,
     data: CartUpdateSchemas,
     session: Session = Depends(get_session)
 ):
-    return await cart_update_service(cart_id, data, session)
+    return  cart_update_service(cart_id, data, session)
 
 @router.delete("/{cart_id}")
-def delete_cart(cart_id: int, session: Session = Depends(get_session)):
-    response = cart_delete_sercive(cart_id, session)
-    return response
+def delete_cart(cart_id: UUID, session: Session = Depends(get_session)):
+    try:
+        response = cart_delete_sercive(cart_id, session)
+        return response
+    except Exception as e:
+        logger.exception(f"💥 Error al consultar producto con ID ")
+        raise  HTTPException(status_code=500, detail="Error interno consultar producto")

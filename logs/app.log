@@ -3941,3 +3941,886 @@ AttributeError: 'UUID' object has no attribute 'session_id'
 2025-05-02 16:41:52 - WARNING - Este es un mensaje de WARNING
 2025-05-02 16:41:52 - ERROR - Este es un mensaje de ERROR
 2025-05-02 16:41:52 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:42:15 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:42:15 - INFO - Este es un mensaje de INFO
+2025-05-02 16:42:15 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:42:15 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:42:15 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:42:19 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:42:19 - INFO - Este es un mensaje de INFO
+2025-05-02 16:42:19 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:42:19 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:42:19 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:43:47 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:43:47 - INFO - Este es un mensaje de INFO
+2025-05-02 16:43:47 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:43:47 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:43:47 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:44:04 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:44:04 - INFO - Este es un mensaje de INFO
+2025-05-02 16:44:04 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:44:04 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:44:04 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:44:12 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:44:12 - INFO - Este es un mensaje de INFO
+2025-05-02 16:44:12 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:44:12 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:44:12 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:44:20 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:44:20 - INFO - Este es un mensaje de INFO
+2025-05-02 16:44:20 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:44:20 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:44:20 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:44:25 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:44:25 - INFO - Este es un mensaje de INFO
+2025-05-02 16:44:25 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:44:25 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:44:25 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:45:00 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:45:00 - INFO - Este es un mensaje de INFO
+2025-05-02 16:45:00 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:45:00 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:45:00 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:45:36 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:45:36 - INFO - Este es un mensaje de INFO
+2025-05-02 16:45:36 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:45:36 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:45:36 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:45:45 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:45:45 - INFO - Este es un mensaje de INFO
+2025-05-02 16:45:45 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:45:45 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:45:45 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:46:10 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:46:10 - INFO - Este es un mensaje de INFO
+2025-05-02 16:46:10 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:46:10 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:46:10 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:46:24 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:46:24 - INFO - Este es un mensaje de INFO
+2025-05-02 16:46:24 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:46:24 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:46:24 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:46:29 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:46:29 - INFO - Este es un mensaje de INFO
+2025-05-02 16:46:29 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:46:29 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:46:29 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:46:34 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:46:34 - INFO - Este es un mensaje de INFO
+2025-05-02 16:46:34 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:46:34 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:46:34 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:46:46 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:46:46 - INFO - Este es un mensaje de INFO
+2025-05-02 16:46:46 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:46:46 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:46:46 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:46:50 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:46:50 - INFO - Este es un mensaje de INFO
+2025-05-02 16:46:50 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:46:50 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:46:50 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:48:01 - ERROR - 💥 Error al consultar producto con ID 
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 285, in _process_params_dict
+    conv = to_mysql(conv)
+           ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/conversion.py", line 246, in to_mysql
+    raise TypeError(
+TypeError: Python 'uuid' cannot be converted to a MySQL type
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 389, in execute
+    stmt = _bytestr_format_dict(stmt, self._process_params_dict(params))
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 291, in _process_params_dict
+    raise ProgrammingError(
+mysql.connector.errors.ProgrammingError: Failed processing pyformat-parameters; Python 'uuid' cannot be converted to a MySQL type
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 71, in delete_cart
+    response = cart_delete_sercive(cart_id, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 159, in cart_delete_sercive
+    cart = session.get(Cart, cart_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 3694, in get
+    return self._get_impl(
+           ^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 3874, in _get_impl
+    return db_load_fn(
+           ^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/loading.py", line 694, in load_on_pk_identity
+    session.execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlmodel/orm/session.py", line 127, in execute
+    return super().execute(
+           ^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2365, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2251, in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/context.py", line 306, in orm_execute_statement
+    result = conn.execute(
+             ^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/sql/elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 389, in execute
+    stmt = _bytestr_format_dict(stmt, self._process_params_dict(params))
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 291, in _process_params_dict
+    raise ProgrammingError(
+sqlalchemy.exc.ProgrammingError: (mysql.connector.errors.ProgrammingError) Failed processing pyformat-parameters; Python 'uuid' cannot be converted to a MySQL type
+[SQL: SELECT cart.id AS cart_id, cart.session_id AS cart_session_id, cart.quantity AS cart_quantity, cart.created_at AS cart_created_at 
+FROM cart 
+WHERE cart.id = %(pk_1)s]
+[parameters: {'pk_1': UUID('3fa85f64-5717-4562-b3fc-2c963f66afa6')}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-05-02 16:50:09 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:50:09 - INFO - Este es un mensaje de INFO
+2025-05-02 16:50:09 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:50:09 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:50:09 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:50:12 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:50:12 - INFO - Este es un mensaje de INFO
+2025-05-02 16:50:12 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:50:12 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:50:12 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:50:19 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:50:19 - INFO - Este es un mensaje de INFO
+2025-05-02 16:50:19 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:50:19 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:50:19 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:50:23 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:50:23 - INFO - Este es un mensaje de INFO
+2025-05-02 16:50:23 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:50:23 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:50:23 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:50:26 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:50:26 - INFO - Este es un mensaje de INFO
+2025-05-02 16:50:26 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:50:26 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:50:26 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:50:30 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:50:30 - INFO - Este es un mensaje de INFO
+2025-05-02 16:50:30 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:50:30 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:50:30 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:50:56 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:50:56 - INFO - Este es un mensaje de INFO
+2025-05-02 16:50:56 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:50:56 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:50:56 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:50:57 - ERROR - 💥 Error al consultar producto con ID 
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 285, in _process_params_dict
+    conv = to_mysql(conv)
+           ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/conversion.py", line 246, in to_mysql
+    raise TypeError(
+TypeError: Python 'uuid' cannot be converted to a MySQL type
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 389, in execute
+    stmt = _bytestr_format_dict(stmt, self._process_params_dict(params))
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 291, in _process_params_dict
+    raise ProgrammingError(
+mysql.connector.errors.ProgrammingError: Failed processing pyformat-parameters; Python 'uuid' cannot be converted to a MySQL type
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 71, in delete_cart
+    response = cart_delete_sercive(cart_id, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 159, in cart_delete_sercive
+    cart = session.get(Cart, cart_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 3694, in get
+    return self._get_impl(
+           ^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 3874, in _get_impl
+    return db_load_fn(
+           ^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/loading.py", line 694, in load_on_pk_identity
+    session.execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlmodel/orm/session.py", line 127, in execute
+    return super().execute(
+           ^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2365, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2251, in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/context.py", line 306, in orm_execute_statement
+    result = conn.execute(
+             ^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/sql/elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 389, in execute
+    stmt = _bytestr_format_dict(stmt, self._process_params_dict(params))
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 291, in _process_params_dict
+    raise ProgrammingError(
+sqlalchemy.exc.ProgrammingError: (mysql.connector.errors.ProgrammingError) Failed processing pyformat-parameters; Python 'uuid' cannot be converted to a MySQL type
+[SQL: SELECT cart.id AS cart_id, cart.session_id AS cart_session_id, cart.quantity AS cart_quantity, cart.created_at AS cart_created_at 
+FROM cart 
+WHERE cart.id = %(pk_1)s]
+[parameters: {'pk_1': UUID('3fa85f64-5717-4562-b3fc-2c963f66afa6')}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-05-02 16:51:20 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:51:20 - INFO - Este es un mensaje de INFO
+2025-05-02 16:51:20 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:51:20 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:51:20 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:51:24 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:51:24 - INFO - Este es un mensaje de INFO
+2025-05-02 16:51:24 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:51:24 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:51:24 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:51:29 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:51:29 - INFO - Este es un mensaje de INFO
+2025-05-02 16:51:29 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:51:29 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:51:29 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:51:33 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:51:33 - INFO - Este es un mensaje de INFO
+2025-05-02 16:51:33 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:51:33 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:51:33 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:51:58 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:51:58 - INFO - Este es un mensaje de INFO
+2025-05-02 16:51:58 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:51:58 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:51:58 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:53:18 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:53:18 - INFO - Este es un mensaje de INFO
+2025-05-02 16:53:18 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:53:18 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:53:18 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:53:53 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:53:53 - INFO - Este es un mensaje de INFO
+2025-05-02 16:53:53 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:53:53 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:53:53 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:53:57 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:53:57 - INFO - Este es un mensaje de INFO
+2025-05-02 16:53:57 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:53:57 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:53:57 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:54:03 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:54:03 - INFO - Este es un mensaje de INFO
+2025-05-02 16:54:03 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:54:03 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:54:03 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:55:51 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:55:51 - INFO - Este es un mensaje de INFO
+2025-05-02 16:55:51 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:55:51 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:55:51 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:55:55 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:55:55 - INFO - Este es un mensaje de INFO
+2025-05-02 16:55:55 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:55:55 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:55:55 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:56:52 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:56:52 - INFO - Este es un mensaje de INFO
+2025-05-02 16:56:52 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:56:52 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:56:52 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:57:32 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:57:32 - INFO - Este es un mensaje de INFO
+2025-05-02 16:57:32 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:57:32 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:57:32 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:57:39 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:57:39 - INFO - Este es un mensaje de INFO
+2025-05-02 16:57:39 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:57:39 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:57:39 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:59:32 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:59:32 - INFO - Este es un mensaje de INFO
+2025-05-02 16:59:32 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:59:32 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:59:32 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:59:36 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:59:36 - INFO - Este es un mensaje de INFO
+2025-05-02 16:59:36 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:59:36 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:59:36 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:02:18 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:02:18 - INFO - Este es un mensaje de INFO
+2025-05-02 17:02:18 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:02:18 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:02:18 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:03:18 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:03:18 - INFO - Este es un mensaje de INFO
+2025-05-02 17:03:18 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:03:18 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:03:18 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:03:54 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:03:54 - INFO - Este es un mensaje de INFO
+2025-05-02 17:03:54 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:03:54 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:03:54 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:04:52 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:04:52 - INFO - Este es un mensaje de INFO
+2025-05-02 17:04:52 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:04:52 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:04:52 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:04:58 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:04:58 - INFO - Este es un mensaje de INFO
+2025-05-02 17:04:58 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:04:58 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:04:58 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:05:51 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:05:51 - INFO - Este es un mensaje de INFO
+2025-05-02 17:05:51 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:05:51 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:05:51 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:05:55 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:05:55 - INFO - Este es un mensaje de INFO
+2025-05-02 17:05:55 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:05:55 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:05:55 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:06:10 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:06:10 - INFO - Este es un mensaje de INFO
+2025-05-02 17:06:10 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:06:10 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:06:10 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:08:21 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:08:21 - INFO - Este es un mensaje de INFO
+2025-05-02 17:08:21 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:08:21 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:08:21 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:10:46 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:10:46 - INFO - Este es un mensaje de INFO
+2025-05-02 17:10:46 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:10:46 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:10:46 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:11:11 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:11:11 - INFO - Este es un mensaje de INFO
+2025-05-02 17:11:11 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:11:11 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:11:11 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:11:15 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:11:15 - INFO - Este es un mensaje de INFO
+2025-05-02 17:11:15 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:11:15 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:11:15 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:11:37 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:11:37 - INFO - Este es un mensaje de INFO
+2025-05-02 17:11:37 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:11:37 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:11:37 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:11:41 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:11:41 - INFO - Este es un mensaje de INFO
+2025-05-02 17:11:41 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:11:41 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:11:41 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:12:29 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:12:29 - INFO - Este es un mensaje de INFO
+2025-05-02 17:12:29 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:12:29 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:12:29 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:17:19 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:17:19 - INFO - Este es un mensaje de INFO
+2025-05-02 17:17:19 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:17:19 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:17:19 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:17:59 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:17:59 - INFO - Este es un mensaje de INFO
+2025-05-02 17:17:59 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:17:59 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:17:59 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:18:04 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:18:04 - INFO - Este es un mensaje de INFO
+2025-05-02 17:18:04 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:18:04 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:18:04 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:18:07 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:18:07 - INFO - Este es un mensaje de INFO
+2025-05-02 17:18:07 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:18:07 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:18:07 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:18:17 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:18:17 - INFO - Este es un mensaje de INFO
+2025-05-02 17:18:17 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:18:17 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:18:17 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:18:20 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:18:20 - INFO - Este es un mensaje de INFO
+2025-05-02 17:18:20 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:18:20 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:18:20 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:18:23 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:18:23 - INFO - Este es un mensaje de INFO
+2025-05-02 17:18:23 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:18:23 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:18:23 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:18:28 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:18:28 - INFO - Este es un mensaje de INFO
+2025-05-02 17:18:28 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:18:28 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:18:28 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:18:38 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:18:38 - INFO - Este es un mensaje de INFO
+2025-05-02 17:18:38 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:18:38 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:18:38 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:18:41 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:18:41 - INFO - Este es un mensaje de INFO
+2025-05-02 17:18:41 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:18:41 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:18:41 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:18:54 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:18:54 - INFO - Este es un mensaje de INFO
+2025-05-02 17:18:54 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:18:54 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:18:54 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:19:02 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:19:02 - INFO - Este es un mensaje de INFO
+2025-05-02 17:19:02 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:19:02 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:19:02 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:19:15 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:19:15 - INFO - Este es un mensaje de INFO
+2025-05-02 17:19:15 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:19:15 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:19:15 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:19:30 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:19:30 - INFO - Este es un mensaje de INFO
+2025-05-02 17:19:30 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:19:30 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:19:30 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:19:42 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:19:42 - INFO - Este es un mensaje de INFO
+2025-05-02 17:19:42 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:19:42 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:19:42 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:20:01 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:20:01 - INFO - Este es un mensaje de INFO
+2025-05-02 17:20:01 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:20:01 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:20:01 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:20:14 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:20:14 - INFO - Este es un mensaje de INFO
+2025-05-02 17:20:14 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:20:14 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:20:14 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:20:25 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:20:25 - INFO - Este es un mensaje de INFO
+2025-05-02 17:20:25 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:20:25 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:20:25 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:20:47 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:20:47 - INFO - Este es un mensaje de INFO
+2025-05-02 17:20:47 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:20:47 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:20:47 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:20:56 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:20:56 - INFO - Este es un mensaje de INFO
+2025-05-02 17:20:56 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:20:56 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:20:56 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:21:05 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:21:05 - INFO - Este es un mensaje de INFO
+2025-05-02 17:21:05 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:21:05 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:21:05 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:21:09 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:21:09 - INFO - Este es un mensaje de INFO
+2025-05-02 17:21:09 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:21:09 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:21:09 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:22:07 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:22:07 - INFO - Este es un mensaje de INFO
+2025-05-02 17:22:07 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:22:07 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:22:07 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:22:37 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:22:37 - INFO - Este es un mensaje de INFO
+2025-05-02 17:22:37 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:22:37 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:22:37 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:23:46 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:23:46 - INFO - Este es un mensaje de INFO
+2025-05-02 17:23:46 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:23:46 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:23:46 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:23:50 - ERROR - 💥 Error inesperado al procesar el carrito: 'UUID' object has no attribute 'session_id'
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 182, in cart_update_service
+    cart = session.query(Cart).filter(str(Cart.session_id) == str(cart_id.session_id)).first()
+                                                                  ^^^^^^^^^^^^^^^^^^
+AttributeError: 'UUID' object has no attribute 'session_id'
+2025-05-02 17:24:17 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:24:17 - INFO - Este es un mensaje de INFO
+2025-05-02 17:24:17 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:24:17 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:24:17 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:24:20 - ERROR - 💥 Error inesperado al procesar el carrito: 'UUID' object has no attribute 'session_id'
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 182, in cart_update_service
+    cart = session.query(Cart).filter(str(Cart.session_id) == str(cart_id.session_id)).first()
+                                                                  ^^^^^^^^^^^^^^^^^^
+AttributeError: 'UUID' object has no attribute 'session_id'
+2025-05-02 17:27:45 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:27:45 - INFO - Este es un mensaje de INFO
+2025-05-02 17:27:45 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:27:45 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:27:45 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:28:00 - ERROR - 💥 Error inesperado al procesar el carrito: 'str' object has no attribute 'session_id'
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 182, in cart_update_service
+    cart = session.query(Cart).filter(str(Cart.session_id) == str(cart_id.session_id)).first()
+                                                                  ^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'session_id'
+2025-05-02 17:28:41 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:28:41 - INFO - Este es un mensaje de INFO
+2025-05-02 17:28:41 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:28:41 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:28:41 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:28:46 - ERROR - 💥 Error inesperado al procesar el carrito: name 'strcart_id' is not defined
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 182, in cart_update_service
+    cart = session.query(Cart).filter(str(Cart.session_id) == strcart_id.session_id).first()
+                                                              ^^^^^^^^^^
+NameError: name 'strcart_id' is not defined. Did you mean: 'cart_id'?
+2025-05-02 17:29:04 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:29:04 - INFO - Este es un mensaje de INFO
+2025-05-02 17:29:04 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:29:04 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:29:04 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:29:04 - ERROR - 💥 Error inesperado al procesar el carrito: 'str' object has no attribute 'session_id'
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 182, in cart_update_service
+    cart = session.query(Cart).filter(str(Cart.session_id) == cart_id.session_id).first()
+                                                              ^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'session_id'
+2025-05-02 17:30:08 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:30:08 - INFO - Este es un mensaje de INFO
+2025-05-02 17:30:08 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:30:08 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:30:08 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:30:21 - ERROR - 💥 Error inesperado al procesar el carrito: 'str' object has no attribute 'session_id'
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 182, in cart_update_service
+    cart = session.query(Cart).filter(str(Cart.session_id) == cart_id.session_id).first()
+                                                              ^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'session_id'
+2025-05-02 17:32:22 - INFO - ✅ Carrito creado con session_id: 2, ID interno: 2
+2025-05-02 17:32:22 - INFO - ✅ Se agregaron items al carrito: {'message': 'Items added successfully to cart', 'cart_id': 2, 'session_id': '2', 'total_amount': 59.97}
+2025-05-02 17:32:56 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:32:56 - INFO - Este es un mensaje de INFO
+2025-05-02 17:32:56 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:32:56 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:32:56 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:33:32 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:33:32 - INFO - Este es un mensaje de INFO
+2025-05-02 17:33:32 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:33:32 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:33:32 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:33:36 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:33:36 - INFO - Este es un mensaje de INFO
+2025-05-02 17:33:36 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:33:36 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:33:36 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:33:41 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:33:41 - INFO - Este es un mensaje de INFO
+2025-05-02 17:33:41 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:33:41 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:33:41 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:33:49 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:33:49 - INFO - Este es un mensaje de INFO
+2025-05-02 17:33:49 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:33:49 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:33:49 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:33:53 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:33:53 - INFO - Este es un mensaje de INFO
+2025-05-02 17:33:53 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:33:53 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:33:53 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:34:33 - ERROR - 🛑 Error en la base de datos al manejar el carrito: (mysql.connector.errors.ProgrammingError) Failed processing pyformat-parameters; Python 'uuid' cannot be converted to a MySQL type
+[SQL: INSERT INTO cart (session_id, quantity, created_at) VALUES (%(session_id)s, %(quantity)s, %(created_at)s)]
+[parameters: {'session_id': UUID('3fa85f64-5717-4562-b3fc-2c963f66afa6'), 'quantity': 0, 'created_at': datetime.datetime(2025, 5, 2, 17, 34, 33, 683045)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-05-02 17:34:33 - ERROR - 💥 Error al agregar items al carrito
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 285, in _process_params_dict
+    conv = to_mysql(conv)
+           ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/conversion.py", line 246, in to_mysql
+    raise TypeError(
+TypeError: Python 'uuid' cannot be converted to a MySQL type
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 389, in execute
+    stmt = _bytestr_format_dict(stmt, self._process_params_dict(params))
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 291, in _process_params_dict
+    raise ProgrammingError(
+mysql.connector.errors.ProgrammingError: Failed processing pyformat-parameters; Python 'uuid' cannot be converted to a MySQL type
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 56, in add_items_to_cart_service
+    db.flush()  # Para obtener el ID generado
+    ^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4353, in flush
+    self._flush(objects)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4488, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4449, in _flush
+    flush_context.execute()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/sql/elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 389, in execute
+    stmt = _bytestr_format_dict(stmt, self._process_params_dict(params))
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 291, in _process_params_dict
+    raise ProgrammingError(
+sqlalchemy.exc.ProgrammingError: (mysql.connector.errors.ProgrammingError) Failed processing pyformat-parameters; Python 'uuid' cannot be converted to a MySQL type
+[SQL: INSERT INTO cart (session_id, quantity, created_at) VALUES (%(session_id)s, %(quantity)s, %(created_at)s)]
+[parameters: {'session_id': UUID('3fa85f64-5717-4562-b3fc-2c963f66afa6'), 'quantity': 0, 'created_at': datetime.datetime(2025, 5, 2, 17, 34, 33, 683045)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 23, in add_items_to_cart
+    response = add_items_to_cart_service(data, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 106, in add_items_to_cart_service
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 500: Error al procesar el carrito en la base de datos.
+2025-05-02 17:35:23 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:35:23 - INFO - Este es un mensaje de INFO
+2025-05-02 17:35:23 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:35:23 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:35:23 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:36:42 - ERROR - 🛑 Error en la base de datos al manejar el carrito: (mysql.connector.errors.ProgrammingError) Failed processing pyformat-parameters; Python 'uuid' cannot be converted to a MySQL type
+[SQL: INSERT INTO cart (session_id, quantity, created_at) VALUES (%(session_id)s, %(quantity)s, %(created_at)s)]
+[parameters: {'session_id': UUID('3fa85f64-5717-4562-b3fc-2c963f66afa6'), 'quantity': 0, 'created_at': datetime.datetime(2025, 5, 2, 17, 36, 42, 730552)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-05-02 17:36:42 - ERROR - 💥 Error al agregar items al carrito
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 285, in _process_params_dict
+    conv = to_mysql(conv)
+           ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/conversion.py", line 246, in to_mysql
+    raise TypeError(
+TypeError: Python 'uuid' cannot be converted to a MySQL type
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 389, in execute
+    stmt = _bytestr_format_dict(stmt, self._process_params_dict(params))
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 291, in _process_params_dict
+    raise ProgrammingError(
+mysql.connector.errors.ProgrammingError: Failed processing pyformat-parameters; Python 'uuid' cannot be converted to a MySQL type
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 56, in add_items_to_cart_service
+    db.flush()  # Para obtener el ID generado
+    ^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4353, in flush
+    self._flush(objects)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4488, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4449, in _flush
+    flush_context.execute()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/sql/elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 389, in execute
+    stmt = _bytestr_format_dict(stmt, self._process_params_dict(params))
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/mysql/connector/cursor.py", line 291, in _process_params_dict
+    raise ProgrammingError(
+sqlalchemy.exc.ProgrammingError: (mysql.connector.errors.ProgrammingError) Failed processing pyformat-parameters; Python 'uuid' cannot be converted to a MySQL type
+[SQL: INSERT INTO cart (session_id, quantity, created_at) VALUES (%(session_id)s, %(quantity)s, %(created_at)s)]
+[parameters: {'session_id': UUID('3fa85f64-5717-4562-b3fc-2c963f66afa6'), 'quantity': 0, 'created_at': datetime.datetime(2025, 5, 2, 17, 36, 42, 730552)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 23, in add_items_to_cart
+    response = add_items_to_cart_service(data, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 106, in add_items_to_cart_service
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 500: Error al procesar el carrito en la base de datos.
+2025-05-02 17:38:03 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:38:03 - INFO - Este es un mensaje de INFO
+2025-05-02 17:38:03 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:38:03 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:38:03 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:38:14 - INFO - ✅ Carrito creado con session_id: 3fa85f64-5717-4562-b3fc-2c963f66afa6, ID interno: 3
+2025-05-02 17:38:14 - INFO - ✅ Se agregaron items al carrito: {'message': 'Items added successfully to cart', 'cart_id': 3, 'session_id': '3fa85f64-5717-4562-b3fc-2c963f66afa6', 'total_amount': 119.94}
+2025-05-02 17:39:40 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:39:40 - INFO - Este es un mensaje de INFO
+2025-05-02 17:39:40 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:39:40 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:39:40 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:39:45 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:39:45 - INFO - Este es un mensaje de INFO
+2025-05-02 17:39:45 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:39:45 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:39:45 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:39:50 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:39:50 - INFO - Este es un mensaje de INFO
+2025-05-02 17:39:50 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:39:50 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:39:50 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:40:50 - ERROR - 💥 Error inesperado al procesar el carrito: 'str' object has no attribute 'session_id'
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 182, in cart_update_service
+    session_id_str = str(cart_id.session_id)
+                         ^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'session_id'
+2025-05-02 17:43:25 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:43:25 - INFO - Este es un mensaje de INFO
+2025-05-02 17:43:25 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:43:25 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:43:25 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 17:43:37 - ERROR - 💥 Error inesperado al actualizar el carrito: 'str' object has no attribute 'session_id'
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 182, in cart_update_service
+    session_id_str = str(cart_id.session_id)
+                         ^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'session_id'
+2025-05-02 17:46:25 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 17:46:25 - INFO - Este es un mensaje de INFO
+2025-05-02 17:46:25 - WARNING - Este es un mensaje de WARNING
+2025-05-02 17:46:25 - ERROR - Este es un mensaje de ERROR
+2025-05-02 17:46:25 - CRITICAL - Este es un mensaje de CRITICAL
