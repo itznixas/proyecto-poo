@@ -7,21 +7,21 @@ from app.utils.docs.categories_docs import get_all_categories_docs, create_categ
 from app.core.logger_config import logger 
 from sqlmodel import select, Session
 from typing import List
+from app.utils.response_handler import ResponseHandler
 
 router = APIRouter(prefix=("/category"),  tags=["Category"])  
  
-@router.post("/create", status_code=status.HTTP_200_OK, **create_category_docs())
+@router.post("/create", status_code=status.HTTP_201_CREATED, **create_category_docs())
 def create_categories(
     data: CategoriesCreatedSchemas,  
     session: Session = Depends(get_session)
 ):  
-    try:
-        category =  categories_create_service(data, session)
-        logger.info(f"✅ Categoria creado exitosamente: {category}")
-        return {"message": "Recibido correctamente"}
-    except Exception as e:
-        logger.exception("💥 Error al crear producto")
-        raise HTTPException(status_code=500, detail="Error interno al crear el Categoria")
+        response =  categories_create_service(data, session)
+        return ResponseHandler.success (
+            message="Producto creado correctamente",
+            data = CategoriesResponseSchemas.from_orm(response)
+        )
+
 
 
    
@@ -30,11 +30,11 @@ def create_categories(
 @router.get("/categories",
     response_model=List[CategoriesGetAllSchemas], status_code=status.HTTP_200_OK, **get_all_categories_docs())
 def get_all_categories( session: Session = Depends(get_session)):
-    try:
-        category = categories_get_all_service( session)
-        return category
-    except Exception as e:
-        logger.exception("💥 Error al crear Categoria")
-        raise HTTPException(status_code=500, detail="Error interno al crear el Categoria")
+       
+        return ResponseHandler.success (
+            message="Listado correctamente de categorias",
+            data =  categories_get_all_service( session)
+        )
+
 
  

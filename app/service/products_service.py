@@ -71,6 +71,7 @@ def search_category(category_id: CategoriesSearchSchemas, session: Session):
     category = session.exec(select(Categories).where(Categories.id == category_id)).first()
 
     if not category:
+        logger.error(f"Producto no encontrado")
         raise HTTPException(status_code=404, detail="Categoría no encontrada")
 
     return category

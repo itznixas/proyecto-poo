@@ -11,8 +11,11 @@ class CategoriesCreatedSchemas(BaseModel):
 
 class CategoriesResponseSchemas(BaseModel):
     id: int
-    name_categories: str
+    name: str
     created_at: datetime
+    model_config = {
+        "from_attributes": True
+    }
 
 class CategoriesSearchSchemas(BaseModel):
     id: int
