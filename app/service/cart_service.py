@@ -11,7 +11,7 @@ from typing import List
 from sqlalchemy.exc import SQLAlchemyError
 from decimal import Decimal 
 from sqlalchemy.orm import selectinload
-
+from uuid import UUID
 
 def create_cart_service(data: CartCreate,  session: Session): 
     existing_cart = session.query(Cart).filter(Cart.session_id == data.session_id).first()
@@ -125,10 +125,13 @@ def cart_get_all_service(session: Session):
 
 
 
-def cart_get_by_id_service(data: CartItemSearchSchemas, session: Session):
+def cart_get_by_id_service(cart_id: UUID, session: Session):
+    # Convertimos el UUID a string para buscarlo como session_id
+    session_id_str = str(cart_id)
+    
     cart = session.exec(
         select(Cart)
-        .where(Cart.session_id == data)
+        .where(Cart.session_id == session_id_str)
         .options(selectinload(Cart.cart_items))
     ).first()
     
@@ -140,18 +143,15 @@ def cart_get_by_id_service(data: CartItemSearchSchemas, session: Session):
         "session_id": cart.session_id,
         "quantity": cart.quantity,
         "cart_items": [
-    {
-        "product_id": item.product_id,
-        "quantity": item.quantity,
-        "unit_price": item.unit_price,
-        "subtotal": item.subtotal
+            {
+                "product_id": item.product_id,
+                "quantity": item.quantity,
+                "unit_price": item.unit_price,
+                "subtotal": item.subtotal
+            }
+            for item in cart.cart_items
+        ]
     }
-    
-    for item in cart.cart_items  # ← usa el nombre real de la relación
-    ]
-    }
-
-
 
 
 def cart_delete_sercive(cart_id: CartSearchSchemas, session: Session):

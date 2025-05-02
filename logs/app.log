@@ -3708,3 +3708,236 @@ fastapi.exceptions.HTTPException: 500: Error al procesar el carrito en la base d
 2025-05-02 16:05:24 - INFO - ✅ Producto creado exitosamente: name='Pizza napolitana' id=1 price=Decimal('19.99') category_id=1 created_at=datetime.datetime(2025, 5, 2, 16, 5, 24) description='Deliciosa pizza con tomate y albahaca' url='https://res.cloudinary.com/dfbwppg1w/image/upload/v1746201983/fastapi_uploads/c9euiqwdhqjnbuixhqgv.png' active=True
 2025-05-02 16:05:57 - INFO - ✅ Carrito creado con session_id: 3fa85f64-5717-4562-b3fc-2c963f66afa6, ID interno: 1
 2025-05-02 16:05:57 - INFO - ✅ Se agregaron items al carrito: {'message': 'Items added successfully to cart', 'cart_id': 1, 'session_id': '3fa85f64-5717-4562-b3fc-2c963f66afa6', 'total_amount': 39.98}
+2025-05-02 16:07:33 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:07:33 - INFO - Este es un mensaje de INFO
+2025-05-02 16:07:33 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:07:33 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:07:33 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:07:47 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:07:47 - INFO - Este es un mensaje de INFO
+2025-05-02 16:07:47 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:07:47 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:07:47 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:07:53 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:07:53 - INFO - Este es un mensaje de INFO
+2025-05-02 16:07:53 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:07:53 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:07:53 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:07:58 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:07:58 - INFO - Este es un mensaje de INFO
+2025-05-02 16:07:58 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:07:58 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:07:58 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:08:04 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:08:04 - INFO - Este es un mensaje de INFO
+2025-05-02 16:08:04 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:08:04 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:08:04 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:08:11 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:08:11 - INFO - Este es un mensaje de INFO
+2025-05-02 16:08:11 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:08:11 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:08:11 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:08:51 - ERROR - 💥 Error al consultar producto con ID 
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 52, in get_cart_by_id
+    response = cart_get_by_id_service(cart_id, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 131, in cart_get_by_id_service
+    .where(str(Cart.session_id) == str(data.session_id))
+                                       ^^^^^^^^^^^^^^^
+AttributeError: 'UUID' object has no attribute 'session_id'
+2025-05-02 16:09:20 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:09:20 - INFO - Este es un mensaje de INFO
+2025-05-02 16:09:20 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:09:20 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:09:20 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:09:20 - ERROR - 💥 Error al consultar producto con ID 
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 52, in get_cart_by_id
+    response = cart_get_by_id_service(cart_id, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 131, in cart_get_by_id_service
+    .where(str(Cart.session_id) == str(data.session_id))
+                                       ^^^^^^^^^^^^^^^
+AttributeError: 'UUID' object has no attribute 'session_id'
+2025-05-02 16:10:00 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:10:00 - INFO - Este es un mensaje de INFO
+2025-05-02 16:10:00 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:10:00 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:10:00 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:10:04 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:10:04 - INFO - Este es un mensaje de INFO
+2025-05-02 16:10:04 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:10:04 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:10:04 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:10:07 - ERROR - 💥 Error al consultar producto con ID 
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 52, in get_cart_by_id
+    response = cart_get_by_id_service(cart_id, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 131, in cart_get_by_id_service
+    .where(str(Cart.session_id) == data.session_id)
+                                   ^^^^^^^^^^^^^^^
+AttributeError: 'UUID' object has no attribute 'session_id'
+2025-05-02 16:12:13 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:12:13 - INFO - Este es un mensaje de INFO
+2025-05-02 16:12:13 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:12:13 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:12:13 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:12:20 - ERROR - 💥 Error al consultar producto con ID 
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 52, in get_cart_by_id
+    response = cart_get_by_id_service(cart_id, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 136, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2025-05-02 16:13:36 - ERROR - 💥 Error al consultar producto con ID 
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 52, in get_cart_by_id
+    response = cart_get_by_id_service(cart_id, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 136, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2025-05-02 16:16:10 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:16:10 - INFO - Este es un mensaje de INFO
+2025-05-02 16:16:10 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:16:10 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:16:10 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:16:23 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:16:23 - INFO - Este es un mensaje de INFO
+2025-05-02 16:16:23 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:16:23 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:16:23 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:16:27 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:16:27 - INFO - Este es un mensaje de INFO
+2025-05-02 16:16:27 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:16:27 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:16:27 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:16:45 - ERROR - 💥 Error al consultar producto con ID 
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 52, in get_cart_by_id
+    response = cart_get_by_id_service(cart_id, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 131, in cart_get_by_id_service
+    .where(Cart.session_id == data.session_id)  # ✅ CORRECTO
+                              ^^^^^^^^^^^^^^^
+AttributeError: 'UUID' object has no attribute 'session_id'
+2025-05-02 16:17:12 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:17:12 - INFO - Este es un mensaje de INFO
+2025-05-02 16:17:12 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:17:12 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:17:12 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:17:17 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:17:17 - INFO - Este es un mensaje de INFO
+2025-05-02 16:17:17 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:17:17 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:17:17 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:17:23 - ERROR - 💥 Error al consultar producto con ID 
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 52, in get_cart_by_id
+    response = cart_get_by_id_service(cart_id, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 131, in cart_get_by_id_service
+    .where(Cart.session_id == data.session_id)  # ✅ CORRECTO
+                              ^^^^^^^^^^^^^^^
+AttributeError: 'UUID' object has no attribute 'session_id'
+2025-05-02 16:19:18 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:19:18 - INFO - Este es un mensaje de INFO
+2025-05-02 16:19:18 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:19:18 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:19:18 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:19:22 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:19:22 - INFO - Este es un mensaje de INFO
+2025-05-02 16:19:22 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:19:22 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:19:22 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:19:30 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:19:30 - INFO - Este es un mensaje de INFO
+2025-05-02 16:19:30 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:19:30 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:19:30 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:19:37 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:19:37 - INFO - Este es un mensaje de INFO
+2025-05-02 16:19:37 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:19:37 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:19:37 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:20:06 - ERROR - 💥 Error al consultar producto con ID 
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 52, in get_cart_by_id
+    response = cart_get_by_id_service(cart_id, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 131, in cart_get_by_id_service
+    .where(Cart.session_id == data.session_id)  # ✅ CORRECTO
+                              ^^^^^^^^^^^^^^^
+AttributeError: 'UUID' object has no attribute 'session_id'
+2025-05-02 16:22:12 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:22:12 - INFO - Este es un mensaje de INFO
+2025-05-02 16:22:12 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:22:12 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:22:12 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:22:16 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:22:16 - INFO - Este es un mensaje de INFO
+2025-05-02 16:22:16 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:22:16 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:22:16 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:22:28 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:22:28 - INFO - Este es un mensaje de INFO
+2025-05-02 16:22:28 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:22:28 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:22:28 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:22:29 - ERROR - 💥 Error al consultar producto con ID 
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 52, in get_cart_by_id
+    response = cart_get_by_id_service(cart_id, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 131, in cart_get_by_id_service
+    .where(Cart.session_id == data.session_id)  # ✅ CORRECTO
+                              ^^^^^^^^^^^^^^^
+AttributeError: 'UUID' object has no attribute 'session_id'
+2025-05-02 16:22:50 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:22:50 - INFO - Este es un mensaje de INFO
+2025-05-02 16:22:50 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:22:50 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:22:50 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:22:54 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:22:54 - INFO - Este es un mensaje de INFO
+2025-05-02 16:22:54 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:22:54 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:22:54 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:24:11 - ERROR - 💥 Error al consultar producto con ID 
+Traceback (most recent call last):
+  File "/app/app/routes/cart_routes.py", line 52, in get_cart_by_id
+    response = cart_get_by_id_service(cart_id, session)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/service/cart_service.py", line 131, in cart_get_by_id_service
+    .where(Cart.session_id == data.session_id)  # ✅ CORRECTO
+                              ^^^^^^^^^^^^^^^
+AttributeError: 'UUID' object has no attribute 'session_id'
+2025-05-02 16:27:20 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:27:20 - INFO - Este es un mensaje de INFO
+2025-05-02 16:27:20 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:27:20 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:27:20 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:27:48 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:27:48 - INFO - Este es un mensaje de INFO
+2025-05-02 16:27:48 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:27:48 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:27:48 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:41:38 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:41:38 - INFO - Este es un mensaje de INFO
+2025-05-02 16:41:38 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:41:38 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:41:38 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:41:48 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:41:48 - INFO - Este es un mensaje de INFO
+2025-05-02 16:41:48 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:41:48 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:41:48 - CRITICAL - Este es un mensaje de CRITICAL
+2025-05-02 16:41:52 - DEBUG - Este es un mensaje de DEBUG
+2025-05-02 16:41:52 - INFO - Este es un mensaje de INFO
+2025-05-02 16:41:52 - WARNING - Este es un mensaje de WARNING
+2025-05-02 16:41:52 - ERROR - Este es un mensaje de ERROR
+2025-05-02 16:41:52 - CRITICAL - Este es un mensaje de CRITICAL
