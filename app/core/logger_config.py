@@ -43,9 +43,3 @@ if not logger.hasHandlers():
     logger.addHandler(file_handler)
     logger.addHandler(console_handler)
 
-# Ejemplo de uso
-logger.debug("Este es un mensaje de DEBUG")
-logger.info("Este es un mensaje de INFO")
-logger.warning("Este es un mensaje de WARNING")
-logger.error("Este es un mensaje de ERROR")
-logger.critical("Este es un mensaje de CRITICAL")

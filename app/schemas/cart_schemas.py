@@ -8,8 +8,7 @@ from app.schemas.products_schemas import ProductInCartSchema
 
 
 class CartCreate(BaseModel):
-    id: int
-    #session_id: UUID
+    session_id: UUID
     quantity: int
     
 class CartItemBase(BaseModel):
