@@ -51,11 +51,7 @@ async def create_products(
     **get_all_products_docs()
 )
 def product_get_all(session: Session = Depends(get_session)):
-        return ResponseHandler.success (
-            message="Listado todos los productos",
-            data = products_get_all_service(session) 
-        )
-
+        return products_get_all_service(session) 
     
 
 @router.get(
@@ -65,9 +61,6 @@ def product_get_all(session: Session = Depends(get_session)):
 )
 def get_product_by_id(product_id: int, session: Session = Depends(get_session)):
 
-    return ResponseHandler.success (
-            message="Listado por producto por id correctamente",
-            data = product_get_by_id_service(product_id, session)
-        )
+    return product_get_by_id_service(product_id, session)
 
 

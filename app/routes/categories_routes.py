@@ -31,10 +31,7 @@ def create_categories(
     response_model=List[CategoriesGetAllSchemas], status_code=status.HTTP_200_OK, **get_all_categories_docs())
 def get_all_categories( session: Session = Depends(get_session)):
        
-        return ResponseHandler.success (
-            message="Listado correctamente de categorias",
-            data =  categories_get_all_service( session)
-        )
+        return categories_get_all_service( session)
 
 
  
