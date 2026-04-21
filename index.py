@@ -15,7 +15,7 @@ import app.models.cart_item_models
 import app.models.cart_models
 
 app = FastAPI()
-
+ 
 app.add_middleware(
     CORSMiddleware,
     allow_origins=ALLOWED_ORIGINS,  # ["*"] si estás testeando
