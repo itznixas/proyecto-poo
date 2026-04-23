@@ -130,20 +130,24 @@ const fetchProducts = async () => {
   try {
     loading.value = true;
     const response = await axios.get('http://localhost:5000/product/products');
-    if (response.data?.data && Array.isArray(response.data.data)) {
-      products.value = response.data.data.map(product => ({
-        id: product.id || 0,
-        name: product.name || '',
-        description: product.description || '',
-        price: product.price || '0',
-        url: product.url || '',
-        category_id: product.category_id || 0
-      }));
-    } else {
-      products.value = [];
-    }
+    
+    // ✅ El backend devuelve el array directamente
+    const data = Array.isArray(response.data) 
+      ? response.data 
+      : response.data?.data ?? [];
+
+    products.value = data.map(product => ({
+      id: Number(product.id) || 0,
+      name: product.name || '',
+      description: product.description || '',
+      price: product.price || '0',
+      url: product.url || '',
+      category_id: Number(product.category_id) || 0
+    }));
+
+    console.log('✅ Productos cargados:', products.value);
   } catch (error) {
-    console.error('Error al obtener los productos:', error);
+    console.error('❌ Error:', error);
     products.value = [];
   } finally {
     loading.value = false;
@@ -153,12 +157,20 @@ const fetchProducts = async () => {
 const fetchCategories = async () => {
   try {
     const response = await axios.get('http://localhost:5000/category/categories');
-    const data = response.data?.data ?? response.data;
-    if (Array.isArray(data)) {
-      categories.value = [{ id: 0, name: 'Todas' }, ...data];
-    }
+
+  
+    const data = Array.isArray(response.data)
+      ? response.data
+      : response.data?.data ?? [];
+
+    categories.value = [
+      { id: 0, name: 'Todas' },
+      ...data.map(c => ({ ...c, id: Number(c.id) }))
+    ];
+
+    console.log('✅ Categorías cargadas:', categories.value);
   } catch (error) {
-    console.error('Error al obtener las categorías:', error);
+    console.error('❌ Error categorías:', error);
   }
 };
 
