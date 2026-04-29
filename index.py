@@ -6,6 +6,7 @@ from app.routes.categories_routes import router as create_categories
 from app.routes.products_routes import router as create_products
 from app.routes.clients_routes import router as create_client
 from app.routes.cart_routes import router as ceate_cart
+from app.routes.order_routes import router as create_order
 import app.models.products_models
 import app.models.categories_models
 import app.models.clients_models
@@ -39,3 +40,4 @@ app.include_router(create_categories)
 app.include_router(create_products)
 app.include_router(create_client)
 app.include_router(ceate_cart)
+app.include_router(create_order)

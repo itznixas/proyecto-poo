@@ -5,9 +5,9 @@ from sqlmodel import Field, Column
 from sqlalchemy import TIMESTAMP, DECIMAL, func
 from decimal import Decimal
 
-from app.schemas.clients_schemas import ClienteSearchNameSchema
+from app.schemas.clients_schemas import ClientSearchNameSchema
 
 class OrderCreateSchemas(BaseModel):
     total: Decimal
-    client: Optional[ClienteSearchNameSchema] = None
+    client: Optional[ClientSearchNameSchema] = None
     message_whatsapp: str

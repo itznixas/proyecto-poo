@@ -5,7 +5,7 @@ from datetime import datetime
 
 
 class OrderDetails(SQLModel, table=True): 
-    id: Optional[int] = Field(default=None, primary_key=True)  # Fix: Hacerlo opcional
+    id: Optional[int] = Field(default=None, primary_key=True)  
     count: int 
     unit_price: float = Field(sa_column=Column(DECIMAL(10, 2)))
     subtotal: float = Field(sa_column=Column(DECIMAL(10, 2)))
@@ -13,5 +13,5 @@ class OrderDetails(SQLModel, table=True):
     orders_id: int = Field(foreign_key="orders.id")
     created_at: datetime = Field(sa_column=Column(TIMESTAMP, server_default=func.now())) 
 
-    product: Optional["Products"] = Relationship(back_populates="order_details")  # Fix: Nombre corregido
-    order: Optional["Orders"] = Relationship(back_populates="order_details")  # Fix: Nombre corregido
+    product: Optional["Products"] = Relationship(back_populates="order_details")  
+    order: Optional["Orders"] = Relationship(back_populates="order_details")  

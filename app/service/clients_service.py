@@ -23,9 +23,9 @@ def clients_create_service(data: ClientCreateSchema, session: Session):
 
 
 def search_client(client_id: ClientSearchNameSchema, session: Session):
-    category = session.exec(select(Clients).where(Clients.id == client_id)).first()
+    client = session.exec(select(Clients).where(Clients.id == client_id)).first()
 
-    if not category:
-        raise HTTPException(status_code=404, detail="Categoría no encontrada")
+    if not client:
+        raise HTTPException(status_code=404, detail="cliente no encontrada")
 
-    return category
+    return client
