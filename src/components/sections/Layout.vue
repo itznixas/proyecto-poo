@@ -1,8 +1,6 @@
 <template>
   <div class="max-w-7xl mx-auto px-6 md:px-10">
 
-
-    <!-- Filtros: solo cuando hay productos -->
     <div v-if="hasProducts" class="flex flex-row flex-wrap gap-3 pb-10">
       <button
         v-for="category in categories"
@@ -88,7 +86,6 @@
       </router-link>
     </div>
 
-    <!-- ✅ Estado 3: Grid de productos -->
     <div v-else class="grid grid-cols-1 sm:grid-cols-2 gap-7 md:grid-cols-3 lg:grid-cols-4 w-full pb-10">
       <Card
         v-for="product in filteredProducts"
@@ -114,7 +111,6 @@ const categories = ref([{ id: 0, name: 'Todas' }]);
 const loading = ref(true);
 const selectedCategory = ref(0);
 
-// ✅ Nueva computed
 const hasProducts = computed(() => products.value.length > 0);
 
 const filteredProducts = computed(() => {
