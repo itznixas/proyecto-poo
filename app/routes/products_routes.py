@@ -13,8 +13,6 @@ from app.utils.response_handler import ResponseHandler
 router = APIRouter(prefix="/product", tags=["Products"])  
 
 
-
- 
 @router.post(
     "/create", status_code=status.HTTP_201_CREATED,
     **generate_product_doc(

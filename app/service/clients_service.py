@@ -7,7 +7,13 @@ from app.models.clients_models import Clients
 from app.schemas.clients_schemas import ClientCreateSchema, ClientSearchNameSchema
 
 def clients_create_service(data: ClientCreateSchema, session: Session):
-
+    existing = session.exec(
+        select(Clients).where(Clients.phone == data.phone)
+    ).first()
+    
+    if existing:
+        return existing  # ✅ reutiliza el cliente existente
+    
     new_clients = Clients(
         name = data.name,
         phone = data.phone,

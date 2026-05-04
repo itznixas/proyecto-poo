@@ -1,6 +1,6 @@
 from fastapi import HTTPException, UploadFile
 from sqlmodel import Session, select
-from datetime import datetime
+from datetime import datetime, timezone
 from sqlalchemy.exc import SQLAlchemyError
 
 from app.models.products_models import Products
@@ -8,129 +8,100 @@ from app.models.categories_models import Categories
 from app.service.upload_imagen_service import upload_file_cloud
 from app.schemas.products_schemas import ProductsCreatedSchemas, ProductsGetAllSchemas, ProductSearchSchemas, ProductResponseSchemas, ProductValidatorSchema
 from app.schemas.categories_schemas import CategoriesSearchSchemas
+from app.service.categories_service import get_category_or_404
 from app.core.logger_config import logger 
 
 
-def validate_name(data: ProductValidatorSchema, session: Session):
-    existing_name = session.execute(
-        select(Products).where(Products.name == data.name)
+def _validate_unique_name(data: ProductValidatorSchema, session: Session):
+    existing_name = session.execute(select(Products).where(Products.name == data.name)
     ).scalar_one_or_none()
 
     if existing_name:
-        raise HTTPException(status_code=400, detail="the name already this registred")
+	    raise HTTPException(
+            status_code=400,
+            detail=f"Ya existe un producto con el nombre '{name}'"
+        )
 
-    
+def _upload_image(file: UploadFile) -> str:
+    try:
+        url = upload_file_cloud(file)
+        logger.info(f"Imagen subida correctamente: {url}")
+        return url
+    except Exception as e:
+        logger.error(f"Error al subir imagen: {e}")
+        raise HTTPException(
+            status_code=500,
+            detail="Error al subir la imagen. Intenta de nuevo."
+        )
 
 def products_create_service(data: ProductsCreatedSchemas, file: UploadFile, session: Session):
-    validate_name(data, session)
-    
     if not file:
-        logger.warning("⚠️ No se recibió archivo de imagen")
-        raise HTTPException(status_code=400, detail="El archivo de imagen es requerido")
+        logger.warning("Intento de crear producto sin imagen")
+        raise HTTPException(
+            status_code=400,
+            detail="El archivo de imagen es requerido"
+        )
 
+    _validate_unique_name(data, session)
 
-    try:
-        image_url = upload_file_cloud(file)  # Subimos la imagen
-        logger.info(f"📎 Imagen subida correctamente: {image_url}")
-    except Exception as e:
-        logger.error(f"💥 Error al subir la imagen: {str(e)}")
-        raise HTTPException(status_code=500, detail=f"Error al subir la imagen: {str(e)}")
+    image_url = _upload_image(file)
 
-
-    try:
-        category = search_category(data.id_categories, session)
-        if not category:
-            logger.warning(f"⚠️ Categoría no encontrada con ID: {data.id_categories}")
-            raise HTTPException(status_code=404, detail="Categoría no encontrada")
-    except Exception as e:
-        logger.error(f"💥 Error al buscar la categoría: {str(e)}")
-        raise HTTPException(status_code=500, detail="Error al buscar la categoría")
-
+    get_category_or_404(data.id_categories, session)
 
     try:
         new_product = Products(
-            name = data.name,
-            description = data.description, 
-            price = data.price,
-            category_id = data.id_categories,
-            url = image_url,
-            created_at = datetime.utcnow()
-
+            name=data.name,
+            description=data.description,
+            price=data.price,
+            category_id=data.id_categories,
+            url=image_url,
+            created_at=datetime.now(timezone.utc),
         )
 
         session.add(new_product)
         session.commit()
         session.refresh(new_product)
-        logger.info(f"✅ Producto creado exitosamente: {new_product}")
+
+        logger.info(f"Producto creado: ID {new_product.id} - {new_product.name}")
         return new_product
 
     except SQLAlchemyError as e:
         session.rollback()
-        logger.error(f"Error de base de datos al crear producto: {str(e)}")
+        logger.error(f"Error de BD al crear producto: {e}")
         raise HTTPException(
             status_code=500,
-            detail="Error al guardar el producto en la base de datos"
-        ) 
-    except Exception as e:
-        logger.exception(f"💥 Error inesperado al crear el producto: {str(e)}")
-        raise HTTPException(status_code=500, detail="Error inesperado al crear el producto")
-
-
-
-def search_category(category_id: CategoriesSearchSchemas, session: Session):
-    category = session.exec(select(Categories).where(Categories.id == category_id)).first()
-
-    if not category:
-        logger.error(f"Producto no encontrado")
-        raise HTTPException(status_code=404, detail="Categoría no encontrada")
-
-    return category
-
-
-def product_get_by_id_service(product_id: int, session: Session):
-    try:
-        product = session.exec(select(Products).where(Products.id == product_id)).first()
-
-        if not product:
-            logger.warning(f"⚠️ Producto no encontrado con ID {product_id}")
-            raise HTTPException(status_code=404, detail="Producto no encontrado")
-
-        logger.info(f"✅ Producto obtenido exitosamente: ID {product.id} - {product.name}")
-        return product
-
-    except Exception as e:
-        logger.exception(f"💥 Error inesperado al obtener el producto con ID {product_id}: {str(e)}")
-        raise HTTPException(status_code=500, detail="Error al obtener el producto")
-
-
-
-def products_get_all_service(session: Session):
-    try:
-        statement = select(Products)
-        response = session.exec(statement).all()
-
-        if not response:
-            logger.warning("📭 No se encontraron productos registrados en la base de datos.")
-            raise HTTPException(
-                status_code=404,
-                detail="No hay productos disponibles."
-            )
-
-        logger.info(f"📦 Se encontraron {len(response)} productos.")
-        return response
-
-    except SQLAlchemyError as e:
-        logger.error(f"🛑 Error en la base de datos al consultar productos: {str(e)}")
-        raise HTTPException(
-            status_code=500,
-            detail="Error al consultar los productos en la base de datos."
+            detail="Error al guardar el producto. Intenta de nuevo."
         )
 
-    except Exception as e:
-        logger.exception(f"💥 Error inesperado al obtener productos: {str(e)}")
+
+def product_get_by_id_service(product_id: int, session: Session) -> Products:
+    try:
+        product = session.exec(
+            select(Products).where(Products.id == product_id)
+        ).first()
+    except SQLAlchemyError as e:
+        logger.error(f"Error de BD al buscar producto ID {product_id}: {e}")
+        raise HTTPException(status_code=500, detail="Error al consultar la base de datos")
+
+    if not product:
+        logger.warning(f"Producto no encontrado: ID {product_id}")
+        raise HTTPException(status_code=404, detail="Producto no encontrado")
+
+    logger.info(f"Producto obtenido: ID {product.id} - {product.name}")
+    return product
+
+
+def products_get_all_service(session: Session) -> list[Products]:
+    try:
+        products = session.exec(select(Products)).all()
+        logger.info(f"Productos obtenidos: {len(products)} registros")
+        return products
+
+    except SQLAlchemyError as e:
+        logger.error(f"Error de BD al listar productos: {e}")
         raise HTTPException(
             status_code=500,
-            detail="Ocurrió un error inesperado al listar los productos."
+            detail="Error al consultar los productos"
         )
 
 

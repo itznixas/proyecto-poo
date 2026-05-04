@@ -14,4 +14,4 @@ def create_client(data: ClientCreateSchema,
 session: Session = Depends(get_session)):
 
     client = clients_create_service(data, session)
-    return {"message": "Recibido correctamente"}
+    return client

@@ -57,3 +57,253 @@ Traceback (most recent call last):
   File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
     raise HTTPException(status_code=404, detail="Cart not found")
 fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-29 15:40:43 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 15:40:43 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 15:40:43 - ERROR - 💥 Error inesperado al buscar el carrito: 404: Cart not found
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-29 17:50:02 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 17:50:02 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 17:50:02 - ERROR - 💥 Error inesperado al buscar el carrito: 404: Cart not found
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-29 17:50:04 - INFO - 📦 Se encontraron 1 productos.
+2026-04-29 17:50:04 - INFO - 📦 Se encontraron 3 categorias.
+2026-04-29 17:50:07 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 17:50:07 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 17:50:07 - ERROR - 💥 Error inesperado al buscar el carrito: 404: Cart not found
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-29 17:52:36 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 17:52:36 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 17:52:36 - ERROR - 💥 Error inesperado al buscar el carrito: 404: Cart not found
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-29 17:52:43 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 17:52:43 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 17:52:43 - ERROR - 💥 Error inesperado al buscar el carrito: 404: Cart not found
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-29 17:53:00 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 17:53:00 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 17:53:00 - ERROR - 💥 Error inesperado al buscar el carrito: 404: Cart not found
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-29 17:53:06 - INFO - 📦 Se encontraron 1 productos.
+2026-04-29 17:53:06 - INFO - 📦 Se encontraron 3 categorias.
+2026-04-29 17:53:15 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 17:53:15 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 17:53:15 - ERROR - 💥 Error inesperado al buscar el carrito: 404: Cart not found
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-29 17:54:43 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 17:54:43 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 17:54:43 - ERROR - 💥 Error inesperado al buscar el carrito: 404: Cart not found
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-29 17:54:45 - INFO - 📦 Se encontraron 1 productos.
+2026-04-29 17:54:45 - INFO - 📦 Se encontraron 3 categorias.
+2026-04-29 17:54:48 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 17:54:48 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 17:54:48 - ERROR - 💥 Error inesperado al buscar el carrito: 404: Cart not found
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-29 17:56:04 - INFO - 📦 Se encontraron 1 productos.
+2026-04-29 17:56:04 - INFO - 📦 Se encontraron 3 categorias.
+2026-04-29 17:56:08 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 17:56:08 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 17:56:08 - ERROR - 💥 Error inesperado al buscar el carrito: 404: Cart not found
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-29 17:56:12 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 17:56:12 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 17:56:12 - ERROR - 💥 Error inesperado al buscar el carrito: 404: Cart not found
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-29 18:01:12 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 18:01:12 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 18:01:12 - ERROR - 💥 Error inesperado al buscar el carrito: 404: Cart not found
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-29 18:01:22 - INFO - 📦 Se encontraron 1 productos.
+2026-04-29 18:01:22 - INFO - 📦 Se encontraron 3 categorias.
+2026-04-29 18:01:28 - INFO - 📦 Se encontraron 1 productos.
+2026-04-29 18:01:28 - INFO - 📦 Se encontraron 3 categorias.
+2026-04-29 18:01:30 - INFO - 📦 Se encontraron 1 productos.
+2026-04-29 18:01:30 - INFO - 📦 Se encontraron 3 categorias.
+2026-04-29 18:01:38 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 18:01:38 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 18:01:38 - ERROR - 💥 Error inesperado al buscar el carrito: 404: Cart not found
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-29 18:12:43 - INFO - 📦 Se encontraron 1 productos.
+2026-04-29 18:12:44 - INFO - 📦 Se encontraron 3 categorias.
+2026-04-29 18:12:46 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 18:12:46 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 18:12:46 - ERROR - 💥 Error inesperado al buscar el carrito: 404: Cart not found
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-29 18:19:58 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 18:19:58 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 18:19:58 - ERROR - 💥 Error inesperado al buscar el carrito: 404: Cart not found
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-29 18:20:31 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 18:20:31 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 18:20:31 - ERROR - 💥 Error inesperado al buscar el carrito: 404: Cart not found
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-29 18:20:54 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 18:20:54 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 18:20:54 - ERROR - 💥 Error inesperado al buscar el carrito: 404: Cart not found
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-29 19:20:26 - INFO - 📦 Se encontraron 1 productos.
+2026-04-29 19:20:26 - INFO - 📦 Se encontraron 3 categorias.
+2026-04-29 19:20:29 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 19:20:29 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 19:20:29 - ERROR - 💥 Error inesperado al buscar el carrito: 404: Cart not found
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-29 19:20:30 - INFO - 📦 Se encontraron 1 productos.
+2026-04-29 19:20:30 - INFO - 📦 Se encontraron 3 categorias.
+2026-04-29 19:25:12 - INFO - 📦 Se encontraron 1 productos.
+2026-04-29 19:25:12 - INFO - 📦 Se encontraron 3 categorias.
+2026-04-29 19:25:19 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 19:25:19 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 19:25:19 - ERROR - 💥 Error inesperado al buscar el carrito: 404: Cart not found
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-29 19:26:09 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 19:26:09 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 19:26:09 - ERROR - 💥 Error inesperado al buscar el carrito: 404: Cart not found
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-29 19:26:32 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 19:26:32 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 19:26:32 - ERROR - 💥 Error inesperado al buscar el carrito: 404: Cart not found
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-29 19:26:36 - INFO - 📦 Se encontraron 1 productos.
+2026-04-29 19:26:36 - INFO - 📦 Se encontraron 3 categorias.
+2026-04-29 19:26:41 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 19:26:41 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 19:26:41 - ERROR - 💥 Error inesperado al buscar el carrito: 404: Cart not found
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-29 19:29:33 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 19:29:33 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 19:29:33 - ERROR - 💥 Error inesperado al buscar el carrito: 404: Cart not found
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-29 19:29:37 - INFO - 📦 Se encontraron 1 productos.
+2026-04-29 19:29:37 - INFO - 📦 Se encontraron 3 categorias.
+2026-04-29 19:29:42 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 19:29:42 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 19:29:42 - ERROR - 💥 Error inesperado al buscar el carrito: 404: Cart not found
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-29 20:21:13 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 20:21:13 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 20:21:13 - ERROR - 💥 Error inesperado al buscar el carrito: 404: Cart not found
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-29 20:21:17 - INFO - 📦 Se encontraron 1 productos.
+2026-04-29 20:21:17 - INFO - 📦 Se encontraron 3 categorias.
+2026-04-29 20:21:20 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 20:21:20 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-29 20:21:20 - ERROR - 💥 Error inesperado al buscar el carrito: 404: Cart not found
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-30 16:06:13 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-30 16:06:13 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-30 16:06:13 - ERROR - 💥 Error inesperado al buscar el carrito: 404: Cart not found
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-30 16:10:47 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-30 16:10:47 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-04-30 16:10:47 - ERROR - 💥 Error inesperado al buscar el carrito: 404: Cart not found
+Traceback (most recent call last):
+  File "/app/app/service/cart_service.py", line 170, in cart_get_by_id_service
+    raise HTTPException(status_code=404, detail="Cart not found")
+fastapi.exceptions.HTTPException: 404: Cart not found
+2026-04-30 17:05:25 - INFO - 📦 Se encontraron 1 productos.
+2026-04-30 17:05:25 - INFO - 📦 Se encontraron 3 categorias.
+2026-04-30 17:16:56 - INFO - 📦 Se encontraron 1 productos.
+2026-04-30 23:40:42 - INFO - 📦 Se encontraron 3 categorias.
+2026-05-02 17:35:33 - ERROR - Categoria ya registrada
+2026-05-02 17:35:42 - ERROR - Categoria ya registrada
+2026-05-02 17:36:56 - ERROR - Categoria ya registrada
+2026-05-02 17:38:53 - INFO - Categoría creada: ID 6 - Hamburguesas
+2026-05-02 17:39:08 - INFO - 📦 Se encontraron 6 categorias.
+2026-05-02 17:39:31 - INFO - Productos obtenidos: 1 registros
+2026-05-02 17:39:45 - INFO - Producto obtenido: ID 1 - Pizza napolitana
+2026-05-04 16:16:03 - INFO - Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1777911363/fastapi_uploads/epclvfib9v0td2uufv1f.jpg
+2026-05-04 16:18:37 - INFO - Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1777911517/fastapi_uploads/v1w58m8x4saxhpzqnd1u.jpg
+2026-05-04 16:18:37 - INFO - Producto creado: ID 2 - Coca Cola
+2026-05-04 16:24:19 - INFO - Productos obtenidos: 2 registros
+2026-05-04 16:24:20 - INFO - 📦 Se encontraron 6 categorias.
+2026-05-04 16:24:39 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 16:24:39 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 16:29:48 - INFO - Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1777912188/fastapi_uploads/t4lzabnfkxywtm0hxul7.jpg
+2026-05-04 16:29:48 - INFO - Producto creado: ID 3 - Helado de chocolate
+2026-05-04 16:29:55 - INFO - Productos obtenidos: 3 registros
+2026-05-04 16:29:55 - INFO - 📦 Se encontraron 6 categorias.
+2026-05-04 16:30:07 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 16:30:07 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 16:35:19 - INFO - Productos obtenidos: 3 registros
+2026-05-04 16:35:19 - INFO - 📦 Se encontraron 6 categorias.

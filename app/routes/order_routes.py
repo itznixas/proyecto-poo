@@ -9,4 +9,4 @@ router = APIRouter(prefix="/order", tags=["Orders"])
 @router.post("/create", status_code=status.HTTP_201_CREATED)
 def create_order(data: OrderCreateSchemas, session: Session = Depends(get_session)):
     order = order_create_service(data, session)
-    return {"message": "Recibido correctamente", "order_id": order.id}
+    return order

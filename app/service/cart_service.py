@@ -14,7 +14,6 @@ from sqlalchemy.orm import selectinload
 from uuid import UUID
 
 
-
 def get_or_create_cart(session_id: str, db: Session) -> Cart:
     cart = db.query(Cart).filter(Cart.session_id == session_id).first()
     if not cart:
@@ -48,14 +47,6 @@ def create_cart_service(data: CartAddSchema, session: Session):
         raise HTTPException(
             status_code=500,
             detail="Error al procesar el carrito en la base de datos."
-        )
-    
-    except Exception as e:
-        session.rollback()
-        logger.exception(f"💥 Error inesperado al crear carrito: {str(e)}")
-        raise HTTPException(
-            status_code=500,
-            detail="Ocurrió un error inesperado al procesar el carrito."
         )
 
 def add_items_to_cart_service(data: CartAddSchema, db: Session):
@@ -95,7 +86,6 @@ def add_items_to_cart_service(data: CartAddSchema, db: Session):
             
             total_added += subtotal
         
-        # Recalcular cantidad total
         cart_items = db.query(CartItem).filter(CartItem.cart_id == cart.id).all()
         cart.quantity = sum(item.quantity for item in cart_items)
         
@@ -119,13 +109,6 @@ def add_items_to_cart_service(data: CartAddSchema, db: Session):
             detail="Error al procesar el carrito en la base de datos."
         )
     
-    except Exception as e:
-        db.rollback()
-        logger.exception(f"💥 Error inesperado al agregar items al carrito: {str(e)}")
-        raise HTTPException(
-            status_code=500,
-            detail="Ocurrió un error inesperado al procesar el carrito."
-        )
 
 def cart_get_all_service(session: Session):
     try:
@@ -144,14 +127,6 @@ def cart_get_all_service(session: Session):
             status_code=500,
             detail="Error al obtener el carrito en la base de datos."
         )
-    except Exception as e:
-        session.rollback()
-        logger.exception(f"💥 Error inesperado al obtener todos los carritos: {str(e)}")
-        raise HTTPException(
-            status_code=500,
-            detail="Ocurrió un error inesperado al procesar el carrito."
-        )
-
 
 
 def cart_get_by_id_service(cart_id: UUID, session: Session):
@@ -193,13 +168,6 @@ def cart_get_by_id_service(cart_id: UUID, session: Session):
             status_code=500,
             detail="Error al buscar el carrito en la base de datos."
         )
-    except Exception as e:
-        session.rollback()
-        logger.exception(f"💥 Error inesperado al buscar el carrito: {str(e)}")
-        raise HTTPException(
-            status_code=500,
-            detail="Ocurrió un error inesperado al buscar el carrito."
-        )
 
 
 def cart_delete_service(cart_id: str, session: Session):
@@ -216,13 +184,11 @@ def cart_delete_service(cart_id: str, session: Session):
                 detail=f"Cart with id {cart_id} not found"
             )
         
-        # 3. Eliminar todos los items del carrito
         items = session.exec(select(CartItem).where(CartItem.cart_id == cart.id)).all()
         for item in items:
             session.delete(item)
         logger.info(f"🧹 Se eliminaron {len(items)} productos del carrito con ID interno: {cart.id}")
         
-        # 4. Eliminar el carrito
         session.delete(cart)
         session.commit()
         logger.info(f"✅ Carrito con session_id: {session_id_str} eliminado correctamente")
@@ -237,27 +203,18 @@ def cart_delete_service(cart_id: str, session: Session):
             detail="Error al eliminar el carrito en la base de datos."
         )
         
-    except Exception as e:
-        session.rollback()
-        logger.exception(f"💥 Error inesperado al eliminar el carrito: {str(e)}")
-        raise HTTPException(
-            status_code=500,
-            detail="Ocurrió un error inesperado al eliminar el carrito."
-        )
 
 def cart_update_service(cart_id: str, cart_update: CartUpdateSchemas, session: Session):
     try:
         session_id_str = cart_id
         logger.info(f"🔄 Iniciando actualización del carrito con session_id: {session_id_str}")
         
-        # Buscar carrito
         cart = session.query(Cart).filter(Cart.session_id == session_id_str).first()
         
         if not cart:
             logger.warning(f"❌ Carrito no encontrado para session_id: {session_id_str}")
             raise HTTPException(status_code=404, detail="Cart not found")
         
-        # Eliminar items actuales
         items = session.query(CartItem).filter(CartItem.cart_id == cart.id).all()
         logger.info(f"🧹 Eliminando {len(items)} items del carrito con ID interno: {cart.id}")
         for item in items:
@@ -265,7 +222,6 @@ def cart_update_service(cart_id: str, cart_update: CartUpdateSchemas, session: S
         
         total = Decimal('0.0')
         
-        # Agregar nuevos items
         for item in cart_update.cart_items:
             product = session.query(Products).filter(Products.id == item.product_id).first()
             if not product:
@@ -284,7 +240,6 @@ def cart_update_service(cart_id: str, cart_update: CartUpdateSchemas, session: S
             logger.info(f"➕ Producto agregado al carrito: ID {item.product_id}, Cantidad {item.quantity}, Subtotal {subtotal}")
             total += subtotal
         
-        # Actualizar cantidad total
         cart.quantity = sum(item.quantity for item in cart_update.cart_items)
         logger.info(f"📝 Carrito actualizado: Total items: {cart.quantity}, Monto total: {total}")
         
@@ -307,10 +262,4 @@ def cart_update_service(cart_id: str, cart_update: CartUpdateSchemas, session: S
             detail="Error al actualizar el carrito en la base de datos."
         )
         
-    except Exception as e:
-        session.rollback()
-        logger.exception(f"💥 Error inesperado al actualizar el carrito: {str(e)}")
-        raise HTTPException(
-            status_code=500,
-            detail="Ocurrió un error inesperado al actualizar el carrito."
-        )
+   
