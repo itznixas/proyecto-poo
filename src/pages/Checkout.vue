@@ -12,7 +12,6 @@
 
     <div class="bg-white dark:bg-gray-900 border border-black/10 dark:border-white/10 rounded-2xl p-8 flex flex-col gap-6">
 
-
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
         <div class="flex flex-col gap-2">
           <label class="text-xs font-semibold uppercase tracking-widest text-gray-500 dark:text-gray-400">
@@ -56,7 +55,6 @@
         </div>
       </div>
 
-    
       <div class="flex flex-col gap-2">
         <label class="text-xs font-semibold uppercase tracking-widest text-gray-500 dark:text-gray-400">
           Mensaje para WhatsApp
@@ -69,15 +67,12 @@
         />
         <p class="flex items-center gap-1.5 text-xs text-gray-400 dark:text-gray-500">
           <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
-            <circle cx="12" cy="12" r="10"/>
-            <line x1="12" y1="8" x2="12" y2="12"/>
-            <line x1="12" y1="16" x2="12.01" y2="16"/>
+            <circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/>
           </svg>
           Te contactaremos por WhatsApp para confirmar los detalles finales.
         </p>
       </div>
 
-      <!-- Botón confirmar -->
       <button
         @click="confirmOrder"
         :disabled="isSubmitting"
@@ -96,7 +91,6 @@
     </div>
 
     <div class="mt-8 rounded-2xl overflow-hidden bg-gray-900 dark:bg-black flex flex-col sm:flex-row items-stretch min-h-[220px]">
-
       <div class="flex flex-col justify-center gap-3 p-8 flex-1">
         <p class="text-xs font-semibold uppercase tracking-widest text-[#D85A30]">¿Algo más?</p>
         <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-white leading-snug">
@@ -105,19 +99,13 @@
         <p class="text-sm text-gray-400 leading-relaxed max-w-xs">
           Agrega nuestro famoso Tiramisú artesanal a tu orden por un precio especial.
         </p>
-        <router-link
-          to="/menu"
-          class="text-xs font-semibold uppercase tracking-widest text-white border-b border-white/30 hover:border-[#D85A30] hover:text-[#D85A30] w-max transition-colors pb-0.5 mt-1"
-        >
+        <router-link to="/menu"
+          class="text-xs font-semibold uppercase tracking-widest text-white border-b border-white/30 hover:border-[#D85A30] hover:text-[#D85A30] w-max transition-colors pb-0.5 mt-1">
           Ver Promociones
         </router-link>
       </div>
       <div class="sm:w-64 h-48 sm:h-auto overflow-hidden">
-        <img
-          src="/imgs/postre.png"
-          alt="Postre especial"
-          class="w-full h-full object-cover"
-        />
+        <img src="/imgs/postre.png" alt="Postre especial" class="w-full h-full object-cover" />
       </div>
     </div>
 
@@ -128,9 +116,11 @@
 import { ref } from 'vue';
 import { cart, totalPrice, clearCart } from '@/stores/cart';
 import { useRouter } from 'vue-router';
+import axios from 'axios';
 
 const router = useRouter();
 const isSubmitting = ref(false);
+const API = 'http://localhost:5000';
 
 const form = ref({
   name: '',
@@ -138,20 +128,61 @@ const form = ref({
   address: '',
   message: '',
 });
-
 const confirmOrder = async () => {
   if (!form.value.name || !form.value.phone || !form.value.address) {
     alert('Por favor completa nombre, teléfono y dirección.');
     return;
   }
+  if (cart.value.length === 0) {
+    alert('Tu carrito está vacío.');
+    return;
+  }
 
   isSubmitting.value = true;
 
+  let clientId = null;
+  let orderId = null;
+
   try {
-    
-    const items = cart.value.map(p =>
-      `• ${p.name} x${p.quantity} - $${(p.price * p.quantity).toFixed(2)}`
-    ).join('\n');
+
+    const clientRes = await axios.post(`${API}/client/create`, {
+      name: form.value.name,
+      phone: parseInt(form.value.phone.replace(/\D/g, '')),
+      address: form.value.address,
+    });
+    clientId = clientRes.data.id;
+    console.log('✅ Cliente creado ID:', clientId);
+
+    if (!clientId) throw new Error('No se obtuvo el ID del cliente');
+
+    const orderRes = await axios.post(`${API}/order/create`, {
+      client: { id: clientId },
+      total: parseFloat(totalPrice.value.toFixed(2)),
+      message_whatsapp: form.value.message || '',
+    });
+    console.log('Respuesta orden:', JSON.stringify(orderRes.data, null, 2));
+    orderId = orderRes.data.id;
+    console.log('✅ Orden creada ID:', orderId);
+
+    if (!orderId) throw new Error('No se obtuvo el ID de la orden');
+
+    await Promise.all(
+      cart.value.map(product =>
+        axios.post(`${API}/order-details/create`, {
+          orders_id: orderId,
+          products_id: product.id,
+          count: product.quantity,
+          unit_price: parseFloat(parseFloat(product.price).toFixed(2)),
+          subtotal: parseFloat((parseFloat(product.price) * product.quantity).toFixed(2)),
+        })
+      )
+    );
+    console.log('✅ Detalles creados');
+
+
+    const items = cart.value
+      .map(p => `• ${p.name} x${p.quantity} - $${(parseFloat(p.price) * p.quantity).toFixed(2)}`)
+      .join('\n');
 
     const mensaje = encodeURIComponent(
       `🍕 *Nuevo pedido - PizzaDelBarrio*\n\n` +
@@ -159,16 +190,24 @@ const confirmOrder = async () => {
       `📞 *Teléfono:* ${form.value.phone}\n` +
       `📍 *Dirección:* ${form.value.address}\n\n` +
       `*Productos:*\n${items}\n\n` +
-      `💰 *Total: $${totalPrice.value.toFixed(2)}*\n\n` +
-      (form.value.message ? `📝 *Nota:* ${form.value.message}` : '')
+      `💰 *Total: $${totalPrice.value.toFixed(2)}*` +
+      (form.value.message ? `\n\n📝 *Nota:* ${form.value.message}` : '')
     );
 
-    // Número WhatsApp del negocio (cámbialo por el tuyo)
-    const numero = '573147983780';
-    window.open(`https://wa.me/${numero}?text=${mensaje}`, '_blank');
+    window.open(`https://wa.me/573147983780?text=${mensaje}`, '_blank');
 
+  
     clearCart();
     router.push('/');
+
+  } catch (error) {
+    console.error('❌ Error:', error.message);
+    console.log('Detalle FastAPI:', JSON.stringify(error.response?.data, null, 2));
+    const msg = error.response?.data?.detail?.[0]?.msg
+      || error.response?.data?.detail
+      || error.message
+      || 'Error al procesar el pedido.';
+    alert(msg);
   } finally {
     isSubmitting.value = false;
   }
