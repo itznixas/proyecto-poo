@@ -13,4 +13,5 @@ class Orders(SQLModel, table= True):
     created_at: datetime = Field(sa_column=Column(TIMESTAMP, server_default=func.now())) 
  
     clients: Optional["Clients"] = Relationship(back_populates="orders")
-    order_details: List["OrderDetails"] = Relationship(back_populates="order")  # Fix: Relación correcta
+    order_details: List["OrderDetails"] = Relationship(back_populates="order")  
+  

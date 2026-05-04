@@ -307,3 +307,149 @@ fastapi.exceptions.HTTPException: 404: Cart not found
 2026-05-04 16:30:07 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
 2026-05-04 16:35:19 - INFO - Productos obtenidos: 3 registros
 2026-05-04 16:35:19 - INFO - 📦 Se encontraron 6 categorias.
+2026-05-04 16:53:51 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 16:53:51 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 16:54:00 - INFO - Productos obtenidos: 3 registros
+2026-05-04 16:54:00 - INFO - 📦 Se encontraron 6 categorias.
+2026-05-04 16:54:04 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 16:54:05 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 16:54:57 - INFO - Productos obtenidos: 3 registros
+2026-05-04 16:54:57 - INFO - 📦 Se encontraron 6 categorias.
+2026-05-04 16:58:33 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 16:58:33 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 17:05:53 - INFO - Productos obtenidos: 3 registros
+2026-05-04 17:05:53 - INFO - 📦 Se encontraron 6 categorias.
+2026-05-04 17:05:56 - INFO - Productos obtenidos: 3 registros
+2026-05-04 17:05:56 - INFO - 📦 Se encontraron 6 categorias.
+2026-05-04 17:06:51 - ERROR - Error de BD al listar productos: (mysql.connector.errors.ProgrammingError) 1049 (42000): Unknown database 'pizzarebolo'
+[SQL: SELECT products.id, products.name, products.description, products.price, products.url, products.category_id, products.active, products.created_at 
+FROM products]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-04 17:06:51 - ERROR - 🛑 Error en la base de datos al consultar categorias: (mysql.connector.errors.ProgrammingError) 1049 (42000): Unknown database 'pizzarebolo'
+[SQL: SELECT categories.id, categories.name, categories.created_at 
+FROM categories]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-04 17:18:05 - INFO - Productos obtenidos: 0 registros
+2026-05-04 17:18:05 - INFO - 📦 Se encontraron 0 categorias.
+2026-05-04 17:34:31 - INFO - Categoría creada: ID 1 - Pizzas
+2026-05-04 17:34:52 - INFO - Productos obtenidos: 0 registros
+2026-05-04 17:34:53 - INFO - 📦 Se encontraron 1 categorias.
+2026-05-04 17:34:54 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 17:34:54 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 17:35:00 - INFO - Productos obtenidos: 0 registros
+2026-05-04 17:35:00 - INFO - 📦 Se encontraron 1 categorias.
+2026-05-04 17:35:04 - INFO - Productos obtenidos: 0 registros
+2026-05-04 17:35:05 - INFO - 📦 Se encontraron 1 categorias.
+2026-05-04 17:35:09 - INFO - Productos obtenidos: 0 registros
+2026-05-04 17:35:10 - INFO - 📦 Se encontraron 1 categorias.
+2026-05-04 17:45:36 - INFO - Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1777916735/fastapi_uploads/vhxnrvesmuiixn4gdigf.jpg
+2026-05-04 17:45:36 - INFO - Producto creado: ID 1 - Pizza de jamon con queso
+2026-05-04 17:45:36 - INFO - Productos obtenidos: 1 registros
+2026-05-04 17:45:36 - INFO - 📦 Se encontraron 1 categorias.
+2026-05-04 17:46:23 - INFO - Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1777916783/fastapi_uploads/qzpswkv8qwbhwkzi5yvz.jpg
+2026-05-04 17:46:23 - INFO - Producto creado: ID 2 - Pizza de 4 quesos
+2026-05-04 17:46:30 - INFO - Productos obtenidos: 2 registros
+2026-05-04 17:46:31 - INFO - 📦 Se encontraron 1 categorias.
+2026-05-04 17:46:57 - INFO - Categoría creada: ID 2 - Bebidas
+2026-05-04 17:48:30 - INFO - Productos obtenidos: 2 registros
+2026-05-04 17:48:31 - INFO - 📦 Se encontraron 2 categorias.
+2026-05-04 17:49:04 - INFO - Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1777916944/fastapi_uploads/nykt41zfmhjwnmckonmo.jpg
+2026-05-04 17:49:04 - INFO - Producto creado: ID 3 - Gaseosa Coca cola en lata
+2026-05-04 17:49:10 - INFO - Productos obtenidos: 3 registros
+2026-05-04 17:49:10 - INFO - 📦 Se encontraron 2 categorias.
+2026-05-04 17:52:49 - INFO - Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1777917168/fastapi_uploads/mscyusktgulgkylsa9vm.jpg
+2026-05-04 17:52:49 - INFO - Producto creado: ID 4 - Pizza
+2026-05-04 17:52:57 - INFO - Productos obtenidos: 4 registros
+2026-05-04 17:52:57 - INFO - 📦 Se encontraron 2 categorias.
+2026-05-04 17:58:47 - INFO - Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1777917526/fastapi_uploads/ygnmonrmdxwjlcviud4c.jpg
+2026-05-04 17:58:47 - INFO - Producto creado: ID 5 - Pizza vegetariana
+2026-05-04 17:59:15 - INFO - Productos obtenidos: 5 registros
+2026-05-04 17:59:15 - INFO - 📦 Se encontraron 2 categorias.
+2026-05-04 18:00:13 - INFO - Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1777917612/fastapi_uploads/z2ecfkhmcix489mb6ug4.jpg
+2026-05-04 18:00:13 - INFO - Producto creado: ID 6 - Pizza 4 carnes
+2026-05-04 18:00:15 - INFO - Productos obtenidos: 6 registros
+2026-05-04 18:00:15 - INFO - 📦 Se encontraron 2 categorias.
+2026-05-04 18:06:27 - INFO - Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1777917987/fastapi_uploads/uh9owxzemg0bhkstaopx.jpg
+2026-05-04 18:06:27 - INFO - Producto creado: ID 7 - Pizza champiñones con queso
+2026-05-04 18:06:35 - INFO - Productos obtenidos: 7 registros
+2026-05-04 18:06:35 - INFO - 📦 Se encontraron 2 categorias.
+2026-05-04 18:08:09 - INFO - Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1777918088/fastapi_uploads/gkakc7hanvidswhycg3q.jpg
+2026-05-04 18:08:09 - INFO - Producto creado: ID 8 - Pizza pepperoni
+2026-05-04 18:08:15 - INFO - Productos obtenidos: 8 registros
+2026-05-04 18:08:16 - INFO - 📦 Se encontraron 2 categorias.
+2026-05-04 18:18:17 - INFO - Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1777918696/fastapi_uploads/g1cbeigd2791rer9ehff.jpg
+2026-05-04 18:18:17 - INFO - Producto creado: ID 9 - Gaseosa coca cola personal
+2026-05-04 18:20:20 - INFO - Productos obtenidos: 9 registros
+2026-05-04 18:20:20 - INFO - 📦 Se encontraron 2 categorias.
+2026-05-04 18:21:08 - INFO - Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1777918868/fastapi_uploads/skzonxl9kid1qstddadn.jpg
+2026-05-04 18:21:08 - INFO - Producto creado: ID 10 - Gaseosa coca cola grande
+2026-05-04 18:22:13 - INFO - Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1777918933/fastapi_uploads/mib8kpb7lhvuh7zi0d69.png
+2026-05-04 18:22:13 - INFO - Producto creado: ID 11 - Gaseosa pepsi grande
+2026-05-04 18:22:22 - INFO - Productos obtenidos: 11 registros
+2026-05-04 18:22:22 - INFO - 📦 Se encontraron 2 categorias.
+2026-05-04 18:22:37 - INFO - Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1777918956/fastapi_uploads/naart8lvfnzll6fgqypg.jpg
+2026-05-04 18:22:37 - INFO - Producto creado: ID 12 - Gaseosa pepsi personal
+2026-05-04 18:23:19 - INFO - Productos obtenidos: 12 registros
+2026-05-04 18:23:19 - INFO - 📦 Se encontraron 2 categorias.
+2026-05-04 18:23:26 - INFO - Productos obtenidos: 12 registros
+2026-05-04 18:23:27 - INFO - 📦 Se encontraron 2 categorias.
+2026-05-04 18:23:49 - INFO - Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1777919028/fastapi_uploads/fa6gfhjbvtzr3i9zpw2k.jpg
+2026-05-04 18:23:49 - INFO - Producto creado: ID 13 - Gaseosa pepsi en lata
+2026-05-04 18:24:09 - INFO - Productos obtenidos: 13 registros
+2026-05-04 18:24:09 - INFO - 📦 Se encontraron 2 categorias.
+2026-05-04 18:24:34 - INFO - Categoría creada: ID 3 - Helados
+2026-05-04 18:27:09 - INFO - Productos obtenidos: 13 registros
+2026-05-04 18:27:10 - INFO - 📦 Se encontraron 3 categorias.
+2026-05-04 18:30:17 - INFO - Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1777919417/fastapi_uploads/x7fogsln5zpqnmygqb36.jpg
+2026-05-04 18:30:17 - INFO - Producto creado: ID 14 - Helado de fresa
+2026-05-04 18:30:37 - INFO - Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1777919436/fastapi_uploads/pbaxgk3hrql3s7p9hkhv.jpg
+2026-05-04 18:30:37 - INFO - Producto creado: ID 15 - Helado de vainilla
+2026-05-04 18:31:02 - INFO - Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1777919461/fastapi_uploads/c3go68qsx4j0sq8uqlad.jpg
+2026-05-04 18:31:02 - INFO - Producto creado: ID 16 - Helado de chocolate
+2026-05-04 18:31:09 - INFO - Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1777919469/fastapi_uploads/hwgucnht9cefkfxwa6vu.jpg
+2026-05-04 18:31:09 - INFO - Producto creado: ID 17 - Helado de oreo
+2026-05-04 18:31:13 - INFO - Productos obtenidos: 17 registros
+2026-05-04 18:31:13 - INFO - 📦 Se encontraron 3 categorias.
+2026-05-04 18:31:37 - INFO - Productos obtenidos: 17 registros
+2026-05-04 18:31:37 - INFO - 📦 Se encontraron 3 categorias.
+2026-05-04 18:35:15 - INFO - Productos obtenidos: 17 registros
+2026-05-04 18:35:15 - INFO - 📦 Se encontraron 3 categorias.
+2026-05-04 18:35:27 - INFO - Categoría creada: ID 4 - Empanadas
+2026-05-04 18:36:06 - INFO - Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1777919765/fastapi_uploads/stqhjtz76tffdur3pokv.jpg
+2026-05-04 18:36:06 - INFO - Producto creado: ID 18 - Empanada de queso
+2026-05-04 18:36:17 - INFO - Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1777919777/fastapi_uploads/ifrjw3e96pxfe8vibueg.jpg
+2026-05-04 18:36:17 - INFO - Producto creado: ID 19 - Empanada de carne
+2026-05-04 18:36:30 - INFO - Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1777919789/fastapi_uploads/zhofnikqvbustlxctpsu.jpg
+2026-05-04 18:36:30 - INFO - Producto creado: ID 20 - Empanada de pollo
+2026-05-04 18:36:49 - INFO - Imagen subida correctamente: https://res.cloudinary.com/dfbwppg1w/image/upload/v1777919808/fastapi_uploads/iojd2tpaxkw13xtetozm.jpg
+2026-05-04 18:36:49 - INFO - Producto creado: ID 21 - Empanada de jamon con queso
+2026-05-04 18:37:35 - INFO - Productos obtenidos: 21 registros
+2026-05-04 18:37:35 - INFO - 📦 Se encontraron 4 categorias.
+2026-05-04 18:38:01 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 18:38:01 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 21:07:11 - INFO - Productos obtenidos: 21 registros
+2026-05-04 21:07:11 - INFO - 📦 Se encontraron 4 categorias.
+2026-05-04 21:07:21 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 21:07:21 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 21:07:25 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 21:07:25 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 21:10:02 - INFO - Productos obtenidos: 21 registros
+2026-05-04 21:10:02 - INFO - 📦 Se encontraron 4 categorias.
+2026-05-04 21:10:33 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 21:10:33 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 21:23:49 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 21:23:49 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 21:23:55 - INFO - Productos obtenidos: 21 registros
+2026-05-04 21:23:55 - INFO - 📦 Se encontraron 4 categorias.
+2026-05-04 21:25:07 - INFO - Productos obtenidos: 21 registros
+2026-05-04 21:25:07 - INFO - 📦 Se encontraron 4 categorias.
+2026-05-04 21:25:15 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 21:25:15 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 21:25:19 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 21:25:19 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 21:26:32 - INFO - Productos obtenidos: 21 registros
+2026-05-04 21:26:32 - INFO - 📦 Se encontraron 4 categorias.
+2026-05-04 21:27:14 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 21:27:14 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 21:27:52 - INFO - 🔍 Buscando carrito con session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89
+2026-05-04 21:27:52 - WARNING - ❌ Carrito no encontrado para session_id: 3ca8ca49-5efa-4fee-9c2a-e95e02dd5d89

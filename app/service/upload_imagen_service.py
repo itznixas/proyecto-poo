@@ -25,7 +25,6 @@ def upload_file_cloud(file: UploadFile = File(...)) -> str:
         )
 
     try:
-        # Subir archivo a Cloudinary
         result = cloudinary.uploader.upload(
             file.file, 
             resource_type="image",

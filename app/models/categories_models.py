@@ -9,5 +9,5 @@ class Categories(SQLModel, table=True):
     name: str = Field(unique=True, index=True)
     created_at: datetime = Field(sa_column=Column(TIMESTAMP, server_default=func.now()))
 
-    products: List["Products"] = Relationship(back_populates="category")  # 🔥 Agregado
+    products: List["Products"] = Relationship(back_populates="category") 
  
